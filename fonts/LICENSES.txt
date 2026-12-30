@@ -1,0 +1,2 @@
+Archivo, Source Serif 4, IBM Plex Sans Arabic, Noto Naskh Arabic and Noto Nastaliq Urdu
+are used under the SIL Open Font License 1.1: https://openfontlicense.org

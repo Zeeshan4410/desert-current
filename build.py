@@ -20,7 +20,8 @@ def day(d, long=False):
 def link(s):
     if not s:
         return ""
-    label = x(", ".join(p for p in (s.get("name"), day(s.get("date"))) if p))
+    when = day(s.get("date"))
+    label = f'<bdi>{x(s.get("name") or "")}</bdi>' + (f', <bdi class="d">{when}</bdi>' if when else "")
     url = s.get("url") or ""
     return f'<a href="{x(url)}" target="_blank" rel="noopener">{label}</a>' if re.match(r"https?://", url) else label
 
