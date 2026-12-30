@@ -1,6 +1,7 @@
 """Writes the latest edition from news.json into index.html, so the news is
-already in the page when it opens. Run after every change to news.json."""
+already in the page when it opens, and checks the Arabic and Urdu texts. Run after every change to news.json."""
 import datetime, html, json, pathlib, re
+from strings import texts
 
 here = pathlib.Path(__file__).parent
 E = json.loads((here / "news.json").read_text(encoding="utf-8"))["editions"][0]
@@ -75,3 +76,18 @@ for name, value in parts.items():
     assert count == 1, f"marker {name} found {count} times"
 (here / "index.html").write_text(page, encoding="utf-8")
 print("index.html now holds", E["date"], "-", E["headline"])
+
+# ar.json and ur.json hold {"English text": "translation"} for every text on the page.
+need = texts(json.loads((here / "news.json").read_text(encoding="utf-8"))["editions"])
+digits = lambda s: sorted(v.strip(".,") for v in re.findall(r"\d[\d.,]*", s))
+for code in ("ar", "ur"):
+    path = here / f"{code}.json"
+    have = json.loads(path.read_text(encoding="utf-8"))
+    path.write_text(json.dumps({s: have[s] for s in need if have.get(s)}, ensure_ascii=False, indent=1), encoding="utf-8")
+    missing = [s for s in need if not have.get(s)]
+    wrong = [s for s in need if have.get(s) and digits(s) != digits(have[s])]
+    print(f"{code}: {len(need) - len(missing)} of {len(need)} translated")
+    for s in missing:
+        print("  MISSING:", s)
+    for s in wrong:
+        print("  NUMBERS DIFFER:", s, "->", have[s])
