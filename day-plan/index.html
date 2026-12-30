@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Day Plan</title>
+<link rel="icon" href="../logo/mza-app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../logo/mza-app-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b4a80">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="My Day Plan">
+<meta property="og:title" content="My Day Plan: a free, simple daily planner">
+<meta property="og:description" content="Daily habits, tasks and career goals in one tree, with progress meters, streaks and history. Free, no sign-in, saved privately on your own device.">
+<meta property="og:url" content="https://zeeshan4410.github.io/desert-current/day-plan/">
+<meta property="og:image" content="https://zeeshan4410.github.io/desert-current/day-plan/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A simple, beautiful daily planner: habits, tasks and progress in one tree.">
 <meta name="claude:search" content="A personal plan shown as a horizontal mind-map tree that grows left to right, with branches for a daily to-do list, immediate tasks, office work and career. Three progress meters track the daily list score, office and career each day, with a history chart. Every branch and item can be added, renamed or deleted; daily items can have counts or limits such as steps or screen time. Plain white canvas, like a mind map or habit tracker. It can be installed as a laptop app with a small desktop widget mode, a tray icon and a keyboard shortcut.">
 
@@ -226,7 +237,7 @@ body.cmp:not(.widget) .hd{display:none}
   <button class="t" id="exp" title="Open all branches">Expand</button>
   <button class="t" id="col" title="Close to main branches">Collapse</button>
 </div>
-<div class="hint">Tap a branch to open it · tap a ● to tick · tap a name to edit · drag a name up or down to reorder · Created by Muhammad Zeeshan</div>
+<div class="hint">Tap a branch to open it · tap a ● to tick · tap a name to edit · drag a name up or down to reorder · Created by Muhammad Zeeshan<svg viewBox="0 0 171.625 62" width="30" height="11" style="vertical-align:-1px;margin-left:6px" aria-label="MZA"><path fill="currentColor" d="M0 62L0 0L12.96 0L28 30.7L43.04 0L56 0L56 62L44 62L44 17.59L28 52.08L12 17.59L12 62ZM63.5 0L107.5 0L107.5 11.04L79.7 50.96L107.5 50.96L107.5 62L63.5 62L63.5 50.96L91.3 11.04L63.5 11.04ZM111.62 62L135.15 0L148.1 0L171.62 62L158.41 62L141.62 14.88L124.84 62Z"/><path fill="light-dark(#0b4a8f,#6fb0f7)" d="M131.625 62A10 10 0 0 1 151.625 62Z"/></svg></div>
 
 <style>
 .pn{position:fixed;left:50%;bottom:14px;transform:translate(-50%,140%);visibility:hidden;width:min(540px,calc(100% - 20px));max-height:78vh;overflow-y:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:0 14px 44px rgba(20,24,32,.16);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s;display:flex;flex-direction:column;gap:10px;z-index:5}
@@ -674,7 +685,8 @@ function panel(){
   if(sel==="root"){
     pn.innerHTML=`<div class="r"><input class="big" id="pt" value="${esc(st.rootName)}" aria-label="Name"><button class="pb x" id="px" aria-label="Close">×</button></div>
 <div class="lab">Your name (for the greeting)</div><div class="r"><input id="pnm" value="${esc(st.userName||"")}" placeholder="Your name" autocomplete="off"></div>
-<div class="lab">Add a main branch</div><div class="r"><input id="pa" placeholder="Branch name, press Enter" autocomplete="off"></div>`;
+<div class="lab">Add a main branch</div><div class="r"><input id="pa" placeholder="Branch name, press Enter" autocomplete="off"></div>
+<div class="lab" style="margin-top:14px;text-align:center">My Day Plan · free for everyone · Created by Muhammad Zeeshan</div>`;
     pn.classList.add("show");
     $("pt").oninput=e=>{st.rootName=e.target.value;st.ts=Date.now();saveLocal();push();update()};
     $("pnm").oninput=e=>{st.userName=e.target.value;st.ts=Date.now();saveLocal();push();renderMeters()};
@@ -882,5 +894,6 @@ function start(d){
 h?.ready?h.ready(start):start(h?.data??{});
 }
 </script>
+<script>if("serviceWorker"in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
 </body>
 </html>

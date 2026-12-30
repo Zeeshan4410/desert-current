@@ -1,0 +1,23 @@
+{
+ "name": "My Day Plan",
+ "short_name": "Day Plan",
+ "description": "A free, simple daily planner",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b4a80",
+ "theme_color": "#0b4a80",
+ "icons": [
+  {
+   "src": "../logo/mza-app-icon.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../logo/mza-app-icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
