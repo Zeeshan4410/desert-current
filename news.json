@@ -123,19 +123,32 @@
       ]
      },
      {
-      "title": "India may add batteries to rooftop solar",
-      "summary": "India is studying storage for the next stage of its home solar scheme. The first stage has added about 22 GW.",
-      "why": "Nothing is approved yet. The government has not announced targets, money or dates.",
+      "title": "Farm pumps can use extra solar",
+      "summary": "Solar plants are sometimes told to reduce output because the grid is full. In a computer study, running farm water pumps at those times cut this loss by 90%.",
+      "why": "Moving work to sunny hours can be an option before buying a battery. The result still needs proof on real farms.",
       "sources": [
        {
-        "name": "SolarQuarter",
+        "name": "pv magazine",
         "date": "2026-12-29",
-        "url": "https://solarquarter.com/2026/12/29/india-considers-energy-storage-integration-under-pm-surya-ghar-2-0-eyes-higher-targets-and-financial-outlay"
+        "url": "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/"
        }
       ]
      }
     ],
     "gcc": [
+     {
+      "title": "Oman plans a giant water battery",
+      "summary": "Extra solar and wind power will pump water up to a high lake. Later, the water runs down through turbines to make up to 2,000 MW.",
+      "why": "It can run for up to nine hours, longer than most batteries. The planned start is early 2033, and the grid connection is still being planned.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-22",
+        "url": "https://www.saudigulfprojects.com/2026/12/edf-led-consortium-wadi-dayqah-pumped-hydro-oman-2000-mw-ro-1-36-billion/"
+       }
+      ],
+      "tag": "Oman"
+     },
      {
       "title": "Solar glass factory planned in Oman",
       "summary": "Chinese company Flat Glass plans a factory in Duqm. It expects building work to take about 24 months.",
@@ -161,27 +174,39 @@
        }
       ],
       "tag": "Saudi Arabia"
-     },
-     {
-      "title": "Oman and China agree on batteries",
-      "summary": "Nama Holding and China's State Grid signed a first agreement in November. It covers 1 GW of batteries in Duqm and Ibri.",
-      "why": "The cost and dates are not public. Oman aims for about 3 GW of storage by 2030.",
-      "sources": [
-       {
-        "name": "SaudiGulf Projects",
-        "date": "2026-11-02",
-        "url": "https://www.saudigulfprojects.com/2026/11/nama-holding-state-grid-1gw-battery-energy-storage-duqm-ibri-oman/"
-       }
-      ],
-      "tag": "Oman",
-      "background": true
      }
     ],
     "qatar": [
      {
+      "title": "Kahramaa plans a smarter power grid",
+      "summary": "Kahramaa chose the consulting firm EY to write a plan for its smart grid. The contract is worth QAR 1.16 million.",
+      "why": "A smart grid uses sensors and software to balance power, which helps when more solar is added. We found no new Kahramaa solar news today.",
+      "sources": [
+       {
+        "name": "Tenders Arabia",
+        "date": "2026-12-03",
+        "url": "https://www.tendersarabia.com/blog/ey-wins-qatars-qar-116-million-smart-grid-road-map-913/"
+       }
+      ],
+      "tag": "Power grid"
+     },
+     {
+      "title": "A new computer centre is ready",
+      "summary": "MEEZA finished a 4 MW data centre in Qatar in eight months. It is made for AI and cloud computing.",
+      "why": "MEEZA plans to grow to more than 60 MW in total. Each new site will add to electricity demand.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-29",
+        "url": "https://www.saudigulfprojects.com/2026/12/meeza-m-vault-8-4mw-data-centre-completed-eight-months-qatar/"
+       }
+      ],
+      "tag": "Data centres"
+     },
+     {
       "title": "Power lines for the Dukhan solar plant",
       "summary": "Kahramaa awarded contracts worth over QAR 2.2 billion in June. They will connect the 2 GW Dukhan solar plant to the grid.",
-      "why": "We found no new Kahramaa solar news today. The June report gives no finish date for this work.",
+      "why": "This link must be ready before the plant can send all its power. The June report gives no finish date.",
       "sources": [
        {
         "name": "SaudiGulf Projects",
@@ -191,33 +216,6 @@
       ],
       "tag": "Solar",
       "background": true
-     },
-     {
-      "title": "Kahramaa spends on power and water networks",
-      "summary": "Kahramaa signed contracts worth more than QAR 3 billion in November. They will extend networks and connect citizens' land plots.",
-      "why": "These networks carry power to new homes. This is the latest large Kahramaa item we found.",
-      "sources": [
-       {
-        "name": "SaudiGulf Projects",
-        "date": "2026-11-26",
-        "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
-       }
-      ],
-      "tag": "Power grid",
-      "background": true
-     },
-     {
-      "title": "Qatar plans to buy more US gas",
-      "summary": "QatarEnergy plans to contract another 7 to 10 million tonnes a year, an Al Jazeera opinion article says. Deals made in October start around 2030.",
-      "why": "Gas from the US does not pass through Hormuz. It gives Qatar a second way to serve its customers.",
-      "sources": [
-       {
-        "name": "Al Jazeera (opinion article)",
-        "date": "2026-12-23",
-        "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it"
-       }
-      ],
-      "tag": "Gas"
      }
     ],
     "ai": [
@@ -235,17 +233,17 @@
       "tag": "Power demand"
      },
      {
-      "title": "India's AI computers need more power",
-      "summary": "Data centres there could use 50 TWh of electricity in 2030. In 2025 they used about 10 TWh.",
-      "why": "Some sites may have to wait for new transformers or power lines. The grid can be the slowest part of a project.",
+      "title": "AI will help drilling teams",
+      "summary": "Jaidah Energy won a five-year contract that starts in January 2027. Its AI will look for early signs of drilling problems.",
+      "why": "Engineers will still check the results and advise the team. The company expects safer work, but gave no test results.",
       "sources": [
        {
-        "name": "Dataconomy, citing World Energy Council India",
-        "date": "2026-12-28",
-        "url": "https://dataconomy.com/2026/12/28/indias-ai-data-centre-boom-faces-power-water-and-jobs"
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-29",
+        "url": "https://www.saudigulfprojects.com/2026/12/jaidah-energy-five-year-ai-real-time-drilling-optimization-contract-qatari-riyal/"
        }
       ],
-      "tag": "Power demand"
+      "tag": "Oil and gas"
      },
      {
       "title": "AI will search for better solar materials",
@@ -335,7 +333,7 @@
      {
       "title": "What solar employers ask for",
       "summary": "A Doha job advert asked for an MMUP engineer certificate and Kahramaa approval experience. Others prefer a Qatar driving licence.",
-      "why": "These three things can put you ahead of other applicants.",
+      "why": "Check that you have these before you apply. Adverts can close quickly.",
       "sources": [
        {
         "name": "Glassdoor, May 2026 page",
@@ -347,18 +345,17 @@
       "background": true
      },
      {
-      "title": "Battery and grid experts earn more",
-      "summary": "Pay for general solar engineers is steady. Pay for battery and grid specialists is still going up.",
-      "why": "Adding battery skills to solar design is a strong next step.",
+      "title": "Oman's water project will need people",
+      "summary": "An early estimate says the Wadi Dayqah project could create about 1,500 jobs. About 705 would be for Omanis.",
+      "why": "The figure includes indirect jobs. Training programmes are planned, so watch the partners EDF and ONEIC.",
       "sources": [
        {
-        "name": "MGCG salary guide",
-        "date": "2026-08-07",
-        "url": "https://mgcg.co/renewable-energy-engineer-salaries-gcc/"
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-22",
+        "url": "https://www.saudigulfprojects.com/2026/12/edf-led-consortium-wadi-dayqah-pumped-hydro-oman-2000-mw-ro-1-36-billion/"
        }
       ],
-      "tag": "Gulf",
-      "background": true
+      "tag": "Gulf"
      },
      {
       "title": "Skilled people are hard to find",
