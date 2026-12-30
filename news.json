@@ -1,0 +1,717 @@
+{
+ "editions": [
+  {
+   "date": "2026-12-30",
+   "updated": "2026-12-30T06:44:02+03:00",
+   "headline": "Battery storage heads for another big year",
+   "standfirst": "The world added a lot of energy storage in 2026, and forecasters expect even more in 2027.",
+   "lead": {
+    "paras": [
+     "The world installed nearly 500 GWh of energy storage in 2026, says Benchmark Minerals. BloombergNEF expects nearly 640 GWh in 2027.",
+     "Growth continues even though storage batteries now cost more than last year. Most are lithium batteries, which usually give power for up to eight hours. New types that last for days are now reaching their first customers."
+    ],
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "date": "2026-12-28",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter"
+     },
+     {
+      "name": "BloombergNEF",
+      "date": "2026-12-01",
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Oil, one barrel",
+     "value": "$89.37",
+     "change": "down 78 cents Tuesday",
+     "source": {
+      "name": "Oklahoma Energy Today",
+      "date": "2026-12-29",
+      "url": "https://okenergytoday.com/2026/12/oil-prices-fall-below-90-despite-more-iranian-attacks-on-tankers/"
+     }
+    },
+    {
+     "label": "Gas by ship to Asia, per MMBtu",
+     "value": "$20.80",
+     "change": "down $1.70",
+     "source": {
+      "name": "Energy Intelligence",
+      "date": "2026-12-24",
+      "url": "https://www.energyintel.com/000001a2-a571-d558-a7f2-ed75d0db0000"
+     }
+    },
+    {
+     "label": "Solar panels, per watt",
+     "value": "$0.112",
+     "change": "no change",
+     "source": {
+      "name": "InfoLink",
+      "date": "2026-12-28",
+      "url": "https://now.solar/2026/12/28/solar-panel-prices-hold-firm-in-china-as-us-market-edges-higher-green-building-africa/"
+     }
+    },
+    {
+     "label": "Solar batteries, per kWh",
+     "value": "$89",
+     "change": "up 23% in a year",
+     "source": {
+      "name": "BloombergNEF",
+      "date": "2026-12-01",
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Solid-state batteries: a slow start",
+    "prefix": "",
+    "suffix": " GWh",
+    "note": "World output per year. 2027 and 2030 are forecasts.",
+    "source": {
+     "name": "Shanghai Metals Market",
+     "date": "2026-12-28",
+     "url": "https://news.metal.com/newscontent/SPPKAWXXV6GIJAQIDLYRVX7MLN2LCMRUTXTOQEY-solid-state-battery-progress-lags-in-2026-ahead-of-2027-demos"
+    },
+    "bars": [
+     {
+      "label": "2026",
+      "value": 0.1
+     },
+     {
+      "label": "2027",
+      "value": 1.5
+     },
+     {
+      "label": "2030",
+      "value": 11.4,
+      "highlight": true
+     }
+    ]
+   },
+   "sections": {
+    "world": [
+     {
+      "title": "India looks at batteries for rooftop solar",
+      "summary": "One national scheme has added about 22 GW of rooftop solar. A senior official says batteries near local transformers could help the grid.",
+      "why": "Extra solar power can flow backwards and disturb local lines. This is an idea so far, not a final plan.",
+      "sources": [
+       {
+        "name": "IntelliNews via Yahoo",
+        "date": "2026-12-27",
+        "url": "https://www.yahoo.com/news/world/articles/india-add-battery-storage-rooftop-043620235.html"
+       }
+      ]
+     },
+     {
+      "title": "Oil falls back below $90",
+      "summary": "Brent oil closed at $89.37 on Tuesday. It rose earlier after new attacks on ships near Hormuz, but the rise did not last.",
+      "why": "Prices can turn within one day. Check fuel costs again before comparing a generator with solar.",
+      "sources": [
+       {
+        "name": "Oklahoma Energy Today",
+        "date": "2026-12-29",
+        "url": "https://okenergytoday.com/2026/12/oil-prices-fall-below-90-despite-more-iranian-attacks-on-tankers/"
+       }
+      ]
+     }
+    ],
+    "gcc": [
+     {
+      "title": "A large farm company chooses solar",
+      "summary": "Emerge signed a 25-year deal to supply solar power to Al Watania Agri. The plant in Al Jouf will be 17.25 MW.",
+      "why": "In this type of deal, the customer pays for the electricity, not for the panels. The finish date was not given.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-28",
+        "url": "https://www.saudigulfprojects.com/2026/12/emerge-al-watania-agri-17-25mwp-solar-ppa-al-jouf-saudi-arabia/"
+       }
+      ],
+      "tag": "Saudi Arabia"
+     }
+    ],
+    "qatar": [
+     {
+      "title": "Kahramaa spends on power and water networks",
+      "summary": "Kahramaa signed contracts worth more than QAR 3 billion in November. They will extend networks and connect citizens' land plots.",
+      "why": "We found no new Kahramaa solar news today. This network work is the latest large item we found.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-11-26",
+        "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
+       }
+      ],
+      "tag": "Power grid",
+      "background": true
+     },
+     {
+      "title": "Qatar plans to buy more US gas",
+      "summary": "QatarEnergy plans to contract another 7 to 10 million tonnes a year, an Al Jazeera opinion article says. Deals made in October start around 2030.",
+      "why": "Gas from the US does not pass through Hormuz. It gives Qatar a second way to serve its customers.",
+      "sources": [
+       {
+        "name": "Al Jazeera (opinion article)",
+        "date": "2026-12-23",
+        "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it"
+       }
+      ],
+      "tag": "Gas"
+     }
+    ],
+    "ai": [
+     {
+      "title": "India's AI computers need more power",
+      "summary": "Data centres there could use 50 TWh of electricity in 2030. In 2025 they used about 10 TWh.",
+      "why": "Some sites may have to wait for new transformers or power lines. The grid can be the slowest part of a project.",
+      "sources": [
+       {
+        "name": "Dataconomy, citing World Energy Council India",
+        "date": "2026-12-28",
+        "url": "https://dataconomy.com/2026/12/28/indias-ai-data-centre-boom-faces-power-water-and-jobs"
+       }
+      ],
+      "tag": "Power demand"
+     },
+     {
+      "title": "Google orders a very large battery",
+      "summary": "Google agreed a $1 billion deal with Form Energy for a 30 GWh battery. It was announced in February.",
+      "why": "Computer centres are becoming big battery customers. Their projects need both grid and storage skills.",
+      "sources": [
+       {
+        "name": "TechCrunch",
+        "date": "2026-12-28",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter"
+       }
+      ],
+      "tag": "Batteries",
+      "background": true
+     },
+     {
+      "title": "AI will search for better solar materials",
+      "summary": "Hitachi and Kyoto University started a project that runs until March 2029. AI will suggest new materials and the next tests to run.",
+      "why": "It could shorten years of lab work. The goal is a new type of solar cell without lead.",
+      "sources": [
+       {
+        "name": "Perovskite-Info",
+        "date": "2026-12-24",
+        "url": "https://www.perovskite-info.com/hitachi-and-kyoto-university-launch-ai-project-speed-lead-free-perovskite-solar"
+       }
+      ],
+      "tag": "Research"
+     }
+    ],
+    "next": [
+     {
+      "title": "Solid-state batteries still need time",
+      "summary": "These batteries use a solid material inside, not a liquid. Six Chinese companies plan to test them in vehicles in 2027.",
+      "why": "One research firm expects large growth only in 2031 or 2032. Do not plan a solar project around them yet.",
+      "sources": [
+       {
+        "name": "Shanghai Metals Market",
+        "date": "2026-12-28",
+        "url": "https://news.metal.com/newscontent/SPPKAWXXV6GIJAQIDLYRVX7MLN2LCMRUTXTOQEY-solid-state-battery-progress-lags-in-2026-ahead-of-2027-demos"
+       }
+      ],
+      "tag": "Tests in 2027"
+     },
+     {
+      "title": "Iron batteries that run for 100 hours",
+      "summary": "Ore Energy tested a 100-hour battery in France. It has a deal for a 1 GWh battery in the Netherlands, starting in 2028.",
+      "why": "It uses iron and air. It is meant for long periods with little sun or wind.",
+      "sources": [
+       {
+        "name": "TechCrunch",
+        "date": "2026-12-28",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter"
+       }
+      ],
+      "tag": "Expected 2028"
+     },
+     {
+      "title": "Batteries made with sodium",
+      "summary": "China's CATL began shipping large sodium batteries for the grid in December. Sodium is cheap and easy to find.",
+      "why": "They need less cooling, which could help in hot countries. Today each cell still costs more than a normal solar battery cell.",
+      "sources": [
+       {
+        "name": "American Ceramic Society",
+        "date": "2026-12-18",
+        "url": "https://ceramics.org/ceramic-tech-today/sodium-ion-batteries-developments-2026/"
+       },
+       {
+        "name": "Circunomics",
+        "date": "2026-12-11",
+        "url": "https://www.circunomics.com/blog/battery-market-2026-in-review-pricier-storage-busier-grids-and-a-passport-on-schedule"
+       }
+      ],
+      "tag": "Starting now"
+     }
+    ],
+    "career": [
+     {
+      "title": "Ten companies to watch",
+      "summary": "Ten companies won Kahramaa's November network contracts. They include Larsen & Toubro, Elsewedy Cables, LS Cable and Voltage Engineering.",
+      "why": "Check the job pages on their own websites. The report does not mention hiring.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-11-26",
+        "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
+       }
+      ],
+      "tag": "Qatar spotlight",
+      "background": true
+     },
+     {
+      "title": "What solar employers ask for",
+      "summary": "A Doha job advert asked for an MMUP engineer certificate and Kahramaa approval experience. Others prefer a Qatar driving licence.",
+      "why": "These three things can put you ahead of other applicants.",
+      "sources": [
+       {
+        "name": "Glassdoor, 2026 adverts",
+        "date": "",
+        "url": "https://www.glassdoor.com/Job/doha-solar-jobs-SRCH_IL.0,4_IC3527223_KO5,10.htm"
+       }
+      ],
+      "tag": "Qatar spotlight"
+     },
+     {
+      "title": "Battery and grid experts earn more",
+      "summary": "Pay for general solar engineers is steady. Pay for battery and grid specialists is still going up.",
+      "why": "Adding battery skills to solar design is a strong next step.",
+      "sources": [
+       {
+        "name": "MGCG salary guide",
+        "date": "2026-08-07",
+        "url": "https://mgcg.co/renewable-energy-engineer-salaries-gcc/"
+       }
+      ],
+      "tag": "Gulf",
+      "background": true
+     },
+     {
+      "title": "Skilled people are hard to find",
+      "summary": "About 6 in 10 energy companies and experts report a lack of skilled workers. Electricity jobs grew almost 6% in 2025.",
+      "why": "Solar, battery and electrical skills are wanted in many countries, not only in Qatar.",
+      "sources": [
+       {
+        "name": "IEA",
+        "date": "2026-12-15",
+        "url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty"
+       }
+      ],
+      "tag": "Worldwide"
+     }
+    ]
+   },
+   "skill": {
+    "title": "Battery system design",
+    "steps": [
+     "Learn to size a battery: power needed (kW) × hours = energy (kWh), plus about 20% extra.",
+     "Learn battery safety: heat, spacing, ventilation and fire protection.",
+     "Make one full sample design, with a load list, a wiring diagram and the cost. Show it in interviews."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "updated": "2026-12-29T15:25:23+03:00",
+   "headline": "Dubai plans solar power after dark",
+   "standfirst": "A huge new project will store sunshine in batteries and use it in the evening, at a record-low price.",
+   "lead": {
+    "paras": [
+     "Dubai's power company, DEWA, chose Masdar to build it on 10 December. It has 3.2 GW of solar panels. Full batteries can give power for about six hours.",
+     "Each kWh will cost about 2.5 US cents, or 9 Qatari dirhams. DEWA says this is the lowest price in the world for solar with batteries. The final contract was not yet reported as signed."
+    ],
+    "sources": [
+     {
+      "name": "pv magazine",
+      "date": "2026-12-10",
+      "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/"
+     },
+     {
+      "name": "Energetica India",
+      "date": "2026-12-12",
+      "url": "https://now.solar/2026/12/12/dewa-sets-record-tariff-for-3-2-gw-solar-9-6-gwh-bess-project-energetica-india-magazine/"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Oil, one barrel",
+     "value": "$91.37",
+     "change": "up 49% in a year",
+     "source": {
+      "name": "Fortune",
+      "date": "2026-12-28",
+      "url": "https://fortune.com/article/price-of-oil-12-28-2026/"
+     }
+    },
+    {
+     "label": "Gas by ship to Asia, per MMBtu",
+     "value": "$20.80",
+     "change": "down $1.70",
+     "source": {
+      "name": "Energy Intelligence",
+      "date": "2026-12-24",
+      "url": "https://www.energyintel.com/000001a2-a571-d558-a7f2-ed75d0db0000"
+     }
+    },
+    {
+     "label": "Solar panels, per watt",
+     "value": "$0.112",
+     "change": "no change",
+     "source": {
+      "name": "InfoLink",
+      "date": "2026-12-28",
+      "url": "https://now.solar/2026/12/28/solar-panel-prices-hold-firm-in-china-as-us-market-edges-higher-green-building-africa/"
+     }
+    },
+    {
+     "label": "Solar batteries, per kWh",
+     "value": "$89",
+     "change": "up 23% in a year",
+     "source": {
+      "name": "BloombergNEF",
+      "date": "2026-12-01",
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Battery price by region",
+    "prefix": "$",
+    "suffix": "",
+    "note": "US$ per kWh, all battery types, 2026.",
+    "source": {
+     "name": "BloombergNEF",
+     "date": "2026-12-01",
+     "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+    },
+    "bars": [
+     {
+      "label": "China",
+      "value": 88,
+      "highlight": true
+     },
+     {
+      "label": "India",
+      "value": 121
+     },
+     {
+      "label": "Europe",
+      "value": 130
+     },
+     {
+      "label": "North America",
+      "value": 145
+     }
+    ]
+   },
+   "sections": {
+    "world": [
+     {
+      "title": "Batteries now cost more",
+      "summary": "Solar storage batteries cost 23% more than last year. Demand is high and raw materials cost more.",
+      "why": "Ask suppliers how long a battery price is valid. China plans to end a tax refund on battery exports in January.",
+      "sources": [
+       {
+        "name": "BloombergNEF",
+        "date": "2026-12-01",
+        "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+       }
+      ]
+     },
+     {
+      "title": "Solar panels stay cheap",
+      "summary": "Panels cost about 11 US cents per watt outside China. Prices did not move before the new year.",
+      "why": "Panels for a 100 kW system cost about $11,200 before shipping.",
+      "sources": [
+       {
+        "name": "InfoLink via Green Building Africa",
+        "date": "2026-12-28",
+        "url": "https://now.solar/2026/12/28/solar-panel-prices-hold-firm-in-china-as-us-market-edges-higher-green-building-africa/"
+       }
+      ]
+     },
+     {
+      "title": "Oil stays near $91",
+      "summary": "Ship attacks near the Strait of Hormuz pushed the price up. Hopes of US-Iran talks pulled it down.",
+      "why": "Costly fuel makes generators more expensive to run, so solar saves more.",
+      "sources": [
+       {
+        "name": "Fortune",
+        "date": "2026-12-28",
+        "url": "https://fortune.com/article/price-of-oil-12-28-2026/"
+       },
+       {
+        "name": "Eastern Herald, citing Reuters",
+        "date": "2026-12-28",
+        "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/"
+       }
+      ]
+     }
+    ],
+    "gcc": [
+     {
+      "title": "Two big solar plants planned",
+      "summary": "20 companies can now compete to build them. Together they will make up to 1.9 GW.",
+      "why": "More work is coming for engineers and suppliers.",
+      "sources": [
+       {
+        "name": "pv magazine India",
+        "date": "2026-12-16",
+        "url": "http://www.pv-magazine-india.com/2026/12/16/saudi-arabia-reveals-qualified-bidders-for-1-9-gw-pv-tender/"
+       }
+      ],
+      "tag": "Saudi Arabia"
+     },
+     {
+      "title": "A big battery goal for 2030",
+      "summary": "The goal is 48 GWh of batteries. The first deals, for 8 GWh, were signed in August.",
+      "why": "Battery skills will be needed across the Gulf.",
+      "sources": [
+       {
+        "name": "Energy Intelligence",
+        "date": "2026-10-24",
+        "url": "https://www.energyintel.com/000001a0-d2d1-d1bc-a7f8-ffdd7f860000"
+       },
+       {
+        "name": "ESS News",
+        "date": "2026-08-24",
+        "url": "https://www.ess-news.com/2026/08/24/saudi-arabia-awards-1-16-billion-for-8-gwh-of-battery-storage-acwa-power-engie-win-big/"
+       }
+      ],
+      "tag": "Saudi Arabia",
+      "background": true
+     },
+     {
+      "title": "New solar and grid work",
+      "summary": "New contracts include a $160 million power grid project and design work for a solar plant.",
+      "why": "New solar plants need grid engineers too.",
+      "sources": [
+       {
+        "name": "MEED Oman page (subscription)",
+        "date": "2026-12-18",
+        "url": "https://www.meed.com/countries/oman?location=4911"
+       }
+      ],
+      "tag": "Oman"
+     }
+    ],
+    "qatar": [
+     {
+      "title": "Most gas plants are working again",
+      "summary": "Almost all undamaged units at Ras Laffan are running. Repairs to the others will take until 2029.",
+      "why": "Ships near Hormuz are still being attacked, so solar equipment may arrive late.",
+      "sources": [
+       {
+        "name": "CNBC",
+        "date": "2026-12-05",
+        "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+       },
+       {
+        "name": "MSN, citing Bloomberg",
+        "date": "2026-12-16",
+        "url": "https://www.msn.com/en-in/news/other/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz/ar-AA2jFJkM"
+       },
+       {
+        "name": "gCaptain / Bloomberg",
+        "date": "2026-12-08",
+        "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
+       }
+      ],
+      "tag": "Gas"
+     },
+     {
+      "title": "Solar tube saves ground space",
+      "summary": "A test in Doha compared solar panels on poles for one year. A standing tube made the most power for the space it used.",
+      "why": "It could suit street lights and cameras. Normal panels are still best for most roofs.",
+      "sources": [
+       {
+        "name": "Solarbytes",
+        "date": "2026-12-21",
+        "url": "https://now.solar/2026/12/21/qatar-researchers-test-a-footprint-based-metric-for-pole-mounted-pv-solarbytes/"
+       }
+      ],
+      "tag": "Research"
+     },
+     {
+      "title": "Credit for extra solar power",
+      "summary": "Kahramaa gives QAR 0.237 credit for each extra kWh you send to the grid.",
+      "why": "We found no new Kahramaa solar news this month. Check the rate before you use it.",
+      "sources": [
+       {
+        "name": "Arady",
+        "date": "2026-11-11",
+        "url": "https://arady.qa/en/research/solar-panels-qatar"
+       },
+       {
+        "name": "The Peninsula",
+        "date": "2026-04-12",
+        "url": "https://thepeninsulaqatar.com/article/12/04/2026/kahramaas-besolar-service-boosts-qatars-shift-to-renewable-energy"
+       }
+      ],
+      "tag": "Home solar",
+      "background": true
+     }
+    ],
+    "ai": [
+     {
+      "title": "AI will search for better solar materials",
+      "summary": "Hitachi and Kyoto University started a project that runs until March 2029. AI will suggest new materials and the next tests to run.",
+      "why": "It could shorten years of lab work. The goal is a new type of solar cell without lead.",
+      "sources": [
+       {
+        "name": "Perovskite-Info",
+        "date": "2026-12-24",
+        "url": "https://www.perovskite-info.com/hitachi-and-kyoto-university-launch-ai-project-speed-lead-free-perovskite-solar"
+       }
+      ],
+      "tag": "Research"
+     },
+     {
+      "title": "AI computers need much more power",
+      "summary": "Data centres will use twice as much electricity by 2030, says the International Energy Agency (IEA).",
+      "why": "They need power day and night. That means more grid, solar and battery projects.",
+      "sources": [
+       {
+        "name": "S&P Global",
+        "date": "2026-11-19",
+        "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/111926-ai-boom-set-to-double-data-center-power-demand-by-2030-iea"
+       }
+      ],
+      "tag": "Power demand",
+      "background": true
+     },
+     {
+      "title": "AI can decide when to use the battery",
+      "summary": "In a computer test, AI ran a solar, wind and battery system. It took about 15% less power from the grid.",
+      "why": "Smart control can save money without adding panels. It still needs testing on real sites.",
+      "sources": [
+       {
+        "name": "Bioengineer.org",
+        "date": "2026-11-09",
+        "url": "https://bioengineer.org/ai-managed-hybrid-solar-wind-battery-system-cuts-grid-import-in-simulation/"
+       }
+      ],
+      "tag": "Research",
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "title": "Two-layer solar panels",
+      "summary": "A US factory has started making them for sale. They turn up to 27% of sunlight into power. The lab record is 35.5%.",
+      "why": "More power from the same roof. Long life in Gulf heat still needs proof.",
+      "sources": [
+       {
+        "name": "Engineer Live",
+        "date": "2026-12-28",
+        "url": "https://now.solar/2026/12/28/perovskite-silicon-solar-cells-enter-commercial-scale-production-engineer-live/"
+       }
+      ],
+      "tag": "Expected 2027"
+     },
+     {
+      "title": "Batteries made with sodium",
+      "summary": "China's CATL began shipping large sodium batteries for the grid in December. Sodium is cheap and easy to find.",
+      "why": "They need less cooling, which could help in hot countries. Today each cell still costs more than a normal solar battery cell.",
+      "sources": [
+       {
+        "name": "American Ceramic Society",
+        "date": "2026-12-18",
+        "url": "https://ceramics.org/ceramic-tech-today/sodium-ion-batteries-developments-2026/"
+       },
+       {
+        "name": "Circunomics",
+        "date": "2026-12-11",
+        "url": "https://www.circunomics.com/blog/battery-market-2026-in-review-pricier-storage-busier-grids-and-a-passport-on-schedule"
+       }
+      ],
+      "tag": "Starting now"
+     },
+     {
+      "title": "Batteries that last for days",
+      "summary": "Noon Energy installed its first large battery that can store power for more than 100 hours.",
+      "why": "It could cover several cloudy days. Most batteries today give power for only a few hours.",
+      "sources": [
+       {
+        "name": "Mezha",
+        "date": "2026-12-29",
+        "url": "https://mezha.net/eng/news/mezha-fbb16b555618382a742c8618_energy_storage_is"
+       }
+      ],
+      "tag": "Early stage"
+     }
+    ],
+    "career": [
+     {
+      "title": "What solar employers ask for",
+      "summary": "A Doha job advert asked for an MMUP engineer certificate and Kahramaa approval experience. Others prefer a Qatar driving licence.",
+      "why": "These three things can put you ahead of other applicants.",
+      "sources": [
+       {
+        "name": "Glassdoor, 2026 adverts",
+        "date": "",
+        "url": "https://www.glassdoor.com/Job/doha-solar-jobs-SRCH_IL.0,4_IC3527223_KO5,10.htm"
+       }
+      ],
+      "tag": "Qatar spotlight"
+     },
+     {
+      "title": "Who you work for changes your pay",
+      "summary": "Engineer adverts, mostly from contractors, offer about QAR 5,900 to 9,000 a month. Kahramaa engineers reported about QAR 16,900.",
+      "why": "Large owners seem to pay more than contractors. The Kahramaa figure comes from only four people.",
+      "sources": [
+       {
+        "name": "Arady",
+        "date": "2026-12-10",
+        "url": "https://arady.qa/en/research/salaries-qatar-profession"
+       }
+      ],
+      "tag": "Qatar spotlight"
+     },
+     {
+      "title": "Battery and grid experts earn more",
+      "summary": "Pay for general solar engineers is steady. Pay for battery and grid specialists is still going up.",
+      "why": "Adding battery skills to solar design is a strong next step.",
+      "sources": [
+       {
+        "name": "MGCG salary guide",
+        "date": "2026-08-07",
+        "url": "https://mgcg.co/renewable-energy-engineer-salaries-gcc/"
+       }
+      ],
+      "tag": "Gulf",
+      "background": true
+     },
+     {
+      "title": "Skilled people are hard to find",
+      "summary": "About 6 in 10 energy companies and experts report a lack of skilled workers. Electricity jobs grew almost 6% in 2025.",
+      "why": "Solar, battery and electrical skills are wanted in many countries, not only in Qatar.",
+      "sources": [
+       {
+        "name": "IEA",
+        "date": "2026-12-15",
+        "url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty"
+       }
+      ],
+      "tag": "Worldwide"
+     }
+    ]
+   },
+   "skill": {
+    "title": "Battery system design",
+    "steps": [
+     "Learn to size a battery: power needed (kW) × hours = energy (kWh), plus about 20% extra.",
+     "Learn battery safety: heat, spacing, ventilation and fire protection.",
+     "Make one full sample design, with a load list, a wiring diagram and the cost. Show it in interviews."
+    ]
+   }
+  }
+ ]
+}
