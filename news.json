@@ -373,12 +373,22 @@
     ]
    },
    "skill": {
-    "title": "Battery system design",
+    "topic": "Battery system design",
+    "title": "plan for dust before you choose the size",
     "steps": [
-     "Learn to size a battery: power needed (kW) × hours = energy (kWh), plus about 20% extra.",
-     "Learn battery safety: heat, spacing, ventilation and fire protection.",
-     "Make one full sample design, with a load list, a wiring diagram and the cost. Show it in interviews."
-    ]
+     "Find how much energy the building uses in one day, in kWh.",
+     "Estimate how much power dust will take, then add panels to cover it. Example: you need 10 kW and expect a 20% loss. 10 ÷ 0.8 = 12.5 kW.",
+     "Compare the cost of extra panels with the cost of regular cleaning. Write the cleaning plan in your design."
+    ],
+    "paper": {
+     "finding": "A 2026 study sized an off-grid solar home in Dhahran, Saudi Arabia. With clean panels it needed 10.5 kW of solar and 5 batteries. With heavy dust it needed 21 kW and 9 batteries, and each kWh cost about 82% more.",
+     "limit": "These are computer results for one home. Heavy dust means panels left without enough cleaning.",
+     "source": {
+      "name": "Scientific Reports (free to read)",
+      "date": "2026-06-05",
+      "url": "https://www.nature.com/articles/s41598-026-56634-y"
+     }
+    }
    }
   },
   {

@@ -46,7 +46,7 @@ aside h2{font:700 17px Archivo,sans-serif;letter-spacing:0;padding-bottom:10px;b
 article{display:flex;flex-direction:column;gap:8px}h3{font-size:22px}article .t{color:var(--blue);font-size:14px;font-weight:600}
 .y{padding-top:2px}.y b{font-weight:650}
 .band{background:var(--pale)}.band .sec{border-top:0}
-#skill{border-top:1px solid var(--line);grid-column:2;padding-top:22px}#skill ol{margin:10px 0 0;padding-inline-start:22px}#skill li{padding:0 0 7px 4px}
+#skill{border-top:1px solid var(--line);grid-column:2;padding-top:22px}#skill ol{margin:10px 0 0;padding-inline-start:22px}#skill li{padding:0 0 7px 4px}#skill h3{margin-top:4px}.paper{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:16px 18px;margin-top:14px;display:grid;gap:8px;max-width:78ch}
 footer{border-top:3px solid var(--ink);padding-block:18px 50px;margin-top:0}
 @media(max-width:1000px){.sec{grid-template-columns:minmax(0,1fr)}#skill{grid-column:1}.g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.g,.g:has(>*){grid-template-columns:minmax(0,1fr)!important}}
@@ -73,7 +73,7 @@ const show=e=>{
  $('nums').replaceChildren(...e.numbers.map(x=>h('div','n',h('span','',x.label),h('strong','',x.value),h('span','s',link(x.source)),h('span','s',x.change))));
  const c=e.chart;$('chart').replaceChildren();if(c){const mx=Math.max(...c.bars.map(x=>x.value));$('chart').append(h('h2','',c.title),...c.bars.map(x=>{const i=h('i');i.style.width=x.value/mx*100+'%';return h('div','bar'+(x.highlight?' hi':''),h('span','',x.label),i,h('span','',(c.prefix||'')+x.value+(c.suffix||'')))}),h('p','s',c.note?c.note+' ':'',link(c.source)))}
  $('secs').replaceChildren(...S.map(([k,t,sub])=>{const l=e.sections[k]||[],s=h('section','w sec',h('div','',h('h2','',t),h('p','s',sub)),h('div','g',...l.map(story)));s.id=k;
-  if(k!=='career')return s;const q=e.skill;if(q){const b=h('div','',h('p','t s','Skill to build now'),h('h3','',q.title),h('ol','',...q.steps.map(x=>h('li','',x))));b.id='skill';s.append(b)}return h('div','band',s)}));
+  if(k!=='career')return s;const q=e.skill;if(q){const r=q.paper,b=h('div','',h('p','s',q.topic?'Skill of the week: '+q.topic:'Skill to build now'),h('h3','',(q.topic?"Today's lesson: ":'')+q.title),h('ol','',...q.steps.map(x=>h('li','',x))),r?h('div','paper',h('p','',h('b','','What research says: '),r.finding),r.limit?h('p','',h('b','','Keep in mind: '),r.limit):null,h('p','s','Read the paper: ',link(r.source))):null);b.id='skill';s.append(b)}return h('div','band',s)}));
  spy();
 };
 const spy=()=>{let k=null;const L=document.querySelectorAll('nav a');for(const a of L){const x=document.querySelector(a.hash);if(x&&x.getBoundingClientRect().top<120)k=a}L.forEach(a=>a.classList.toggle('on',a===k))};addEventListener('scroll',spy,{passive:true});
