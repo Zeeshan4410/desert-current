@@ -2,15 +2,20 @@
  "editions": [
   {
    "date": "2026-12-30",
-   "updated": "2026-12-30T06:44:02+03:00",
-   "headline": "Battery storage heads for another big year",
-   "standfirst": "The world added a lot of energy storage in 2026, and forecasters expect even more in 2027.",
+   "updated": "2026-12-30T10:06:29+03:00",
+   "headline": "Solar slows while battery storage grows",
+   "standfirst": "New solar building may fall in 2026 for the first time on record, but energy storage had a big year.",
    "lead": {
     "paras": [
-     "The world installed nearly 500 GWh of energy storage in 2026, says Benchmark Minerals. BloombergNEF expects nearly 640 GWh in 2027.",
-     "Growth continues even though storage batteries now cost more than last year. Most are lithium batteries, which usually give power for up to eight hours. New types that last for days are now reaching their first customers."
+     "Rystad Energy expects the world to add less new solar in 2026 than in 2025. That would be the first yearly fall on record. It expects growth of 4% in 2027.",
+     "Storage is moving the other way. Benchmark Minerals says nearly 500 GWh was installed in 2026. BloombergNEF expects nearly 640 GWh in 2027."
     ],
     "sources": [
+     {
+      "name": "PV Tech",
+      "date": "2026-12-24",
+      "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/"
+     },
      {
       "name": "TechCrunch",
       "date": "2026-12-28",
@@ -26,12 +31,12 @@
    "numbers": [
     {
      "label": "Oil, one barrel",
-     "value": "$89.37",
-     "change": "down 78 cents Tuesday",
+     "value": "$86.24",
+     "change": "down about 1% Wednesday",
      "source": {
-      "name": "Oklahoma Energy Today",
-      "date": "2026-12-29",
-      "url": "https://okenergytoday.com/2026/12/oil-prices-fall-below-90-despite-more-iranian-attacks-on-tankers/"
+      "name": "Trading Economics",
+      "date": "2026-12-30",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
      }
     },
     {
@@ -94,31 +99,56 @@
    "sections": {
     "world": [
      {
-      "title": "India looks at batteries for rooftop solar",
-      "summary": "One national scheme has added about 22 GW of rooftop solar. A senior official says batteries near local transformers could help the grid.",
-      "why": "Extra solar power can flow backwards and disturb local lines. This is an idea so far, not a final plan.",
+      "title": "Oil falls for a third day",
+      "summary": "Brent oil was near $86 on Wednesday morning. An industry report showed a large rise in US oil stocks.",
+      "why": "Official US data must still confirm the rise. Tension near Hormuz could push prices up again.",
       "sources": [
        {
-        "name": "IntelliNews via Yahoo",
-        "date": "2026-12-27",
-        "url": "https://www.yahoo.com/news/world/articles/india-add-battery-storage-rooftop-043620235.html"
+        "name": "Trading Economics",
+        "date": "2026-12-30",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
        }
       ]
      },
      {
-      "title": "Oil falls back below $90",
-      "summary": "Brent oil closed at $89.37 on Tuesday. It rose earlier after new attacks on ships near Hormuz, but the rise did not last.",
-      "why": "Prices can turn within one day. Check fuel costs again before comparing a generator with solar.",
+      "title": "India buys solar power for busy hours",
+      "summary": "India awarded 1.2 GW of renewable power backed by four hours of storage. Prices start at about $0.07 per kWh.",
+      "why": "Storage lets solar plants sell power when people need it most, not only at midday.",
       "sources": [
        {
-        "name": "Oklahoma Energy Today",
+        "name": "pv magazine",
+        "date": "2026-12-28",
+        "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/"
+       }
+      ]
+     },
+     {
+      "title": "India may add batteries to rooftop solar",
+      "summary": "India is studying storage for the next stage of its home solar scheme. The first stage has added about 22 GW.",
+      "why": "Nothing is approved yet. The government has not announced targets, money or dates.",
+      "sources": [
+       {
+        "name": "SolarQuarter",
         "date": "2026-12-29",
-        "url": "https://okenergytoday.com/2026/12/oil-prices-fall-below-90-despite-more-iranian-attacks-on-tankers/"
+        "url": "https://solarquarter.com/2026/12/29/india-considers-energy-storage-integration-under-pm-surya-ghar-2-0-eyes-higher-targets-and-financial-outlay"
        }
       ]
      }
     ],
     "gcc": [
+     {
+      "title": "Solar glass factory planned in Oman",
+      "summary": "Chinese company Flat Glass plans a factory in Duqm. It expects building work to take about 24 months.",
+      "why": "Glass is a main part of every solar panel. A local factory could shorten the supply route for Gulf panel makers.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-29",
+        "url": "https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman/"
+       }
+      ],
+      "tag": "Oman"
+     },
      {
       "title": "A large farm company chooses solar",
       "summary": "Emerge signed a 25-year deal to supply solar power to Al Watania Agri. The plant in Al Jouf will be 17.25 MW.",
@@ -131,13 +161,41 @@
        }
       ],
       "tag": "Saudi Arabia"
+     },
+     {
+      "title": "Oman and China agree on batteries",
+      "summary": "Nama Holding and China's State Grid signed a first agreement in November. It covers 1 GW of batteries in Duqm and Ibri.",
+      "why": "The cost and dates are not public. Oman aims for about 3 GW of storage by 2030.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-11-02",
+        "url": "https://www.saudigulfprojects.com/2026/11/nama-holding-state-grid-1gw-battery-energy-storage-duqm-ibri-oman/"
+       }
+      ],
+      "tag": "Oman",
+      "background": true
      }
     ],
     "qatar": [
      {
+      "title": "Power lines for the Dukhan solar plant",
+      "summary": "Kahramaa awarded contracts worth over QAR 2.2 billion in June. They will connect the 2 GW Dukhan solar plant to the grid.",
+      "why": "We found no new Kahramaa solar news today. The June report gives no finish date for this work.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-06-24",
+        "url": "https://www.saudigulfprojects.com/2026/06/qatar-awards-over-604-million-in-contracts-for-dukhan-solar-project-grid-connection-infrastructure/"
+       }
+      ],
+      "tag": "Solar",
+      "background": true
+     },
+     {
       "title": "Kahramaa spends on power and water networks",
       "summary": "Kahramaa signed contracts worth more than QAR 3 billion in November. They will extend networks and connect citizens' land plots.",
-      "why": "We found no new Kahramaa solar news today. This network work is the latest large item we found.",
+      "why": "These networks carry power to new homes. This is the latest large Kahramaa item we found.",
       "sources": [
        {
         "name": "SaudiGulf Projects",
@@ -164,6 +222,19 @@
     ],
     "ai": [
      {
+      "title": "Japan needs more power for AI",
+      "summary": "Japan wants about 15 GW of power supply for AI computer centres by fiscal 2031. The existing grid forecast covers only about 4 GW.",
+      "why": "The rest depends on new sites and faster grid connections. These are goals, not power that exists today.",
+      "sources": [
+       {
+        "name": "TechTimes",
+        "date": "2026-12-28",
+        "url": "https://techtimes.com/articles/333033/20261228/japan-ai-data-center-plan-approved-grid-forecast-covers-only-about-4-15-gw-power-goal.htm"
+       }
+      ],
+      "tag": "Power demand"
+     },
+     {
       "title": "India's AI computers need more power",
       "summary": "Data centres there could use 50 TWh of electricity in 2030. In 2025 they used about 10 TWh.",
       "why": "Some sites may have to wait for new transformers or power lines. The grid can be the slowest part of a project.",
@@ -177,20 +248,6 @@
       "tag": "Power demand"
      },
      {
-      "title": "Google orders a very large battery",
-      "summary": "Google agreed a $1 billion deal with Form Energy for a 30 GWh battery. It was announced in February.",
-      "why": "Computer centres are becoming big battery customers. Their projects need both grid and storage skills.",
-      "sources": [
-       {
-        "name": "TechCrunch",
-        "date": "2026-12-28",
-        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter"
-       }
-      ],
-      "tag": "Batteries",
-      "background": true
-     },
-     {
       "title": "AI will search for better solar materials",
       "summary": "Hitachi and Kyoto University started a project that runs until March 2029. AI will suggest new materials and the next tests to run.",
       "why": "It could shorten years of lab work. The goal is a new type of solar cell without lead.",
@@ -199,12 +256,30 @@
         "name": "Perovskite-Info",
         "date": "2026-12-24",
         "url": "https://www.perovskite-info.com/hitachi-and-kyoto-university-launch-ai-project-speed-lead-free-perovskite-solar"
+       },
+       {
+        "name": "pv magazine",
+        "date": "2026-12-29",
+        "url": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/"
        }
       ],
       "tag": "Research"
      }
     ],
     "next": [
+     {
+      "title": "A smaller transformer for AI centres",
+      "summary": "A transformer changes the voltage of electricity. A new electronic type can feed AI computers directly with 800-volt power.",
+      "why": "One unit replaces several machines. It still costs more, and there are no common grid rules for it yet.",
+      "sources": [
+       {
+        "name": "Energy-Storage.news",
+        "date": "2026-12-04",
+        "url": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/"
+       }
+      ],
+      "tag": "Early use"
+     },
      {
       "title": "Solid-state batteries still need time",
       "summary": "These batteries use a solid material inside, not a liquid. Six Chinese companies plan to test them in vehicles in 2027.",
@@ -217,19 +292,6 @@
        }
       ],
       "tag": "Tests in 2027"
-     },
-     {
-      "title": "Iron batteries that run for 100 hours",
-      "summary": "Ore Energy tested a 100-hour battery in France. It has a deal for a 1 GWh battery in the Netherlands, starting in 2028.",
-      "why": "It uses iron and air. It is meant for long periods with little sun or wind.",
-      "sources": [
-       {
-        "name": "TechCrunch",
-        "date": "2026-12-28",
-        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter"
-       }
-      ],
-      "tag": "Expected 2028"
      },
      {
       "title": "Batteries made with sodium",
@@ -252,10 +314,15 @@
     ],
     "career": [
      {
-      "title": "Ten companies to watch",
-      "summary": "Ten companies won Kahramaa's November network contracts. They include Larsen & Toubro, Elsewedy Cables, LS Cable and Voltage Engineering.",
-      "why": "Check the job pages on their own websites. The report does not mention hiring.",
+      "title": "Three companies won Kahramaa work twice",
+      "summary": "Larsen & Toubro, LS Cable and Voltage Engineering won contracts in both June and November. The June work is for the Dukhan solar plant.",
+      "why": "Check the job pages on their own websites. The reports do not mention hiring.",
       "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-06-24",
+        "url": "https://www.saudigulfprojects.com/2026/06/qatar-awards-over-604-million-in-contracts-for-dukhan-solar-project-grid-connection-infrastructure/"
+       },
        {
         "name": "SaudiGulf Projects",
         "date": "2026-11-26",
@@ -271,12 +338,13 @@
       "why": "These three things can put you ahead of other applicants.",
       "sources": [
        {
-        "name": "Glassdoor, 2026 adverts",
+        "name": "Glassdoor, May 2026 page",
         "date": "",
         "url": "https://www.glassdoor.com/Job/doha-solar-jobs-SRCH_IL.0,4_IC3527223_KO5,10.htm"
        }
       ],
-      "tag": "Qatar spotlight"
+      "tag": "Qatar spotlight",
+      "background": true
      },
      {
       "title": "Battery and grid experts earn more",
