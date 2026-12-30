@@ -115,11 +115,10 @@ const draw=()=>{const d=document.documentElement;d.lang=lang;d.dir=lang==='en'?'
  if(all.length){$('pick').replaceChildren(...all.map((e,i)=>{const o=h('option','',(i?'':L.latest)+day(e.date,{weekday:lang==='ar'?undefined:'short',day:'numeric',month:'short'}));o.value=i;return o}));show(all[cur])}d.classList.remove('wait')};
 const setLang=async(l,save)=>{if(l!=='en'){
   try{cache[l]??=await fetch(l+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()})}catch{l='en'}}
- lang=l;L=U[l];D=cache[l]||{};if(save){try{localStorage.setItem('dc-lang',l)}catch{}const u=new URL(location);l==='en'?u.searchParams.delete('lang'):u.searchParams.set('lang',l);try{history.replaceState(null,'',u)}catch{}}draw()};
+ lang=l;L=U[l];D=cache[l]||{};if(save){try{localStorage.setItem('dc-lang',l)}catch{}}draw()};
 document.querySelectorAll('#lang button').forEach(b=>b.onclick=()=>setLang(b.value,true));
-const go=i=>{show(all[i]);const u=new URL(location);i>0?u.searchParams.set('day',all[i].date):u.searchParams.delete('day');try{history.replaceState(null,'',u)}catch{}};
-$('pick').onchange=()=>go(+$('pick').value);$('older').onclick=()=>go(cur+1);$('newer').onclick=()=>go(cur-1);
-fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{all=d.editions;cur=Math.max(0,all.findIndex(e=>e.date===new URLSearchParams(location.search).get('day')));const w=document.documentElement.lang;await setLang(U[w]?w:'en');if(location.hash)document.querySelector(location.hash)?.scrollIntoView();
+$('pick').onchange=()=>show(all[$('pick').value]);$('older').onclick=()=>show(all[cur+1]);$('newer').onclick=()=>show(all[cur-1]);
+fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{all=d.editions;const w=document.documentElement.lang;await setLang(U[w]?w:'en',!!location.search);if(location.search)try{history.replaceState(null,'',location.pathname+location.hash)}catch{}if(location.hash)document.querySelector(location.hash)?.scrollIntoView();
 }).catch(()=>{document.documentElement.lang='en';document.documentElement.dir='ltr';document.documentElement.classList.remove('wait');if(!$('lead').children.length){$('head').textContent="Today's news did not load";$('stand').textContent='Please reload the page.'}});
 }
 </script></body></html>
