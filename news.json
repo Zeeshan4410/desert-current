@@ -1,6 +1,346 @@
 {
  "editions": [
   {
+   "date": "2026-12-31",
+   "updated": "2026-12-31T06:46:29+03:00",
+   "headline": "Oman opens wind and solar plants",
+   "standfirst": "Two wind farms and one solar plant are now running, and an oil company will buy their power.",
+   "lead": {
+    "paras": [
+     "Oman has opened the Riyah 1 and Riyah 2 wind farms and the North Oman Solar plant. Together they can send out 327 MW. All three are already selling power.",
+     "Petroleum Development Oman, an oil and gas producer, will buy the power for 18 years. Wind can also work after sunset, so it supports the solar plant."
+    ],
+    "sources": [
+     {
+      "name": "SaudiGulf Projects",
+      "date": "2026-12-30",
+      "url": "https://www.saudigulfprojects.com/2026/12/riyah-1-riyah-2-north-oman-solar-327-mw-inaugurated-pdo-oqae-totalenergies/"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Oil, one barrel",
+     "value": "$87.37",
+     "change": "up about 3.6% Thursday",
+     "source": {
+      "name": "Trading Economics",
+      "date": "2026-12-31",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+     }
+    },
+    {
+     "label": "Gas by ship to Asia, per MMBtu",
+     "value": "$20.80",
+     "change": "down $1.70",
+     "source": {
+      "name": "Energy Intelligence",
+      "date": "2026-12-24",
+      "url": "https://www.energyintel.com/000001a2-a571-d558-a7f2-ed75d0db0000"
+     }
+    },
+    {
+     "label": "Solar panels, per watt",
+     "value": "$0.112",
+     "change": "no change",
+     "source": {
+      "name": "InfoLink",
+      "date": "2026-12-28",
+      "url": "https://now.solar/2026/12/28/solar-panel-prices-hold-firm-in-china-as-us-market-edges-higher-green-building-africa/"
+     }
+    },
+    {
+     "label": "Solar batteries, per kWh",
+     "value": "$89",
+     "change": "up 23% in a year",
+     "source": {
+      "name": "BloombergNEF",
+      "date": "2026-12-01",
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Oman's new plants: wind leads",
+    "prefix": "",
+    "suffix": " MW",
+    "note": "Most power each type can send out.",
+    "source": {
+     "name": "SaudiGulf Projects",
+     "date": "2026-12-30",
+     "url": "https://www.saudigulfprojects.com/2026/12/riyah-1-riyah-2-north-oman-solar-327-mw-inaugurated-pdo-oqae-totalenergies/"
+    },
+    "bars": [
+     {
+      "label": "Wind",
+      "value": 222,
+      "highlight": true
+     },
+     {
+      "label": "Solar",
+      "value": 105
+     }
+    ]
+   },
+   "sections": {
+    "world": [
+     {
+      "title": "Oil rises after three days down",
+      "summary": "Brent oil rose more than 3% to about $87 early on Thursday. Reports say the US is considering new strikes on Iran.",
+      "why": "No final decision was reported. Higher US oil stocks and forecasts of extra supply in 2027 held the price back.",
+      "sources": [
+       {
+        "name": "Trading Economics",
+        "date": "2026-12-31",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+       }
+      ]
+     },
+     {
+      "title": "India reaches 21 GWh of grid batteries",
+      "summary": "Large batteries now running on India's grid can hold 21 GWh in total, pv magazine reports.",
+      "why": "GWh shows how much energy a battery can hold. It does not show how fast the battery can deliver it.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-30",
+        "url": "http://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/"
+       }
+      ]
+     },
+     {
+      "title": "Solar grows across the Middle East",
+      "summary": "The Middle East and North Africa added about 12.2 GW of solar in 2025. Large batteries are now part of many new projects.",
+      "why": "Engineers who understand both solar and batteries can work on more of these projects.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-30",
+        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+       }
+      ]
+     }
+    ],
+    "gcc": [
+     {
+      "title": "Abu Dhabi aims for much more solar",
+      "summary": "Abu Dhabi wants more than 35 GW of solar power by 2035. Its step on the way is 14 GW by 2030.",
+      "why": "The plan also includes up to 15 GW of storage. These are goals, not finished plants.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-30",
+        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+       }
+      ],
+      "tag": "UAE"
+     },
+     {
+      "title": "Red Sea solar and batteries fully running",
+      "summary": "The Red Sea project has been in full operation since September. It has 358 MW of solar and about 1.2 GWh of batteries.",
+      "why": "Full batteries could replace the full solar output for a little over three hours.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-30",
+        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+       }
+      ],
+      "tag": "Saudi Arabia",
+      "background": true
+     }
+    ],
+    "qatar": [
+     {
+      "title": "Kahramaa signed large network contracts",
+      "summary": "Kahramaa signed contracts worth about QAR 3 billion in November. The work is on the power and water networks.",
+      "why": "Stronger networks help new buildings and new power plants to connect. We found no new Kahramaa solar news today.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-11-26",
+        "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
+       }
+      ],
+      "tag": "Power grid",
+      "background": true
+     },
+     {
+      "title": "Clean power could take a bigger share",
+      "summary": "Renewable power's share of Qatar's power capacity could more than double by 2035, pv magazine reported in October.",
+      "why": "Capacity is the most a plant can make. Solar works only by day, so its share of real electricity is usually lower.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-10-13",
+        "url": "https://www.pv-magazine.com/2026/10/13/qatars-renewable-capacity-share-to-more-than-double-by-2035/"
+       }
+      ],
+      "tag": "Solar",
+      "background": true
+     }
+    ],
+    "ai": [
+     {
+      "title": "Tesla plans a power unit for AI",
+      "summary": "Tesla's Powercore is made to link AI computer centres to the grid with less equipment. The first working units are planned for 2027.",
+      "why": "The report gives no price and no independent test results. Wait for these before you compare it with normal equipment.",
+      "sources": [
+       {
+        "name": "The News International",
+        "date": "2026-12-30",
+        "url": "https://thenews.com.pk/latest/1429695-teslas-powercore-promises-faster-grid-fixes-for-ai-data-centers-what-to-know"
+       }
+      ],
+      "tag": "Planned 2027"
+     },
+     {
+      "title": "AI will help drilling teams",
+      "summary": "Jaidah Energy won a five-year contract that starts in January 2027. Its AI will look for early signs of drilling problems.",
+      "why": "Engineers will still check the results and advise the team. The company expects safer work, but gave no test results.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-29",
+        "url": "https://www.saudigulfprojects.com/2026/12/jaidah-energy-five-year-ai-real-time-drilling-optimization-contract-qatari-riyal/"
+       }
+      ],
+      "tag": "Oil and gas"
+     },
+     {
+      "title": "AI will search for better solar materials",
+      "summary": "Hitachi and Kyoto University started a project that runs until March 2029. AI will suggest new materials and the next tests to run.",
+      "why": "It could shorten years of lab work. The goal is a new type of solar cell without lead.",
+      "sources": [
+       {
+        "name": "Perovskite-Info",
+        "date": "2026-12-24",
+        "url": "https://www.perovskite-info.com/hitachi-and-kyoto-university-launch-ai-project-speed-lead-free-perovskite-solar"
+       },
+       {
+        "name": "pv magazine",
+        "date": "2026-12-29",
+        "url": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/"
+       }
+      ],
+      "tag": "Research"
+     }
+    ],
+    "next": [
+     {
+      "title": "Batteries made with sodium",
+      "summary": "China's CATL began shipping large sodium batteries for the grid in December. Sodium is cheap and easy to find.",
+      "why": "They need less cooling, which could help in hot countries. Today each cell still costs more than a normal solar battery cell.",
+      "sources": [
+       {
+        "name": "American Ceramic Society",
+        "date": "2026-12-18",
+        "url": "https://ceramics.org/ceramic-tech-today/sodium-ion-batteries-developments-2026/"
+       },
+       {
+        "name": "Circunomics",
+        "date": "2026-12-11",
+        "url": "https://www.circunomics.com/blog/battery-market-2026-in-review-pricier-storage-busier-grids-and-a-passport-on-schedule"
+       }
+      ],
+      "tag": "Starting now"
+     },
+     {
+      "title": "Solid-state batteries still need time",
+      "summary": "These batteries use a solid material inside, not a liquid. Six Chinese companies plan to test them in vehicles in 2027.",
+      "why": "One research firm expects large growth only in 2031 or 2032. Do not plan a solar project around them yet.",
+      "sources": [
+       {
+        "name": "Shanghai Metals Market",
+        "date": "2026-12-28",
+        "url": "https://news.metal.com/newscontent/SPPKAWXXV6GIJAQIDLYRVX7MLN2LCMRUTXTOQEY-solid-state-battery-progress-lags-in-2026-ahead-of-2027-demos"
+       }
+      ],
+      "tag": "Tests in 2027"
+     }
+    ],
+    "career": [
+     {
+      "title": "Kahramaa's job page lists grid roles",
+      "summary": "Its list includes a substation design engineer and a transmission network planning engineer. Both were posted in March 2026.",
+      "why": "The page gives no closing dates, so check that a job is still open. The titles also show which skills Kahramaa uses.",
+      "sources": [
+       {
+        "name": "Kahramaa, March 2026 posts",
+        "date": "",
+        "url": "https://www.km.qa/Careers/Pages/JobOpportunities.aspx"
+       }
+      ],
+      "tag": "Qatar spotlight",
+      "background": true
+     },
+     {
+      "title": "Three companies won Kahramaa work twice",
+      "summary": "Larsen & Toubro, LS Cable and Voltage Engineering won contracts in both June and November. The June work is for the Dukhan solar plant.",
+      "why": "Check the job pages on their own websites. The reports do not mention hiring.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-06-24",
+        "url": "https://www.saudigulfprojects.com/2026/06/qatar-awards-over-604-million-in-contracts-for-dukhan-solar-project-grid-connection-infrastructure/"
+       },
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-11-26",
+        "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
+       }
+      ],
+      "tag": "Qatar spotlight",
+      "background": true
+     },
+     {
+      "title": "Saudi factory planned for solar frames",
+      "summary": "A factory in Jeddah is planned to make trackers. These are moving frames that turn solar panels to follow the sun.",
+      "why": "Large solar plants often use trackers, so learn how they change a design. The report gives no job numbers.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-30",
+        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+       }
+      ],
+      "tag": "Gulf"
+     },
+     {
+      "title": "Skilled people are hard to find",
+      "summary": "About 6 in 10 energy companies and experts report a lack of skilled workers. Electricity jobs grew almost 6% in 2025.",
+      "why": "Solar, battery and electrical skills are wanted in many countries, not only in Qatar.",
+      "sources": [
+       {
+        "name": "IEA",
+        "date": "2026-12-15",
+        "url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty"
+       }
+      ],
+      "tag": "Worldwide"
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Battery system design",
+    "title": "decide how much of the battery to use",
+    "steps": [
+     "Find the daily limit in the maker's manual. The share of the battery you use is called depth of discharge.",
+     "Divide the energy you need by that share. Example: you need 16 kWh at night and may use 80%. 16 ÷ 0.8 = 20 kWh. Then allow for power losses and ageing.",
+     "Set the low and high charge limits in the control system. Do not leave a hot battery full for long. Ask the maker first, as some batteries need regular full charges."
+    ],
+    "paper": {
+     "finding": "A 2025 study in China tested lithium iron phosphate cells, a common type in solar storage. Stored cells lost capacity faster when they were hotter. At 60 °C, cells kept 90-100% full faded much faster than less full ones.",
+     "limit": "These were small cells in a lab, and 60 °C is hotter than a well-cooled battery room.",
+     "source": {
+      "name": "Applied Sciences (free to read)",
+      "date": "2025-12-02",
+      "url": "https://www.mdpi.com/2076-3417/15/23/12749"
+     }
+    }
+   }
+  },
+  {
    "date": "2026-12-30",
    "updated": "2026-12-30T10:06:29+03:00",
    "headline": "Solar slows while battery storage grows",
