@@ -1,0 +1,406 @@
+{
+ "editions": [
+  {
+   "place": "asia",
+   "date": "2026-12-31",
+   "updated": "2026-12-31T08:58:26+03:00",
+   "headline": "Vietnam warns of power gaps in 2027",
+   "standfirst": "Demand is rising fast and the dams may get less water, so evenings from May to August look hardest.",
+   "lead": {
+    "paras": [
+     "Vietnam's industry ministry says the country may be short of power in summer 2027. In August the gap could be between 1.0 and 4.7 GW. The ministry expects demand to grow by 11% to nearly 15% next year.",
+     "Water flowing into the dams could be 25% to 40% below plan. The answers include rooftop solar, batteries, more imports and moving some use to other hours. The state power company EVN plans 1.75 GW of new rooftop solar in the north."
+    ],
+    "sources": [
+     {
+      "name": "The Star / Reuters",
+      "date": "2026-12-27",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/vietnam-warns-of-power-shortages-in-2027-as-demand-surges"
+     },
+     {
+      "name": "Vietnam Electricity (EVN)",
+      "date": "2026-12-21",
+      "url": "https://en.evn.com.vn/d/en-US/news/EVN-ensures-power-supply-achieves-and-surpasses-multiple-2026-plan-targets-60-163-501856"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Gas by ship to Asia, per MMBtu",
+     "value": "$21.80",
+     "change": "up $0.90 in a week",
+     "source": {
+      "name": "The Peninsula",
+      "date": "2026-12-27",
+      "url": "https://thepeninsulaqatar.com/pdf/20261226_1798318549-67.pdf"
+     }
+    },
+    {
+     "label": "Coal, one tonne",
+     "value": "$158.60",
+     "change": "up 47.5% in a year",
+     "source": {
+      "name": "Trading Economics",
+      "date": "2026-12-30",
+      "url": "https://tradingeconomics.com/commodity/coal"
+     }
+    },
+    {
+     "label": "Vietnam's possible power gap, August 2027",
+     "value": "4.7 GW",
+     "change": "highest official estimate",
+     "source": {
+      "name": "The Star / Reuters",
+      "date": "2026-12-27",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/vietnam-warns-of-power-shortages-in-2027-as-demand-surges"
+     }
+    },
+    {
+     "label": "Kazakhstan's renewable power plants",
+     "value": "3.8 GW",
+     "change": "172 plants now working",
+     "source": {
+      "name": "Trend",
+      "date": "2026-12-24",
+      "url": "https://www.trend.az/casia/kazakhstan/4261151.html"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Three Asian countries import more coal",
+    "prefix": "",
+    "suffix": "%",
+    "note": "Growth this year in coal bought abroad for power stations. Estimates by DBX Commodities.",
+    "source": {
+     "name": "IntelliNews",
+     "date": "2026-12-17",
+     "url": "https://www.intellinews.com/asian-coal-hits-three-year-high-on-china-cold-snap-and-indonesian-quotas-as-lng-prices-fall/"
+    },
+    "bars": [
+     {
+      "label": "Bangladesh",
+      "value": 19,
+      "highlight": true
+     },
+     {
+      "label": "South Korea",
+      "value": 13
+     },
+     {
+      "label": "Vietnam",
+      "value": 10
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Fuel prices",
+      "title": "Gas is cheaper, but coal stays high",
+      "summary": "Gas shipped to Northeast Asia is close to its lowest price in four months. Coal is not far below the three-year high it reached in mid-December, partly because China is mining less.",
+      "why": "Even now, gas costs much more than coal for the same heat. Countries that import both will feel this in power prices.",
+      "sources": [
+       {
+        "name": "The Peninsula",
+        "date": "2026-12-27",
+        "url": "https://thepeninsulaqatar.com/pdf/20261226_1798318549-67.pdf"
+       },
+       {
+        "name": "Trading Economics",
+        "date": "2026-12-30",
+        "url": "https://tradingeconomics.com/commodity/coal"
+       },
+       {
+        "name": "IntelliNews",
+        "date": "2026-12-17",
+        "url": "https://www.intellinews.com/asian-coal-hits-three-year-high-on-china-cold-snap-and-indonesian-quotas-as-lng-prices-fall/"
+       }
+      ]
+     },
+     {
+      "tag": "Thailand",
+      "title": "Larger Thai businesses pay more from January",
+      "summary": "Larger businesses and factories will pay an average of 4.73 baht per unit from January to April. Homes, small businesses and farm pumps stay at 3.86 baht. Tax is extra.",
+      "why": "A higher price means each unit a factory saves, or makes on its own roof, is worth more.",
+      "sources": [
+       {
+        "name": "Pattaya Mail",
+        "date": "2026-12-02",
+        "url": "https://www.pattayamail.com/latestnews/news/thailand-keeps-household-electricity-tariff-at-3-86-baht-while-businesses-face-4-73-baht-573661"
+       },
+       {
+        "name": "The Nation",
+        "date": "2026-11-30",
+        "url": "https://www.nationthailand.com/business/economy/40074088"
+       }
+      ]
+     },
+     {
+      "tag": "Sri Lanka",
+      "title": "Sri Lanka will help pay for batteries",
+      "summary": "Homes that add new rooftop solar with a battery will get part of the battery cost paid. The plan should start in January. The aim is 560 MW of batteries in 2027, from 130 MW in November.",
+      "why": "The rules were still being written in late December. Installers should wait for the final text before they promise customers a price.",
+      "sources": [
+       {
+        "name": "Xinhua",
+        "date": "2026-12-27",
+        "url": "https://english.news.cn/asiapacific/20261227/462a0f312fd64d51894b36a934f5da0e/c.html"
+       }
+      ]
+     },
+     {
+      "tag": "Taiwan",
+      "title": "Taiwan reviews a second nuclear restart",
+      "summary": "Power company Taipower has asked to restart the Kuosheng nuclear plant, which stopped in 2023. The regulator is now reviewing the plan. It approved a restart plan for the Maanshan plant in September.",
+      "why": "Neither plant is running. Each still needs safety checks and a new licence before it can make power.",
+      "sources": [
+       {
+        "name": "CommonWealth Magazine",
+        "date": "2026-12-29",
+        "url": "https://english.cw.com.tw/article/article.action?id=5228"
+       },
+       {
+        "name": "Taipei Times",
+        "date": "2026-12-19",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/19/2003869751"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "South Korea",
+      "title": "Korea picks its first sea-wind zones",
+      "summary": "South Korea approved two early zones for wind farms at sea, with 2.5 GW planned. The zones are off Jeonbuk and South Chungcheong. This is planning; nothing is being built yet.",
+      "why": "Government studies of wind, seabed and grid links start in 2027. Developers will be chosen later, so survey work comes first.",
+      "sources": [
+       {
+        "name": "offshoreWIND.biz",
+        "date": "2026-12-30",
+        "url": "https://www.offshorewind.biz/2026/12/30/south-korea-greenlights-countrys-first-offshore-wind-preliminary-zones"
+       },
+       {
+        "name": "reNEWS",
+        "date": "2026-12-30",
+        "url": "https://www.renews.biz/offshore-wind/south-korea-unveils-2-5gw-of-offshore-wind-acreage/"
+       }
+      ]
+     },
+     {
+      "tag": "Bangladesh",
+      "title": "Solar replaces a coal plan at Rampal",
+      "summary": "Bangladesh is asking companies to bid to build a 442 MW solar plant with eight hours of batteries. The land was once kept for a second coal unit. Bids are due on 16 February 2027.",
+      "why": "It would be the country's largest solar plant. The plan is to finish by March 2029, but no builder has been chosen.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-29",
+        "url": "https://now.solar/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project-pv-magazine-global/"
+       }
+      ]
+     },
+     {
+      "tag": "Philippines",
+      "title": "Citicore adds batteries to its solar plants",
+      "summary": "Citicore has finished the main building work on a 240 MWh battery in Batangas. Another 320 MWh is already working there. The company plans batteries at all its solar projects.",
+      "why": "National rules now ask new solar and wind plants of 10 MW or more to add storage. Design teams must plan both together.",
+      "sources": [
+       {
+        "name": "Daily Tribune",
+        "date": "2026-12-28",
+        "url": "https://tribune.net.ph/2026/12/28/citicore-to-pair-all-solar-plants-with-battery-storage-as-doe-pushes-grid-flexibility"
+       }
+      ]
+     },
+     {
+      "tag": "Indonesia",
+      "title": "A battery cell factory opens in Indonesia",
+      "summary": "China's CATL opened its first battery cell plant in Southeast Asia on 9 December, in West Java. It can make 6.9 GWh a year now, with at least 15 GWh planned.",
+      "why": "It will make batteries for cars and for solar storage. About 3,000 people are expected to work there.",
+      "sources": [
+       {
+        "name": "The Star / The Straits Times",
+        "date": "2026-12-12",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/indonesias-president-prabowo-opens-catls-first-s-e-asian-battery-cell-plant"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Japan",
+      "title": "Japan plans power for AI centres",
+      "summary": "Japan's government expects data centres to need more than 20 GW of extra power by 2035. Its new plan aims to secure about 30 GW of power infrastructure by then.",
+      "why": "Centres that agree to use less power at busy times could get a grid link sooner. That makes on-site batteries more useful.",
+      "sources": [
+       {
+        "name": "DatacenterDynamics",
+        "date": "2026-12-23",
+        "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/"
+       }
+      ]
+     },
+     {
+      "tag": "Malaysia",
+      "title": "New grid station for Johor data centre",
+      "summary": "Malaysia's power company TNB gave MN Holdings a RM77.33 million contract. It will build a 275-kilovolt switching station, which passes grid power to the K2 Sedenak Data Centre in Johor.",
+      "why": "The work should take 540 days from its start. Data centres create work for high-voltage engineers, not only computer staff.",
+      "sources": [
+       {
+        "name": "The Star",
+        "date": "2026-12-28",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/28/mn-holdings-bags-rm773mil-power-supply-contract-from-tnb"
+       }
+      ]
+     },
+     {
+      "tag": "South Korea",
+      "title": "Korea prepares an AI virtual grid",
+      "summary": "State power company KEPCO is building a virtual grid that uses AI. In November it said it planned to check it this year. From 2027 it would start to develop uses for Jeju and the Honam region.",
+      "why": "A computer model can let engineers try a change before they touch real lines. We found no report yet that the checks are done.",
+      "sources": [
+       {
+        "name": "Seoul Economic Daily",
+        "date": "2026-11-05",
+        "url": "https://en.sedaily.com/finance/2026/11/05/ai-power-grid-tools-take-center-stage-at-koreas-bixpo"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "tag": "Factory planned for 2027",
+      "title": "Japan plans solar film for weak roofs",
+      "summary": "Sekisui and the TEPCO power group will promote light, bendable solar film made with a material called perovskite. They will start with metal roofs. Large-scale production is planned for fiscal 2027.",
+      "why": "The film could suit roofs too weak for heavy glass panels. Before you buy, ask for proof of its life in humid weather.",
+      "sources": [
+       {
+        "name": "Perovskite-Info",
+        "date": "2026-12-01",
+        "url": "https://www.perovskite-info.com/sekisui-solar-film-and-tepco-group-sign-pact-roll-out-film-perovskite-solar"
+       }
+      ]
+     },
+     {
+      "tag": "Planned for fiscal 2029",
+      "title": "Japan plans to burn ammonia with coal",
+      "summary": "Power company JERA says it is on track to use 20% ammonia at one unit of its Hekinan coal plant. The target is fiscal 2029.",
+      "why": "Ammonia has no carbon, but most of the fuel would still be coal. Ammonia is also toxic, so staff need special safety training.",
+      "sources": [
+       {
+        "name": "Reuters via TradingView",
+        "date": "",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N3YC00Y:0-jera-on-track-for-20-ammonia-co-firing-at-hekinan-coal-power-plant-in-fy29/"
+       }
+      ]
+     },
+     {
+      "tag": "Building planned from 2030",
+      "title": "Korea plans a floating wind test",
+      "summary": "South Korea approved a test wind farm of up to 100 MW that floats at sea. It will compare several kinds of floating base, with turbines of 10 MW or more.",
+      "why": "Floating bases can work where the sea is too deep for fixed towers. Local areas will be invited to offer a site in early 2027.",
+      "sources": [
+       {
+        "name": "reNEWS",
+        "date": "2026-12-30",
+        "url": "https://www.renews.biz/offshore-wind/south-korea-unveils-2-5gw-of-offshore-wind-acreage/"
+       }
+      ]
+     }
+    ],
+    "career": [
+     {
+      "tag": "Vietnam",
+      "title": "Vietnam must train nuclear plant teams",
+      "summary": "Two planned plants, Ninh Thuan 1 and 2, need about 1,920 and 1,980 staff by 2033 and 2035. Trainers are few. One state institute has about 10 nuclear power experts who can teach.",
+      "why": "Electrical and mechanical students can ask universities now about nuclear courses and study abroad under state programmes.",
+      "sources": [
+       {
+        "name": "VietnamPlus",
+        "date": "2026-10-03",
+        "url": "https://en.vietnamplus.vn/intl-cooperation-helps-address-nuclear-power-workforce-shortages-post352965.vnp"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Japan",
+      "title": "What energy engineers earn in Japan",
+      "summary": "Recruiter Robert Walters lists 7 to 12 million yen a year for engineers who test and start up energy plants. It says jobs are growing in battery storage and data centres.",
+      "why": "These are one recruiter's 2026 figures, so they may not show every employer. It says holders of the second-class chief electrical engineer licence are in demand.",
+      "sources": [
+       {
+        "name": "Robert Walters Japan",
+        "date": "",
+        "url": "https://www.robertwalters.co.jp/content/dam/robert-walters-redesign/country/japan/files/others/RWJ-SS2026-English.pdf"
+       }
+      ]
+     },
+     {
+      "tag": "Singapore",
+      "title": "Singapore: pay and the engineer's licence",
+      "summary": "Electrical engineers in Singapore had a middle monthly pay of S$6,042 in June 2025. To register as a Professional Engineer you need an approved degree, two exams, an interview and four years of experience.",
+      "why": "Check that your degree is on the board's approved list first. Years of experience do not excuse you from the exams.",
+      "sources": [
+       {
+        "name": "Professional Engineers Board",
+        "date": "",
+        "url": "https://www1.peb.gov.sg/peregistration/requirements/"
+       },
+       {
+        "name": "Smart Calculator, ministry wage data",
+        "date": "",
+        "url": "https://www.smartcalculator.sg/salary/electrical-engineer-21511"
+       }
+      ]
+     },
+     {
+      "tag": "Southeast Asia",
+      "title": "One engineer title known across ASEAN",
+      "summary": "Registered engineers from ASEAN countries can apply to be an ASEAN Chartered Professional Engineer. Singapore's guide asks for at least seven years of work after the degree, and proof of continued learning.",
+      "why": "You apply through your own country's engineering board. Ask the board in the new country what else you need before you sign work there.",
+      "sources": [
+       {
+        "name": "Professional Engineers Board Singapore",
+        "date": "",
+        "url": "https://www1.peb.gov.sg/files/ACPE_Guideline_with_sample_Annex.pdf"
+       }
+      ]
+     },
+     {
+      "tag": "Malaysia",
+      "title": "Malaysia's extra licence for live equipment",
+      "summary": "The Energy Commission certifies Competent Electrical Engineers. Applicants must be Malaysian, already registered as professional engineers, and have at least five years of experience that includes supervising live equipment.",
+      "why": "Data centre and grid work at 11 kilovolts and above can call for this. The page gives the official fees: RM20 to apply and RM220 for the exam.",
+      "sources": [
+       {
+        "name": "Energy Commission of Malaysia",
+        "date": "",
+        "url": "https://www.st.gov.my/stakeholders/electricity/register-as-competent-person/electrical-engineers"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Floating and monsoon-climate solar",
+    "title": "plan a floating solar plant for the monsoon",
+    "steps": [
+     "Ask the dam owner for the highest and lowest water levels, not only the average. Also collect data on wind, waves, floods and the lake bed. These set the anchors, the lines and the free space around the platform.",
+     "Example: at high water the depth is 40 m and the anchor is 30 m to the side. A tight line is √(30 × 30 + 40 × 40) = 50 m. If the depth falls to 30 m, the same line reaches √(50 × 50 − 30 × 30) = 40 m. The platform can drift 40 − 30 = 10 m further from the anchor. Real lines also need spare length or stretch for floods and waves, so drift can be larger. This is only a first check. A mooring specialist must do the real design.",
+     "Keep plugs and cable joints above the water, and leave slack in cables for movement. Fit surge protection against lightning. Test cable insulation before and after the rains, and check anchors after storms. Leave the water when thunder is near. Follow local rules and the maker's manual."
+    ],
+    "paper": {
+     "finding": "Researchers studied a 47.5 MWp floating plant on Vietnam's Da Mi reservoir. In its first year it made about 6% more power than the design expected. The paper reports no serious equipment damage in about two years. It was published in 2023.",
+     "limit": "It is one plant on one lake, compared with a computer estimate, so it does not prove that floating solar beats land solar.",
+     "source": {
+      "name": "Energies: Da Mi floating solar study",
+      "date": "2023-04-28",
+      "url": "https://www.mdpi.com/1996-1073/16/9/3780"
+     }
+    }
+   }
+  }
+ ]
+}

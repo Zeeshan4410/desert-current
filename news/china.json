@@ -1,0 +1,434 @@
+{
+ "editions": [
+  {
+   "place": "china",
+   "date": "2026-12-31",
+   "updated": "2026-12-31T08:57:58+03:00",
+   "headline": "New solar and battery rules start tomorrow",
+   "standfirst": "China ends its tax refund on battery exports and sets minimum standards for solar equipment sold at home.",
+   "lead": {
+    "paras": [
+     "From 1 January, companies that export batteries from China lose a tax refund. It was cut from 9% to 6% in April and now goes to zero. The export date on the customs form decides which rule applies, not the order date.",
+     "Efficiency rules for solar panels and inverters start the same day, with energy limits for making silicon. Products that fail cannot be made or sold for use in China. Export-only panels do not have to meet them, so foreign buyers must check quality themselves."
+    ],
+    "sources": [
+     {
+      "name": "Shanghai Metals Market",
+      "date": "2026-12-28",
+      "url": "https://news.metal.com/newscontent/YQLJSSVFIFQLTU32R2ENVDA4OA4SMT5AKCOH7IY-smm-analysis-china-is-ending-its-battery-export-vat-rebate-who-pays"
+     },
+     {
+      "name": "Energética India",
+      "date": "2026-09-12",
+      "url": "https://www.energetica-india.net/news/china-clarifies-mandatory-solar-pv-standards-ahead-of-2027-rollout"
+     },
+     {
+      "name": "pv magazine, via now.solar",
+      "date": "2026-07-04",
+      "url": "https://now.solar/2026/07/04/china-moves-to-curb-overcapacity-in-pv-industry-with-mandatory-energy-consumption-standards-pv-magazine-global/"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Solar panels for big plants, per watt",
+     "value": "¥0.65-0.71",
+     "change": "stable, 17-23 December",
+     "source": {
+      "name": "InfoLink",
+      "date": "2026-12-23",
+      "url": "https://www.infolink-group.com/energy-article/pv-spot-price-20261223"
+     }
+    },
+    {
+     "label": "Large storage battery cells, per Wh",
+     "value": "¥0.34",
+     "change": "average on 9 December",
+     "source": {
+      "name": "InfoLink, via SolarBytes",
+      "date": "2026-12-14",
+      "url": "https://solarbytes.info/battery-and-energy-storage-system/infolink-consulting-china-lithium-lfp-cell-bess-price-update-december-2026-12909015"
+     }
+    },
+    {
+     "label": "Solar power connected in China",
+     "value": "1,340 GW",
+     "change": "up 15.7% in a year",
+     "source": {
+      "name": "National Energy Administration",
+      "date": "2026-12-24",
+      "url": "https://www.nea.gov.cn/20261224/824aa8efe2e04c9c827b4e6d833a9574/c.html"
+     }
+    },
+    {
+     "label": "Electricity used in November",
+     "value": "872 TWh",
+     "change": "up 4.3% in a year",
+     "source": {
+      "name": "National Energy Administration",
+      "date": "2026-12-19",
+      "url": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Car charging and data drive demand",
+    "prefix": "",
+    "suffix": "%",
+    "note": "Growth in electricity use, November 2026 compared with November 2025. Factories still use the most power by far.",
+    "source": {
+     "name": "National Energy Administration",
+     "date": "2026-12-19",
+     "url": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html"
+    },
+    "bars": [
+     {
+      "label": "Car charging",
+      "value": 67.2,
+      "highlight": true
+     },
+     {
+      "label": "Internet data",
+      "value": 36.3
+     },
+     {
+      "label": "All services",
+      "value": 11.7
+     },
+     {
+      "label": "Homes",
+      "value": 6.3
+     },
+     {
+      "label": "Industry",
+      "value": 2.1
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Batteries",
+      "title": "Battery exports jump before the tax change",
+      "summary": "China exported 53.2 GWh of vehicle and storage batteries in November. That was about 7.1 GWh more than in October.",
+      "why": "In one worked example, a seller needs a price about 5% higher to earn the same after the refund ends. Ask who pays this before you sign.",
+      "sources": [
+       {
+        "name": "Shanghai Metals Market",
+        "date": "2026-12-28",
+        "url": "https://news.metal.com/newscontent/YQLJSSVFIFQLTU32R2ENVDA4OA4SMT5AKCOH7IY-smm-analysis-china-is-ending-its-battery-export-vat-rebate-who-pays"
+       }
+      ]
+     },
+     {
+      "tag": "Solar",
+      "title": "New solar falls by almost half",
+      "summary": "China connected 142 GW of new solar from January to November. That is 48% less than in the same months of 2025.",
+      "why": "Income per kWh is falling in places too. Shaanxi's latest price round gave new solar 0.313 yuan, down from 0.350 a year earlier. Use local prices in your plans.",
+      "sources": [
+       {
+        "name": "Sohu, citing official data",
+        "date": "2026-12-24",
+        "url": "https://www.sohu.com/a/1119366101_122014422"
+       },
+       {
+        "name": "Sina, on the Shaanxi results",
+        "date": "",
+        "url": "https://k.sina.cn/article_5952915705_162d248f906703usn4.html"
+       }
+      ]
+     },
+     {
+      "tag": "Power grid",
+      "title": "Grid companies must answer faster",
+      "summary": "From 1 January, grid companies must reply to new connection requests within 5 working days. If a project built its own grid link and wants to sell it, they must buy it within two years of its start, if the papers are complete.",
+      "why": "Keep ownership and test papers in order from day one. A separate draft rule would take grid places away from battery projects that stall and do not explain why.",
+      "sources": [
+       {
+        "name": "C-Link",
+        "date": "2026-12-04",
+        "url": "https://c-linkhl.com/index.php?id=2988&r=article"
+       },
+       {
+        "name": "TaiyangNews",
+        "date": "2026-12-18",
+        "url": "https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-18-2026"
+       },
+       {
+        "name": "ESS News",
+        "date": "2026-12-22",
+        "url": "https://www.ess-news.com/2026/12/22/china-targets-stalled-energy-storage-projects-in-new-draft-rules/"
+       }
+      ]
+     },
+     {
+      "tag": "Coal",
+      "title": "Cold weather lifts coal and power demand",
+      "summary": "Power demand hit a winter record on 15 December. Coal at Qinhuangdao port reached 1,075 yuan a tonne on 18 December, its highest price of 2026 so far.",
+      "why": "Coal made 49.7% of China's electricity from January to June, its first half-year share below 50%. It still matters most on cold, dark evenings, when solar cannot help.",
+      "sources": [
+       {
+        "name": "Shanghai Metals Market",
+        "date": "2026-12-25",
+        "url": "https://news.metal.com/newscontent/2QH2BIGTFSDIKIZG3SOYRSL7P3L3QVYBFFIF4XQ-smm-analysis-cold-waves-lift-coal-prices-and-power-demand-but-spot-power-prices-diverge-across-china"
+       },
+       {
+        "name": "Sina",
+        "date": "2026-07-30",
+        "url": "https://finance.sina.com.cn/tech/roll/2026-07-30/doc-inikqiye9723995.shtml"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Connected",
+      "title": "Air storage plant joins Shandong's grid",
+      "summary": "A 350 MW plant in Tai'an stores energy as compressed air in underground salt caves. It was connected on 10 December and can supply full power for 4 hours.",
+      "why": "It cost 2.1 billion yuan. State media report that more than 70% of the energy put in comes back out. Few places have suitable salt caves, so the site matters.",
+      "sources": [
+       {
+        "name": "Science and Technology Daily",
+        "date": "2026-12-10",
+        "url": "https://www.stdaily.com/web/gdxw/2026-12/10/content_627924.html"
+       }
+      ]
+     },
+     {
+      "tag": "Under construction",
+      "title": "Guangdong starts a giant water battery",
+      "summary": "Building began on 30 December at Xinfeng in Shaoguan. The 1,200 MW plant will pump water uphill, then make power when it runs down. Full operation is expected in 2031.",
+      "why": "It can run at full power for up to 15 hours, far longer than most batteries. The planned cost is nearly 7.4 billion yuan.",
+      "sources": [
+       {
+        "name": "21jingji",
+        "date": "2026-12-30",
+        "url": "https://m.21jingji.com/article/20261230/herald/75cb2d7b7ce1264ca801cea7a05ecb9a.html"
+       }
+      ]
+     },
+     {
+      "tag": "Opened",
+      "title": "Mountain power line opens in Sichuan",
+      "summary": "A 1,000 kV line from Aba to Chengdu started on 25 December. It should carry over 30 billion kWh of clean power a year.",
+      "why": "Very high voltage cuts losses over long distances. One new substation sits 3,620 m above sea level, where thin air makes electrical insulation harder to design.",
+      "sources": [
+       {
+        "name": "Guangming Daily",
+        "date": "2026-12-26",
+        "url": "https://news.gmw.cn/2026-12/26/content_39176100.htm"
+       }
+      ]
+     },
+     {
+      "tag": "Under construction",
+      "title": "Hainan reactor building nears tests",
+      "summary": "The outer dome of Changjiang nuclear unit 4 was finished on 1 December. Tests of its systems, first cold and then hot, come next.",
+      "why": "China has 61 reactors running and 36 being built, UN nuclear agency data show. That means steady work for welders, testers and control engineers.",
+      "sources": [
+       {
+        "name": "NucNet",
+        "date": "2026-12-10",
+        "url": "https://www.nucnet.org/news/china-announces-milestones-for-hualong-one-nuclear-plant-projects-12-4-2026"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "title": "Inner Mongolia's AI centres wait for power",
+      "summary": "Research firm SemiAnalysis estimates 34 GW of computer centres are committed in Inner Mongolia. Only about 4 GW has been delivered.",
+      "why": "The region makes plenty of power, but substations near the sites are almost full. Grid connection skills may be needed more than new power plants.",
+      "sources": [
+       {
+        "name": "SemiAnalysis",
+        "date": "2026-12-20",
+        "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias"
+       }
+      ]
+     },
+     {
+      "title": "A data centre tries sodium batteries",
+      "summary": "Benan Energy says its 9.44 MWh sodium battery has run for nearly two months at a data centre in eastern China. It charges when power is cheap.",
+      "why": "Using the battery at busy hours can cut the power bill. The results come from the maker, and two months is too short to prove long life.",
+      "sources": [
+       {
+        "name": "ESS News",
+        "date": "2026-12-18",
+        "url": "https://www.ess-news.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/"
+       }
+      ]
+     },
+     {
+      "title": "AI speeds up river forecasts",
+      "summary": "An AI model helps run hydro, wind and solar plants on Sichuan's Yalong River. Studying the water flow now takes about 10 minutes, not 1-2 hours.",
+      "why": "Better water forecasts help operators plan around changing wind and sun. Xinhua warns that AI can fail in rare extreme weather, so people must check the results.",
+      "sources": [
+       {
+        "name": "The Star, citing Xinhua",
+        "date": "2026-11-26",
+        "url": "https://www.thestar.com.my/business/business-news/2026/11/26/china-adopts-ai-to-push-for-intelligent-green-power"
+       },
+       {
+        "name": "Xinhua",
+        "date": "2026-11-01",
+        "url": "https://www.news.cn/20261101/085aa5e0b9e9439a8d745e2a74341507/c.html"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "tag": "Starting now",
+      "title": "CATL ships sodium batteries for the grid",
+      "summary": "CATL sent its first large sodium batteries in China to a plant being built in Renqiu, Hebei. They will supply 10 MW of its 100 MW.",
+      "why": "The price was 1,035 yuan per kWh, against 518 for the plant's usual lithium type. That lithium order was nine times bigger, so the comparison is not equal.",
+      "sources": [
+       {
+        "name": "ESS News",
+        "date": "2026-12-21",
+        "url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/"
+       }
+      ]
+     },
+     {
+      "tag": "First projects",
+      "title": "Two-layer solar panels reach a roof",
+      "summary": "GCL Perovskite shipped 1,365 panels for a factory roof in Xiamen. Each is rated at 655 W and adds a layer of perovskite, a new light-catching material, over silicon.",
+      "why": "Two layers can make more power from the same roof. Ask for outdoor test results and a clear warranty, because long life is still being proved.",
+      "sources": [
+       {
+        "name": "TaiyangNews, via now.solar",
+        "date": "2026-12-26",
+        "url": "https://now.solar/2026/12/26/gcl-perovskite-ships-655-w-tandem-modules-for-chinese-rooftop-project-taiyangnews/"
+       }
+      ]
+     },
+     {
+      "tag": "Early stage",
+      "title": "Solid-state batteries get a safety standard",
+      "summary": "Work on a national safety standard began in Beijing on 10 December. Solid-state batteries replace the liquid inside with solid material. CATL and BYD joined the meeting.",
+      "why": "Writing it is planned to take 15 months. Until then, makers may use different tests, so compare their safety claims with care.",
+      "sources": [
+       {
+        "name": "BigGo Finance",
+        "date": "2026-12-12",
+        "url": "https://finance.biggo.com/news/ea89dd52-2dd1-4358-8502-608549ffe74c"
+       }
+      ]
+     }
+    ],
+    "career": [
+     {
+      "tag": "Jobs",
+      "title": "Chinese firms look for staff abroad",
+      "summary": "BYD, a Chinese maker of electric cars and batteries, plans to hire 40,000 local staff in Europe, a senior manager says. Solar and battery firm Sungrow lists hiring contacts for five world regions.",
+      "why": "Engineers outside China can look for work with Chinese firms near home. Apply only through the company's own page.",
+      "sources": [
+       {
+        "name": "The Star, citing Bloomberg",
+        "date": "2026-12-30",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/30/europe-expansion-to-test-byd-in-house-playbook"
+       },
+       {
+        "name": "Sungrow careers page",
+        "date": "",
+        "url": "https://www.sungrowpower.com/en/about/career"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Solar cuts staff while CATL hires",
+      "summary": "Five big solar makers had 40,589 fewer workers at the end of 2025 than a year before. Battery maker CATL is offering over 6,000 jobs to 2027 graduates.",
+      "why": "Solar factory skills in quality and automation can also fit battery work. CATL's notice covers people with overseas degrees. Check open roles at Talent.CATL.com.",
+      "sources": [
+       {
+        "name": "Reuters, via The Edge",
+        "date": "2026-10-14",
+        "url": "https://theedgemalaysia.com/node/821829"
+       },
+       {
+        "name": "Tianjin University careers",
+        "date": "",
+        "url": "https://job.tju.edu.cn/recruitment/content/type/2/id/6139.html"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Certificates",
+      "title": "How to become a registered electrical engineer",
+      "summary": "China has two exams: a basic one, then a professional one. With an electrical engineering degree you need 4 or 5 years of design work before the second.",
+      "why": "Foreign engineers may apply if they live or work in a free trade zone. The 2026 exams were on 31 October and 1 November, with sign-up in August. Watch www.pqrc.org.cn for 2027.",
+      "sources": [
+       {
+        "name": "Beijing exam notice",
+        "date": "",
+        "url": "https://rsj.beijing.gov.cn/ywsite/bjpta/zcwj/2026zc/202608/P020260810499193004850.pdf"
+       },
+       {
+        "name": "Hubei exam office",
+        "date": "2026-08-04",
+        "url": "https://rst.hubei.gov.cn/hbrsksw/zyjslks/zyjsry/2026ks/2026kcsjzcgcs/202608/t20260804_5988526.shtml"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Skills",
+      "title": "Three energy jobs win official status",
+      "summary": "In September, China added 11 new jobs to its official list. They include microgrid manager, hydrogen production worker and fuel cell maker.",
+      "why": "Official status can lead to skill standards and training courses. A microgrid is a small local grid, often with solar and batteries.",
+      "sources": [
+       {
+        "name": "China Education Online",
+        "date": "2026-09-10",
+        "url": "https://www.eol.cn/news/yaowen/202609/t20260910_2772809.shtml"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Pay",
+      "title": "Power pay depends on the employer",
+      "summary": "Power, heat, gas and water workers averaged 160,897 yuan in 2025 outside private firms. In private firms the average was 66,451 yuan.",
+      "why": "These are yearly averages for all jobs, not only engineers. State Grid takes graduates through zhaopin.sgcc.com.cn, and its notice says no fee is charged.",
+      "sources": [
+       {
+        "name": "National Bureau of Statistics",
+        "date": "2026-05-15",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+       },
+       {
+        "name": "State Grid notice, via NetEase",
+        "date": "2026-11-18",
+        "url": "https://www.163.com/dy/article/LC1B39J80514S0EB.html"
+       }
+      ],
+      "background": true
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Choosing Chinese solar and battery equipment",
+    "title": "read the data sheet before you pay",
+    "steps": [
+     "Check the panel's numbers yourself. Efficiency = watts ÷ (area in m² × 1,000). Example: a 630 W panel with an area of 2.7 m² gives 630 ÷ 2,700 = 23.3%. If the sheet claims much more, ask why. China's new minimum for the common TOPCon panel type is reported as about 23.2%.",
+     "For a battery, read five lines: energy you can really use (kWh), power (kW), working temperature, number of cycles, and capacity left after those cycles. A cycle number means little unless the sheet also gives the test temperature and how deeply the battery was emptied.",
+     "Ask for test reports that name the exact model. Have an independent lab test random samples before shipping, for panel power and hidden cracks. Match serial numbers on arrival, and agree in the contract what happens if goods fail. Follow local safety rules and the maker's manual."
+    ],
+    "paper": {
+     "finding": "Researchers tested solar stations in villages in Henan, central China, less than two years after they opened. At one, 20 clean panels gave 1.98% less power than the label on average. At another, 20 panels left uncleaned for 20 days, with some shade, gave about 10.8% less.",
+     "limit": "The tests are from 2019 and compare two different stations in one county, so they do not prove how much of the gap came from dust alone.",
+     "source": {
+      "name": "Energy Conversion and Management: X (free to read)",
+      "date": "2026-09-19",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2590174526008147"
+     }
+    }
+   }
+  }
+ ]
+}

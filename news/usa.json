@@ -1,0 +1,465 @@
+{
+ "editions": [
+  {
+   "place": "usa",
+   "date": "2026-12-31",
+   "updated": "2026-12-31T08:55:49+03:00",
+   "headline": "US keeps old coal plants ready",
+   "standfirst": "A government order keeps a Minnesota coal unit ready for winter, just as the largest US grid warns of too little future supply.",
+   "lead": {
+    "paras": [
+     "A coal unit at the Sherco plant in Minnesota was due to close on December 31. An Energy Department order now keeps it ready until March 31, 2027. Its owner, Xcel Energy, says it will comply.",
+     "POWER magazine lists seven other coal plants under such orders. The department points to possible power shortages. The orders also cost money: the owner of a Michigan plant reported $303 million in net costs by the end of September."
+    ],
+    "sources": [
+     {
+      "name": "FOX 9",
+      "date": "2026-12-30",
+      "url": "https://www.fox9.com/news/trump-admin-halts-closure-minnesota-coal-fired-electrical-plant-unit"
+     },
+     {
+      "name": "POWER",
+      "date": "2026-12-30",
+      "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/"
+     },
+     {
+      "name": "The Next Web",
+      "date": "2026-12-30",
+      "url": "https://thenextweb.com/news/power-grid-emergency-coal-plants-data-centres-doe"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Home electricity, average per kWh",
+     "value": "18.64¢",
+     "change": "October, up 3.8% in a year",
+     "source": {
+      "name": "Yahoo News",
+      "date": "2026-12-29",
+      "url": "https://www.yahoo.com/news/us/articles/map-shows-states-where-electricity-101747914.html"
+     }
+    },
+    {
+     "label": "Natural gas, per MMBtu",
+     "value": "$2.77",
+     "change": "down 21% in a month",
+     "source": {
+      "name": "Trading Economics",
+      "date": "2026-12-31",
+      "url": "https://tradingeconomics.com/commodity/natural-gas"
+     }
+    },
+    {
+     "label": "Solar installed, panel capacity",
+     "value": "310 GW",
+     "change": "10.4 GW added July to September",
+     "source": {
+      "name": "SEIA",
+      "date": "2026-12-08",
+      "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+     }
+    },
+    {
+     "label": "Large grid batteries running",
+     "value": "55.7 GW",
+     "change": "up 18.2 GW in a year",
+     "source": {
+      "name": "GCN",
+      "date": "2026-12-27",
+      "url": "https://gcn.com/eia-data-show-record-gigawatts-batteries/24298"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Connecting a power plant takes longer",
+    "prefix": "",
+    "suffix": " months",
+    "note": "Middle value, from first request to first normal operation, by the year the plant opened. Some regions had no 2025 data.",
+    "source": {
+     "name": "Berkeley Lab",
+     "date": "",
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    },
+    "bars": [
+     {
+      "label": "Opened in 2008",
+      "value": 22
+     },
+     {
+      "label": "Opened in 2015",
+      "value": 36
+     },
+     {
+      "label": "Opened in 2025",
+      "value": 61,
+      "highlight": true
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Power grid",
+      "title": "Largest US grid falls short again",
+      "summary": "PJM serves 67 million people. It looked for power plants to cover June 2029 to May 2030, but got 16.3 GW less than its safety target.",
+      "why": "Missing the target does not mean certain blackouts. PJM says data centres are the main cause of growth, so new plants and batteries are needed.",
+      "sources": [
+       {
+        "name": "PJM",
+        "date": "2026-12-22",
+        "url": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html"
+       },
+       {
+        "name": "Modo Energy",
+        "date": "2026-12-23",
+        "url": "https://modoenergy.com/research/en/pjm-capacity-auction-2029-2030-shortfall-price-cap-frr"
+       }
+      ]
+     },
+     {
+      "tag": "Solar",
+      "title": "New import tax lifts panel prices",
+      "summary": "Since December 4, imported solar cells and panels face a 15% import tax. There is also a lowest allowed price of $0.38 per watt for finished panels.",
+      "why": "Importers who declare a lower price must pay the gap. Some countries have special rates, so check where the panels come from before you give a price.",
+      "sources": [
+       {
+        "name": "EY",
+        "date": "",
+        "url": "https://taxnews.ey.com/news/2026-1695-us-section-232-proclamation-establishes-minimum-import-prices-and-a-15-percent-tariff-on-polysilicon-and-derivative-products"
+       },
+       {
+        "name": "pv magazine USA",
+        "date": "2026-11-28",
+        "url": "https://now.solar/2026/11/28/section-232-solar-tariffs-take-effect-december-4-heres-what-the-industry-needs-to-know-pv-magazine-usa/"
+       },
+       {
+        "name": "Green Building Africa",
+        "date": "2026-12-28",
+        "url": "https://now.solar/2026/12/28/solar-panel-prices-hold-firm-in-china-as-us-market-edges-higher-green-building-africa/"
+       }
+      ]
+     },
+     {
+      "tag": "Gas",
+      "title": "Gas gets cheaper in warm weather",
+      "summary": "US natural gas was near $2.77 on Thursday. Warm forecasts, record output and stocks 6.6% above the five-year average pushed the price down.",
+      "why": "Gas makes about 40% of US electricity, so its price affects power costs. Strong exports by ship kept the price from falling further.",
+      "sources": [
+       {
+        "name": "Trading Economics",
+        "date": "2026-12-31",
+        "url": "https://tradingeconomics.com/commodity/natural-gas"
+       },
+       {
+        "name": "EIA",
+        "date": "2026-12-08",
+        "url": "https://www.eia.gov/outlooks/steo/"
+       }
+      ]
+     },
+     {
+      "tag": "Tax rules",
+      "title": "Tax credit deadline for newer solar projects",
+      "summary": "Solar and wind projects that began building after July 4, 2026 must be running by the end of 2027 to get the federal tax credit.",
+      "why": "Batteries have more time. But for those started in 2027, at least 60% of the equipment cost must come from outside restricted foreign suppliers. Ask a tax adviser.",
+      "sources": [
+       {
+        "name": "projectfinance.law",
+        "date": "",
+        "url": "https://www.projectfinance.law/publications/new-construction-start-rules-for-wind-and-solar"
+       },
+       {
+        "name": "Plante Moran",
+        "date": "",
+        "url": "https://www.plantemoran.com/explore-our-thinking/insight/2026/10/battery-energy-storage-system"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Signed",
+      "title": "Texas gas plant for AI computers",
+      "summary": "NRG signed a 15-year power deal with an unnamed AI company. It plans a 1.2 GW gas plant near Donie, with the first unit in late 2029.",
+      "why": "NRG expects about 3,000 building jobs over three years, but only 30 permanent ones. The project still depends on tax agreements and other steps.",
+      "sources": [
+       {
+        "name": "NRG Energy",
+        "date": "2026-12-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm"
+       }
+      ]
+     },
+     {
+      "tag": "Now running",
+      "title": "Utah's deep-heat power plant grows",
+      "summary": "Fervo started two more units at Cape Station on December 23. That completes the first stage of about 100 MW. The plant makes power from hot rock deep underground.",
+      "why": "Another 400 MW is under construction for 2028. This work needs drilling skills, so oil and gas workers may find a place here.",
+      "sources": [
+       {
+        "name": "Fervo Energy",
+        "date": "2026-12-28",
+        "url": "https://fervoenergy.com/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule/"
+       },
+       {
+        "name": "POWER",
+        "date": "2026-12-17",
+        "url": "https://www.powermag.com/doe-offers-fervo-4-8b-in-conditional-financing-for-1-gw-of-enhanced-geothermal-expansion/"
+       }
+      ]
+     },
+     {
+      "tag": "Opening soon",
+      "title": "California solar farm adds big battery",
+      "summary": "Octopus Energy's fund has invested in a 67 MW solar farm in California with 200 MWh of batteries. The company says it will start soon.",
+      "why": "At 67 MW, full batteries could run for about three hours. That helps move midday solar power into the evening.",
+      "sources": [
+       {
+        "name": "Renewable Energy Magazine",
+        "date": "2026-12-16",
+        "url": "https://www.renewableenergymagazine.com/pv_solar/octopus-energy-generation-supports-us-solar-farm-20261216"
+       }
+      ]
+     },
+     {
+      "tag": "Completed",
+      "title": "Two offshore wind farms are finished",
+      "summary": "Vineyard Wind, with 62 turbines, was fully running by the end of October. Revolution Wind, with 65, was declared complete about a week later.",
+      "why": "Both stand off the US northeast coast and now need long-term repair crews. Two other projects nearby are stalled for at least two years.",
+      "sources": [
+       {
+        "name": "The New Bedford Light",
+        "date": "2026-12-29",
+        "url": "https://newbedfordlight.org/2026-in-review-offshore-wind-projects-reach-finish-line-despite-opposition"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Grid planning",
+      "title": "AI will check grid connection requests",
+      "summary": "The Energy Department chose four projects for $19.1 million. Their AI tools aim to cut the 9 to 12 months lost before connection studies start.",
+      "why": "The department says over 80% of applications at several grid operators need corrections first. A complete file is still your best way to save time.",
+      "sources": [
+       {
+        "name": "US Department of Energy",
+        "date": "2026-12-15",
+        "url": "https://www.energy.gov/oe/articles/super-intelligence-projects-aim-accelerate-grid-connections-and-bring-more-power-0"
+       }
+      ]
+     },
+     {
+      "tag": "Rules",
+      "title": "Regulator keeps rules on data centres' power",
+      "summary": "On December 17, the federal energy regulator largely kept its rules for big users with on-site power plants in PJM. Only 50 MW at one site can be left out of grid charges.",
+      "why": "Building your own plant does not remove all grid costs. Users who agree to limit their grid use can choose new types of service.",
+      "sources": [
+       {
+        "name": "Holland & Knight",
+        "date": "2026-12-21",
+        "url": "https://www.hklaw.com/en/insights/publications/2026/12/ferc-reworks-pjm-rules-for-on-site-generation"
+       },
+       {
+        "name": "FERC",
+        "date": "2026-12-17",
+        "url": "https://www.ferc.gov/news-events/news/summaries-december-2026-commission-meeting"
+       }
+      ]
+     },
+     {
+      "tag": "Tests from March",
+      "title": "Data centre that can slow down",
+      "summary": "A 96 MW centre in Virginia will slow some AI work when the grid is under stress. The goal is to cut its power use by about 20%.",
+      "why": "If tests work, such centres could connect with fewer new power lines. There are no results from this site yet.",
+      "sources": [
+       {
+        "name": "IEEE Spectrum",
+        "date": "2026-12-09",
+        "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Permit granted",
+      "title": "First small reactor cleared for building",
+      "summary": "In September, the nuclear regulator let the Tennessee Valley Authority build a 300 MW reactor at Clinch River. It is the first US permit for a commercial small reactor.",
+      "why": "A building permit is not permission to run. The owner needs a second licence before it can load fuel.",
+      "sources": [
+       {
+        "name": "NRC",
+        "date": "2026-12-23",
+        "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-086"
+       },
+       {
+        "name": "NRC",
+        "date": "2026-09-29",
+        "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-079"
+       }
+      ]
+     },
+     {
+      "tag": "Planned for early 2027",
+      "title": "Sodium battery factory in Sacramento",
+      "summary": "Peak Energy plans to start making sodium grid batteries in California in early 2027. The factory is designed for up to 4 GWh a year.",
+      "why": "The company says they need no active cooling. That could cut costs in hot states, but wait for independent results.",
+      "sources": [
+       {
+        "name": "Peak Energy",
+        "date": "2026-07-08",
+        "url": "https://peakenergy.com/news/latest/gigafactory-announcement"
+       },
+       {
+        "name": "ElectVehicles",
+        "date": "2026-12-22",
+        "url": "https://www.electvehicles.com/2026/12/peak-energy-sodium-ion-battery-plant-sacramento.html"
+       }
+      ]
+     },
+     {
+      "tag": "First units by 2028",
+      "title": "Iron batteries that last for days",
+      "summary": "Google and Xcel Energy intend to add 300 MW of iron-air batteries to the Upper Midwest grid. The maker, Form Energy, says they can run for up to 100 hours.",
+      "why": "Most grid batteries run for only a few hours. Longer storage could help in a cold week with little wind or sun.",
+      "sources": [
+       {
+        "name": "Utility Dive",
+        "date": "2026-03-04",
+        "url": "https://www.utilitydive.com/news/worlds-largest-grid-battery-part-of-google-xcel-energy-agreement/813793/"
+       },
+       {
+        "name": "TechCrunch",
+        "date": "2026-12-28",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter"
+       }
+      ]
+     }
+    ],
+    "career": [
+     {
+      "tag": "Pay",
+      "title": "What US energy jobs pay",
+      "summary": "Half of US electrical engineers earned more than $120,630 a year in May 2025. For electricians, the middle figure was $63,190.",
+      "why": "Solar installers earned less, $53,140. But official forecasts show their jobs growing 37% from 2025 to 2035.",
+      "sources": [
+       {
+        "name": "BLS: electrical engineers",
+        "date": "2026-10-29",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+       },
+       {
+        "name": "BLS: electricians",
+        "date": "2026-11-30",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+       },
+       {
+        "name": "BLS: solar installers",
+        "date": "2026-08-27",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/solar-photovoltaic-installers.htm"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Training",
+      "title": "National lab internships close January 6",
+      "summary": "The Energy Department's paid summer internships last 10 weeks at national laboratories. The listed deadline is January 6, 2027, at 5:00 pm US Eastern time.",
+      "why": "It is for undergraduates and recent graduates. You must be a US citizen or permanent resident, with a grade average of at least 3.0.",
+      "sources": [
+       {
+        "name": "US Department of Energy",
+        "date": "",
+        "url": "https://science.osti.gov/wdts/suli/How-to-Apply"
+       },
+       {
+        "name": "Who can apply",
+        "date": "",
+        "url": "https://science.osti.gov/wdts/suli/Eligibility"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "The licence that lets engineers sign",
+      "summary": "A Professional Engineer licence lets you approve designs and serve the public directly. The power exam has 80 questions and costs $400.",
+      "why": "Each state gives its own licence. Most ask for an engineering degree, a first exam, some years of work and then this exam. Entry-level jobs do not need it.",
+      "sources": [
+       {
+        "name": "NCEES",
+        "date": "",
+        "url": "https://ncees.org/exams/pe-exam/electrical-and-computer/"
+       },
+       {
+        "name": "BLS: electrical engineers",
+        "date": "2026-10-29",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Training",
+      "title": "Earn while you learn electrical work",
+      "summary": "Apprentice electricians get wages while they train. The programme run by the IBEW union and employers takes five years for building electricians.",
+      "why": "Power-line workers train for three and a half years. Practise basic algebra before the entry test. Most states also require an electrician's licence.",
+      "sources": [
+       {
+        "name": "electrical training ALLIANCE",
+        "date": "",
+        "url": "https://www.electricaltrainingalliance.org/SamplePage/Applicants"
+       },
+       {
+        "name": "BLS: electricians",
+        "date": "2026-11-30",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Certificates",
+      "title": "A first solar certificate from NABCEP",
+      "summary": "NABCEP's PV Associate is for people new to solar. You need an approved course, or at least six months of related full-time work, and then an exam.",
+      "why": "The exam changed in April 2026, so use new study material. It does not replace a state licence where one is needed.",
+      "sources": [
+       {
+        "name": "NABCEP",
+        "date": "",
+        "url": "https://www.nabcep.org/certifications/nabcep-associate-program/"
+       },
+       {
+        "name": "BLS: solar installers",
+        "date": "2026-08-27",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/solar-photovoltaic-installers.htm"
+       }
+      ],
+      "background": true
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Connecting to the grid",
+    "title": "what a connection study checks",
+    "steps": [
+     "Know the questions. The grid company adds your plant to a computer model of its network. It looks for overloaded lines, wrong voltage, fault current too high for the breakers, and loss of stability. It repeats this with one line or plant out of service.",
+     "Do a first current check. Take a 10 MW plant at 34.5 kV with a power factor of 0.95. Three-phase current is 10,000 ÷ (1.732 × 34.5 × 0.95) = about 176 A. Compare it with the ratings of the cable, transformer and line, with the margin your local code asks for.",
+     "Send a complete file. Include proof that you control the land, a one-line drawing, maker's data sheets, and a computer model that matches the real equipment. Compare two connection points early, and set aside money for study fees and grid upgrades. Follow local rules and the maker's manual."
+    ],
+    "paper": {
+     "finding": "Berkeley Lab studied more than 2,100 cost estimates from five US grid areas. For 2018 to 2024, projects that finished the process had average grid costs of $194 per kW. Projects that dropped out had $671 per kW.",
+     "limit": "These are early estimates, few finished projects were in the data, and it does not prove that cost alone made projects leave.",
+     "source": {
+      "name": "Berkeley Lab",
+      "date": "2026-02-23",
+      "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
+     }
+    }
+   }
+  }
+ ]
+}

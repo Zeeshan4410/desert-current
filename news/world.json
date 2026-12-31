@@ -1,20 +1,31 @@
 {
  "editions": [
   {
+   "place": "world",
    "date": "2026-12-31",
-   "updated": "2026-12-31T06:46:29+03:00",
-   "headline": "Oman opens wind and solar plants",
-   "standfirst": "Two wind farms and one solar plant are now running, and an oil company will buy their power.",
+   "updated": "2026-12-31T08:59:09+03:00",
+   "headline": "Oil heads for biggest gain since 2021",
+   "standfirst": "Conflict made oil much more expensive in 2026, but the world may have too much of it in 2027.",
    "lead": {
     "paras": [
-     "Oman has opened the Riyah 1 and Riyah 2 wind farms and the North Oman Solar plant. Together they can send out 327 MW. All three are already selling power.",
-     "Petroleum Development Oman, an oil and gas producer, will buy the power for 18 years. Wind can also work after sunset, so it supports the solar plant."
+     "Brent oil, the main world price, was about $87 a barrel early on Thursday. It is up about 44% this year. That would be its biggest yearly rise since 2021.",
+     "Next year may look different. The International Energy Agency (IEA) expects supply to be 2.5 million barrels a day above demand in 2027. A month earlier it expected 3.8 million."
     ],
     "sources": [
      {
-      "name": "SaudiGulf Projects",
-      "date": "2026-12-30",
-      "url": "https://www.saudigulfprojects.com/2026/12/riyah-1-riyah-2-north-oman-solar-327-mw-inaugurated-pdo-oqae-totalenergies/"
+      "name": "The National",
+      "date": "2026-12-31",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
+     },
+     {
+      "name": "Reuters, via BNN Bloomberg",
+      "date": "2026-12-11",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/11/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/"
+     },
+     {
+      "name": "The Peninsula",
+      "date": "2026-12-27",
+      "url": "https://thepeninsulaqatar.com/pdf/20261226_1798318549-67.pdf"
      }
     ]
    },
@@ -22,25 +33,25 @@
     {
      "label": "Oil, one barrel",
      "value": "$87.37",
-     "change": "up about 3.6% Thursday",
+     "change": "up 3.6% early Thursday",
      "source": {
-      "name": "Trading Economics",
+      "name": "The National",
       "date": "2026-12-31",
-      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
      }
     },
     {
      "label": "Gas by ship to Asia, per MMBtu",
-     "value": "$20.80",
-     "change": "down $1.70",
+     "value": "$21.80",
+     "change": "up $0.90 in a week",
      "source": {
-      "name": "Energy Intelligence",
-      "date": "2026-12-24",
-      "url": "https://www.energyintel.com/000001a2-a571-d558-a7f2-ed75d0db0000"
+      "name": "The Peninsula",
+      "date": "2026-12-27",
+      "url": "https://thepeninsulaqatar.com/pdf/20261226_1798318549-67.pdf"
      }
     },
     {
-     "label": "Solar panels, per watt",
+     "label": "Solar panels outside China, per watt",
      "value": "$0.112",
      "change": "no change",
      "source": {
@@ -50,274 +61,380 @@
      }
     },
     {
-     "label": "Solar batteries, per kWh",
+     "label": "Storage batteries, per kWh",
      "value": "$89",
      "change": "up 23% in a year",
      "source": {
-      "name": "BloombergNEF",
-      "date": "2026-12-01",
-      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+      "name": "BloombergNEF, via ESS News",
+      "date": "2026-12-07",
+      "url": "https://www.ess-news.com/2026/12/07/battery-pack-prices-rise-5-in-2026-as-storage-costs-jump/"
      }
     }
    ],
    "chart": {
-    "title": "Oman's new plants: wind leads",
-    "prefix": "",
-    "suffix": " MW",
-    "note": "Most power each type can send out.",
+    "title": "Battery packs are cheapest in China",
+    "prefix": "$",
+    "suffix": "",
+    "note": "Average 2026 price per kWh for lithium battery packs of all kinds, including electric cars.",
     "source": {
-     "name": "SaudiGulf Projects",
-     "date": "2026-12-30",
-     "url": "https://www.saudigulfprojects.com/2026/12/riyah-1-riyah-2-north-oman-solar-327-mw-inaugurated-pdo-oqae-totalenergies/"
+     "name": "BloombergNEF, via ESS News",
+     "date": "2026-12-07",
+     "url": "https://www.ess-news.com/2026/12/07/battery-pack-prices-rise-5-in-2026-as-storage-costs-jump/"
     },
     "bars": [
      {
-      "label": "Wind",
-      "value": 222,
+      "label": "China",
+      "value": 88,
       "highlight": true
      },
      {
-      "label": "Solar",
-      "value": 105
+      "label": "World average",
+      "value": 117
+     },
+     {
+      "label": "India",
+      "value": 121
+     },
+     {
+      "label": "Europe",
+      "value": 130
+     },
+     {
+      "label": "North America",
+      "value": 145
      }
     ]
    },
    "sections": {
-    "world": [
+    "news": [
      {
-      "title": "Oil rises after three days down",
-      "summary": "Brent oil rose more than 3% to about $87 early on Thursday. Reports say the US is considering new strikes on Iran.",
-      "why": "No final decision was reported. Higher US oil stocks and forecasts of extra supply in 2027 held the price back.",
+      "tag": "Batteries",
+      "title": "China ends battery export tax refund",
+      "summary": "From 1 January 2027, China will stop giving a tax refund on battery exports. The refund was already cut from 9% to 6% in April.",
+      "why": "BloombergNEF says this could limit how far battery prices fall in 2027. Ask your supplier if the price in your offer already includes this change.",
       "sources": [
        {
-        "name": "Trading Economics",
-        "date": "2026-12-31",
-        "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+        "name": "ESS News",
+        "date": "2026-12-07",
+        "url": "https://www.ess-news.com/2026/12/07/battery-pack-prices-rise-5-in-2026-as-storage-costs-jump/"
+       },
+       {
+        "name": "Energy-Storage.news",
+        "date": "2026-12-10",
+        "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/"
+       },
+       {
+        "name": "Mysteel",
+        "date": "2026-01-12",
+        "url": "https://www.mysteel.net/analysis/5109808-chinas-phase-out-of-export-tax-rebates-on-batteries-policy-rationale-industry-impacts-and-strategic-responses"
        }
       ]
      },
      {
-      "title": "India reaches 21 GWh of grid batteries",
-      "summary": "Large batteries now running on India's grid can hold 21 GWh in total, pv magazine reports.",
-      "why": "GWh shows how much energy a battery can hold. It does not show how fast the battery can deliver it.",
+      "tag": "Coal",
+      "title": "World coal use reaches a new record",
+      "summary": "The world will use about 8.9 billion tonnes of coal in 2026, the IEA estimates. Gas became expensive, so some countries burned more coal for power.",
+      "why": "The IEA expects coal use to be lower by 2031. This depends on gas prices falling back to their old level by 2028.",
       "sources": [
        {
-        "name": "pv magazine",
-        "date": "2026-12-30",
-        "url": "http://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/"
+        "name": "Down To Earth",
+        "date": "2026-12-18",
+        "url": "https://www.downtoearth.org.in/energy/west-asia-conflict-pushes-global-coal-demand-to-record-89-billion-tonnes-in-2026-iea"
+       },
+       {
+        "name": "CEO Magazine Poland",
+        "date": "2026-12-17",
+        "url": "https://ceo.com.pl/en/global-coal-demand-iea-2026/"
        }
       ]
      },
      {
-      "title": "Solar grows across the Middle East",
-      "summary": "The Middle East and North Africa added about 12.2 GW of solar in 2025. Large batteries are now part of many new projects.",
-      "why": "Engineers who understand both solar and batteries can work on more of these projects.",
+      "tag": "Nuclear",
+      "title": "Fifteen nuclear reactors begin construction",
+      "summary": "Building work started on 15 nuclear power reactors around the world in 2026. Another 8 were connected to the grid, World Nuclear News reports.",
+      "why": "Only connected reactors can send power now. The new building sites still need years of civil, electrical and safety work.",
       "sources": [
        {
-        "name": "pv magazine",
-        "date": "2026-12-30",
-        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+        "name": "World Nuclear News",
+        "date": "2026-12-23",
+        "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026"
        }
       ]
-     }
-    ],
-    "gcc": [
-     {
-      "title": "Abu Dhabi aims for much more solar",
-      "summary": "Abu Dhabi wants more than 35 GW of solar power by 2035. Its step on the way is 14 GW by 2030.",
-      "why": "The plan also includes up to 15 GW of storage. These are goals, not finished plants.",
-      "sources": [
-       {
-        "name": "pv magazine",
-        "date": "2026-12-30",
-        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
-       }
-      ],
-      "tag": "UAE"
      },
      {
-      "title": "Red Sea solar and batteries fully running",
-      "summary": "The Red Sea project has been in full operation since September. It has 358 MW of solar and about 1.2 GWh of batteries.",
-      "why": "Full batteries could replace the full solar output for a little over three hours.",
-      "sources": [
-       {
-        "name": "pv magazine",
-        "date": "2026-12-30",
-        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
-       }
-      ],
-      "tag": "Saudi Arabia",
-      "background": true
-     }
-    ],
-    "qatar": [
-     {
-      "title": "Kahramaa signed large network contracts",
-      "summary": "Kahramaa signed contracts worth about QAR 3 billion in November. The work is on the power and water networks.",
-      "why": "Stronger networks help new buildings and new power plants to connect. We found no new Kahramaa solar news today.",
-      "sources": [
-       {
-        "name": "SaudiGulf Projects",
-        "date": "2026-11-26",
-        "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
-       }
-      ],
       "tag": "Power grid",
-      "background": true
-     },
-     {
-      "title": "Clean power could take a bigger share",
-      "summary": "Renewable power's share of Qatar's power capacity could more than double by 2035, pv magazine reported in October.",
-      "why": "Capacity is the most a plant can make. Solar works only by day, so its share of real electricity is usually lower.",
+      "title": "Many projects wait for the grid",
+      "summary": "Projects of more than 2,500 GW are waiting for a grid connection worldwide, the IEA says. They include solar, wind, batteries and large computer centres.",
+      "why": "Better use of the lines could free space for 1,200 to 1,600 GW, the IEA estimates. Check the grid connection first when you plan a plant.",
       "sources": [
        {
-        "name": "pv magazine",
-        "date": "2026-10-13",
-        "url": "https://www.pv-magazine.com/2026/10/13/qatars-renewable-capacity-share-to-more-than-double-by-2035/"
+        "name": "International Energy Agency",
+        "date": "",
+        "url": "https://www.iea.org/reports/electricity-2026/executive-summary"
+       },
+       {
+        "name": "MarketScale",
+        "date": "2026-12-30",
+        "url": "https://www.marketscale.com/industries/energy/grid-fixes-could-connect-up-to-1600-gw-of-stalled-projects-iea-estimates"
        }
       ],
-      "tag": "Solar",
       "background": true
+     }
+    ],
+    "projects": [
+     {
+      "tag": "UK",
+      "title": "Giant sea wind farm sends first power",
+      "summary": "Hornsea 3 in the North Sea has started sending power to the UK grid. When finished, it will be the world's largest offshore wind farm, at 2.9 GW.",
+      "why": "The farm is still being built. Its developer, Ørsted, expects full operation between late 2027 and early 2028.",
+      "sources": [
+       {
+        "name": "Electrek",
+        "date": "2026-12-26",
+        "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/"
+       },
+       {
+        "name": "Ørsted, via EuropaWire",
+        "date": "2026-12-17",
+        "url": "https://news.europawire.eu/orsteds-hornsea-3-offshore-wind-farm-starts-supplying-electricity-to-the-uk-grid/2026/12/17/21/38/04/195366/"
+       }
+      ]
+     },
+     {
+      "tag": "India",
+      "title": "Battery site in India passes 10 GWh",
+      "summary": "Adani Green says its batteries at Khavda can now hold 10.14 GWh. In September the working total was 6.63 GWh.",
+      "why": "The company calls it the world's largest battery site in one place. The batteries store renewable power for the busy evening hours.",
+      "sources": [
+       {
+        "name": "The Business Standard",
+        "date": "2026-12-08",
+        "url": "https://www.tbsnews.net/world/south-asia/adani-says-it-has-commissioned-worlds-largest-single-site-battery-storage-gujarat"
+       },
+       {
+        "name": "SolarQuarter",
+        "date": "2026-12-08",
+        "url": "https://solarquarter.com/2026/12/08/adani-green-energy-expands-khavda-battery-storage-capacity-to-10-14-gwh/"
+       }
+      ]
+     },
+     {
+      "tag": "Chile",
+      "title": "Chile approves solar, wind and battery project",
+      "summary": "Officials in northern Chile gave environmental approval to the Llanura Solar project. It would have 1,151 MW of power and about 3.8 GWh of batteries.",
+      "why": "It is approved, but not being built yet. Building is planned from 2029 to 2031, with up to 1,200 workers.",
+      "sources": [
+       {
+        "name": "ESS News",
+        "date": "2026-12-30",
+        "url": "https://www.ess-news.com/2026/12/30/chile-approves-3-83-gwh-battery-storage-project-paired-with-wind-and-solar/"
+       }
+      ]
+     },
+     {
+      "tag": "South Africa",
+      "title": "South Africa agrees seven power projects",
+      "summary": "The main contracts are agreed for five solar plants and two battery projects. Together they are 1,240 MW, and 1,040 MW of that is solar.",
+      "why": "The battery projects now move to building work. The solar plants are expected to start by February 2029.",
+      "sources": [
+       {
+        "name": "TaiyangNews",
+        "date": "2026-12-18",
+        "url": "https://taiyangnews.info/markets/south-africa-closes-124-gw-solar-storage-projects"
+       },
+       {
+        "name": "Channel Africa",
+        "date": "2026-12-10",
+        "url": "https://www.channelafrica.co.za/channelafrica/news/sa-closes-1-2-billion-renewable-energy-battery-projects/"
+       }
+      ]
      }
     ],
     "ai": [
      {
-      "title": "Tesla plans a power unit for AI",
-      "summary": "Tesla's Powercore is made to link AI computer centres to the grid with less equipment. The first working units are planned for 2027.",
-      "why": "The report gives no price and no independent test results. Wait for these before you compare it with normal equipment.",
+      "tag": "Power for AI",
+      "title": "AI centres look for their own power",
+      "summary": "In Texas, NRG plans a 1.2 GW gas plant, mostly for one cloud and AI company. In Australia, AirTrunk signed an early deal on 650 MW of proposed renewable power and batteries.",
+      "why": "The IEA expects data centres worldwide to use about twice as much electricity in 2030 as in 2025. Skills in both power plants and data centres will be useful.",
       "sources": [
        {
-        "name": "The News International",
+        "name": "NRG Energy",
         "date": "2026-12-30",
-        "url": "https://thenews.com.pk/latest/1429695-teslas-powercore-promises-faster-grid-fixes-for-ai-data-centers-what-to-know"
-       }
-      ],
-      "tag": "Planned 2027"
-     },
-     {
-      "title": "AI will help drilling teams",
-      "summary": "Jaidah Energy won a five-year contract that starts in January 2027. Its AI will look for early signs of drilling problems.",
-      "why": "Engineers will still check the results and advise the team. The company expects safer work, but gave no test results.",
-      "sources": [
-       {
-        "name": "SaudiGulf Projects",
-        "date": "2026-12-29",
-        "url": "https://www.saudigulfprojects.com/2026/12/jaidah-energy-five-year-ai-real-time-drilling-optimization-contract-qatari-riyal/"
-       }
-      ],
-      "tag": "Oil and gas"
-     },
-     {
-      "title": "AI will search for better solar materials",
-      "summary": "Hitachi and Kyoto University started a project that runs until March 2029. AI will suggest new materials and the next tests to run.",
-      "why": "It could shorten years of lab work. The goal is a new type of solar cell without lead.",
-      "sources": [
-       {
-        "name": "Perovskite-Info",
-        "date": "2026-12-24",
-        "url": "https://www.perovskite-info.com/hitachi-and-kyoto-university-launch-ai-project-speed-lead-free-perovskite-solar"
+        "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm"
        },
        {
-        "name": "pv magazine",
-        "date": "2026-12-29",
-        "url": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/"
+        "name": "RenewEconomy",
+        "date": "2026-12-17",
+        "url": "https://reneweconomy.com.au/demand-is-clear-data-centres-anchor-major-new-solar-wind-and-battery-projects-across-two-states/"
+       },
+       {
+        "name": "International Energy Agency",
+        "date": "",
+        "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+       }
+      ]
+     },
+     {
+      "tag": "AI at work",
+      "title": "More energy companies now use AI",
+      "summary": "Two-thirds of energy companies in an IEA survey now use AI. A year earlier it was less than half.",
+      "why": "The IEA says AI can do about a quarter of energy workers' tasks today. Physical skills are harder to replace, and people must still check AI results.",
+      "sources": [
+       {
+        "name": "International Energy Agency",
+        "date": "2026-12-15",
+        "url": "https://www.iea.org/reports/world-energy-employment-2026/executive-summary"
+       },
+       {
+        "name": "Euronews",
+        "date": "2026-12-15",
+        "url": "https://www.euronews.com/2026/12/15/this-sector-is-short-of-workers-and-households-could-pay-the-price"
+       }
+      ]
+     },
+     {
+      "tag": "Forecasts",
+      "title": "AI predicts weather for wind and solar",
+      "summary": "Google's WeatherNext 3 gives a new world forecast every hour. It includes sunlight, clouds and wind at about the height of a turbine.",
+      "why": "Grid teams can use this to plan for changes in power. Google gave no independent test results at launch, so compare it with your own site data.",
+      "sources": [
+       {
+        "name": "AI News",
+        "date": "2026-09-08",
+        "url": "https://www.artificialintelligence-news.com/news/ai-weather-forecasting-google-weathernext-3-energy/"
        }
       ],
-      "tag": "Research"
+      "background": true
      }
     ],
     "next": [
      {
-      "title": "Batteries made with sodium",
-      "summary": "China's CATL began shipping large sodium batteries for the grid in December. Sodium is cheap and easy to find.",
-      "why": "They need less cooling, which could help in hot countries. Today each cell still costs more than a normal solar battery cell.",
+      "tag": "Starting now",
+      "title": "Power from hot rock deep underground",
+      "summary": "Fervo opens cracks in deep hot rock and pumps water through them to collect heat. Its first three units in Utah, US, about 100 MW in total, now work.",
+      "why": "The first units cost about $7,000 per kW, and the company wants to cut this. Small earthquakes were recorded there, so the ground must be watched closely.",
       "sources": [
        {
-        "name": "American Ceramic Society",
-        "date": "2026-12-18",
-        "url": "https://ceramics.org/ceramic-tech-today/sodium-ion-batteries-developments-2026/"
+        "name": "Fervo Energy",
+        "date": "2026-12-28",
+        "url": "https://fervoenergy.com/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule/"
        },
        {
-        "name": "Circunomics",
-        "date": "2026-12-11",
-        "url": "https://www.circunomics.com/blog/battery-market-2026-in-review-pricier-storage-busier-grids-and-a-passport-on-schedule"
+        "name": "POWER Magazine",
+        "date": "2026-12-01",
+        "url": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/"
        }
-      ],
-      "tag": "Starting now"
+      ]
      },
      {
-      "title": "Solid-state batteries still need time",
-      "summary": "These batteries use a solid material inside, not a liquid. Six Chinese companies plan to test them in vehicles in 2027.",
-      "why": "One research firm expects large growth only in 2031 or 2032. Do not plan a solar project around them yet.",
+      "tag": "First deliveries",
+      "title": "Sodium grid batteries still cost more",
+      "summary": "CATL offered sodium battery systems to one Chinese project at about $152 per kWh. Envision offered normal lithium systems for the same project at about $76.",
+      "why": "The sodium order is small, only 10% of the project, so its price may not be typical. Wait for results from real use before you choose it.",
       "sources": [
        {
-        "name": "Shanghai Metals Market",
-        "date": "2026-12-28",
-        "url": "https://news.metal.com/newscontent/SPPKAWXXV6GIJAQIDLYRVX7MLN2LCMRUTXTOQEY-solid-state-battery-progress-lags-in-2026-ahead-of-2027-demos"
+        "name": "ESS News",
+        "date": "2026-12-21",
+        "url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/"
+       }
+      ]
+     },
+     {
+      "tag": "After 2030",
+      "title": "Canada's first small reactor is late",
+      "summary": "The first small nuclear reactor at Darlington will not be ready by October 2030, as planned. It will also miss its cost target of CAD 7.7 billion.",
+      "why": "Its owner says design work on this first unit is still going on. A new date and cost are expected by mid-2027.",
+      "sources": [
+       {
+        "name": "World Nuclear News",
+        "date": "2026-11-11",
+        "url": "https://www.world-nuclear-news.org/articles/opg-to-revise-timeline-and-cost-of-first-smr-unit"
        }
       ],
-      "tag": "Tests in 2027"
+      "background": true
      }
     ],
     "career": [
      {
-      "title": "Kahramaa's job page lists grid roles",
-      "summary": "Its list includes a substation design engineer and a transmission network planning engineer. Both were posted in March 2026.",
-      "why": "The page gives no closing dates, so check that a job is still open. The titles also show which skills Kahramaa uses.",
+      "tag": "Jobs",
+      "title": "Electricians lead new energy jobs",
+      "summary": "Electricians and other trades workers have taken more than 2 million new energy jobs since 2019. No other group of workers grew as much, the IEA says.",
+      "why": "Electricity work could need 7.4 million more people by 2035 under today's policies. Trade training can be a good way in without a university degree.",
       "sources": [
        {
-        "name": "Kahramaa, March 2026 posts",
-        "date": "",
-        "url": "https://www.km.qa/Careers/Pages/JobOpportunities.aspx"
-       }
-      ],
-      "tag": "Qatar spotlight",
-      "background": true
-     },
-     {
-      "title": "Three companies won Kahramaa work twice",
-      "summary": "Larsen & Toubro, LS Cable and Voltage Engineering won contracts in both June and November. The June work is for the Dukhan solar plant.",
-      "why": "Check the job pages on their own websites. The reports do not mention hiring.",
-      "sources": [
-       {
-        "name": "SaudiGulf Projects",
-        "date": "2026-06-24",
-        "url": "https://www.saudigulfprojects.com/2026/06/qatar-awards-over-604-million-in-contracts-for-dukhan-solar-project-grid-connection-infrastructure/"
-       },
-       {
-        "name": "SaudiGulf Projects",
-        "date": "2026-11-26",
-        "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
-       }
-      ],
-      "tag": "Qatar spotlight",
-      "background": true
-     },
-     {
-      "title": "Saudi factory planned for solar frames",
-      "summary": "A factory in Jeddah is planned to make trackers. These are moving frames that turn solar panels to follow the sun.",
-      "why": "Large solar plants often use trackers, so learn how they change a design. The report gives no job numbers.",
-      "sources": [
-       {
-        "name": "pv magazine",
-        "date": "2026-12-30",
-        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
-       }
-      ],
-      "tag": "Gulf"
-     },
-     {
-      "title": "Skilled people are hard to find",
-      "summary": "About 6 in 10 energy companies and experts report a lack of skilled workers. Electricity jobs grew almost 6% in 2025.",
-      "why": "Solar, battery and electrical skills are wanted in many countries, not only in Qatar.",
-      "sources": [
-       {
-        "name": "IEA",
+        "name": "International Energy Agency",
         "date": "2026-12-15",
         "url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty"
        }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Wind needs 111,000 more technicians",
+      "summary": "Wind power will need about 682,000 technicians by 2030, two industry groups say. That is about 111,000 more than in 2026.",
+      "why": "China needs about half of the extra people. Demand is also rising in Europe, India, the Philippines and the UK, so look at wind firms there.",
+      "sources": [
+       {
+        "name": "Global Wind Energy Council",
+        "date": "",
+        "url": "https://www.gwec.net/reports/global-wind-workforce-outlook/2026"
+       },
+       {
+        "name": "Balkan Green Energy News",
+        "date": "2026-12-09",
+        "url": "https://balkangreenenergynews.com/wind-industry-needs-111000-more-technicians-by-2030/"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "A safety certificate for wind work",
+      "summary": "Many wind employers ask technicians for GWO Basic Safety Training. It covers first aid, lifting, fire, work at height and, for sea work, survival at sea.",
+      "why": "The certificate lasts 24 months, then you need a refresher course. Make sure the training centre puts your record in WINDA, GWO's official database.",
+      "sources": [
+       {
+        "name": "Maersk Training",
+        "date": "",
+        "url": "https://maersktraining.com/industries/renewables-industry/career-guides/gwo-training-explained"
+       },
+       {
+        "name": "Global Wind Organisation",
+        "date": "",
+        "url": "https://online.flippingbook.com/view/984936413/12"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "An engineer title known across borders",
+      "summary": "Experienced engineers can join the International Professional Engineer (IntPE) register. The UK asks for chartered status, a recognised degree and at least 7 years of work after it.",
+      "why": "Members include India, Pakistan, South Africa, Australia and the US. It can make registration abroad easier but does not replace a local licence. Ask your national engineering body.",
+      "sources": [
+       {
+        "name": "Engineering Council (UK)",
+        "date": "",
+        "url": "https://www.engc.org.uk/international-recognition/recognition-beyond-europe/international-register-of-professional-engineers-intpe/"
+       },
+       {
+        "name": "International Engineering Alliance",
+        "date": "",
+        "url": "https://internationalengineeringalliance.org/agreements/ipea/members"
+       }
+      ]
+     },
+     {
+      "tag": "Pay",
+      "title": "Same job, very different pay",
+      "summary": "Electrical engineers on short contracts in renewables average about $750 a day in North America. In Asia the average is about $395, says recruiter Airswift.",
+      "why": "The page does not say how many people were asked. Compare tax, living costs and the number of paid days, not only the daily rate.",
+      "sources": [
+       {
+        "name": "Airswift",
+        "date": "2026-09-03",
+        "url": "https://www.airswift.com/blog/what-energy-jobs-pay"
+       }
       ],
-      "tag": "Worldwide"
+      "background": true
      }
     ]
    },
@@ -327,11 +444,11 @@
     "steps": [
      "Find the daily limit in the maker's manual. The share of the battery you use is called depth of discharge.",
      "Divide the energy you need by that share. Example: you need 16 kWh at night and may use 80%. 16 ÷ 0.8 = 20 kWh. Then allow for power losses and ageing.",
-     "Set the low and high charge limits in the control system. Do not leave a hot battery full for long. Ask the maker first, as some batteries need regular full charges."
+     "Set the low and high charge limits in the control system. Do not leave a hot battery full for long. Follow local safety rules, and ask the maker first, as some batteries need regular full charges."
     ],
     "paper": {
-     "finding": "A 2025 study in China tested lithium iron phosphate cells, a common type in solar storage. Stored cells lost capacity faster when they were hotter. At 60 °C, cells kept 90-100% full faded much faster than less full ones.",
-     "limit": "These were small cells in a lab, and 60 °C is hotter than a well-cooled battery room.",
+     "finding": "A 2025 study in China tested lithium iron phosphate cells, a common type in solar storage. Cells used from empty to full lost capacity fastest. Cells kept between 10% and 60%, or 25% and 75%, lost it slowest.",
+     "limit": "These were small cells made with one supplier's materials and tested in a lab, so a large battery system may age differently.",
      "source": {
       "name": "Applied Sciences (free to read)",
       "date": "2025-12-02",

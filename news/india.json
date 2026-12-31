@@ -1,0 +1,403 @@
+{
+ "editions": [
+  {
+   "place": "india",
+   "date": "2026-12-31",
+   "updated": "2026-12-31T10:30:00+03:00",
+   "headline": "India's solar cell rule widens tomorrow",
+   "standfirst": "Many new solar projects for homes, shops and factories must now use cells from a government list.",
+   "lead": {
+    "paras": [
+     "From 1 January 2027 the rule covers two more groups of solar projects, if they start running after today. One is net metering, where spare power goes back to the grid. The other is open access, where a business buys power directly from a plant elsewhere.",
+     "The energy ministry refused a general delay. Projects that are already well advanced can ask for more time, and each case will be judged separately. The list holds far less factory capacity for cells than for panels, so check supply before you promise a date."
+    ],
+    "sources": [
+     {
+      "name": "BusinessLine, on Solar Now",
+      "date": "2026-12-18",
+      "url": "https://now.solar/2026/12/19/no-extension-on-local-sourcing-norms-for-solar-pv-cells-govt-businessline/"
+     },
+     {
+      "name": "Saur Energy",
+      "date": "2026-12-18",
+      "url": "https://www.saurenergy.com/solar-energy-news/almm-2-exemption-ends-dec-31-confirms-mnre-12922247"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Power exchange price, one unit (kWh)",
+     "value": "₹4.09",
+     "change": "November, up 33% yearly",
+     "source": {
+      "name": "Saur Energy",
+      "date": "2026-12-04",
+      "url": "https://www.saurenergy.com/solar-energy-news/nov-2026-update-higher-power-demand-pushes-iex-dam-prices-up-33-rtm-up-24-12864494"
+     }
+    },
+    {
+     "label": "Solar power installed",
+     "value": "180.54 GW",
+     "change": "total on 30 November",
+     "source": {
+      "name": "DD News, energy ministry review",
+      "date": "2026-12-25",
+      "url": "https://ddnews.gov.in/en/new-renewable-energy-ministry-year-end-review-2026-india-crosses-300-gw-non-fossil-energy-capacity-milestone-renewable-capacity-reaches-309-70-gw-in-2026/"
+     }
+    },
+    {
+     "label": "Highest power demand",
+     "value": "271 GW",
+     "change": "record, set in 2026",
+     "source": {
+      "name": "SolarQuarter",
+      "date": "2026-12-25",
+      "url": "https://solarquarter.com/2026/12/25/india-meets-record-271-gw-peak-power-demand-as-energy-shortage-falls-to-0-2-in-2026/"
+     }
+    },
+    {
+     "label": "Crude oil India buys, one barrel",
+     "value": "$93.28",
+     "change": "November; October was $119.91",
+     "source": {
+      "name": "ThePrint",
+      "date": "2026-12-22",
+      "url": "https://theprint.in/economy/indias-crude-oil-import-bill-jumped-54-to-126-bn-in-april-nov-despite-marginal-rise-in-volumes/3133716/"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Many approved panels, far fewer approved cells",
+    "prefix": "",
+    "suffix": " GW",
+    "note": "Factory capacity per year on the government's lists, November 2026. Cells waiting have applied to join.",
+    "source": {
+     "name": "BusinessLine, on Solar Now",
+     "date": "2026-12-18",
+     "url": "https://now.solar/2026/12/19/no-extension-on-local-sourcing-norms-for-solar-pv-cells-govt-businessline/"
+    },
+    "bars": [
+     {
+      "label": "Panels",
+      "value": 235
+     },
+     {
+      "label": "Cells",
+      "value": 49,
+      "highlight": true
+     },
+     {
+      "label": "Cells waiting",
+      "value": 16
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Batteries",
+      "title": "Grid batteries jump to 21 GWh",
+      "summary": "Large batteries running on India's grid can now hold 21 GWh. A year ago it was 0.8 GWh, says the India Energy Storage Alliance.",
+      "why": "Most of the growth came from a few private companies. Of the storage put out to bid in 2024, only 4% is running, and most of the rest is still in progress.",
+      "sources": [
+       {
+        "name": "ESS News",
+        "date": "2026-12-28",
+        "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/"
+       }
+      ]
+     },
+     {
+      "tag": "Power prices",
+      "title": "Clean peak-hour power costs above ₹6",
+      "summary": "The state company SECI chose seven firms to supply 1,200 MW for four peak hours each day. Prices are ₹6.12 to ₹6.15 per unit.",
+      "why": "Ordinary solar cost less than half of this in a June auction. The extra money pays for batteries that save solar power for the hours when buyers need it most.",
+      "sources": [
+       {
+        "name": "Renewable Watch",
+        "date": "2026-12-24",
+        "url": "https://renewablewatch.in/news/seci-announces-results-of-its-12-gw-fdre-auction-12943586"
+       },
+       {
+        "name": "IntelliNews",
+        "date": "2026-12-31",
+        "url": "https://www.intellinews.com/india-pays-double-for-peak-hour-green-power-as-33-gw-waits-for-a-buyer/"
+       }
+      ]
+     },
+     {
+      "tag": "Grid",
+      "title": "Full power lines waste solar",
+      "summary": "India switched off 8.13 billion units of solar power from April to June to keep the grid safe. Plants and power lines were not ready at the same time.",
+      "why": "A new Rajasthan system built to carry 20 GW started in September. We found no newer national total, so we cannot say how much it helped.",
+      "sources": [
+       {
+        "name": "Mercom India",
+        "date": "2026-07-29",
+        "url": "https://www.mercomindia.com/india-curtailed-8-13-twh-solar-power-in-q2-2026-to-maintain-grid-security"
+       },
+       {
+        "name": "Mercom India",
+        "date": "2026-10-12",
+        "url": "https://www.mercomindia.com/powergrid-commissions-project-to-evacuate-20-gw-renewable-power-in-rajasthan"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Oil and gas",
+      "title": "India's crude oil bill rises 54%",
+      "summary": "India spent $126.4 billion on imported crude oil from April to November. The amount of oil rose only 1.6%, so price caused most of the increase.",
+      "why": "About 88% of the crude oil India needs comes from abroad. Imports of gas by ship also grew, while gas production at home fell.",
+      "sources": [
+       {
+        "name": "ThePrint",
+        "date": "2026-12-22",
+        "url": "https://theprint.in/economy/indias-crude-oil-import-bill-jumped-54-to-126-bn-in-april-nov-despite-marginal-rise-in-volumes/3133716/"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Running",
+      "title": "Gujarat battery site passes 10 GWh",
+      "summary": "Adani Green started another 3,510 MWh of batteries at Khavda on 7 December. The site now has 10,142 MWh running.",
+      "why": "The company says this is nearly half of India's grid batteries. Sites this large need permanent teams for safety, cooling and control.",
+      "sources": [
+       {
+        "name": "T&D India",
+        "date": "2026-12-08",
+        "url": "https://www.tndindia.com/adani-green-commissions-additional-3510-mwh-battery-storage-capacity-at-khavda/"
+       }
+      ]
+     },
+     {
+      "tag": "Being built",
+      "title": "Karnataka starts a large water battery",
+      "summary": "Greenko has started building a 1.6 GW pumped storage plant in Belagavi district. It lifts water with spare power and makes electricity later.",
+      "why": "The estimated cost is ₹11,400 crore and the target start is 2028. Civil, water and electrical engineers all work on plants like this.",
+      "sources": [
+       {
+        "name": "Renewable Watch",
+        "date": "2026-12-15",
+        "url": "https://renewablewatch.in/news/greenko-commences-construction-of-16-gw-psp-in-karnataka-12910595"
+       },
+       {
+        "name": "Business Upturn",
+        "date": "",
+        "url": "https://businessupturn.com/nation/karnataka-to-launch-rs-11-400-crore-pumped-storage-project-in-belagavi/"
+       }
+      ]
+     },
+     {
+      "tag": "Partly running",
+      "title": "Rajasthan battery opens in stages",
+      "summary": "ACME Solar finished another battery section in Jaisalmer on 14 December. This project can now deliver about 357 MWh, out of 1,120 MWh planned.",
+      "why": "The state power company NHPC will buy the electricity. Opening in stages means testing and start-up work continues at the site.",
+      "sources": [
+       {
+        "name": "SolarQuarter",
+        "date": "2026-12-17",
+        "url": "https://solarquarter.com/2026/12/17/acme-solar-commissions-25-59-mw-102-36-mwh-battery-storage-capacity-in-rajasthan/"
+       }
+      ]
+     },
+     {
+      "tag": "Nuclear",
+      "title": "Rawatbhata's next reactor moves closer",
+      "summary": "Unit 7 in Rajasthan began commercial work in April. Unit 8 is expected to start within this financial year, which ends in March.",
+      "why": "A 2025 law aims to let private companies take part in nuclear power. Hindalco has sent a proposal for a small reactor, but that work is still at the design stage.",
+      "sources": [
+       {
+        "name": "DD India",
+        "date": "2026-12-31",
+        "url": "https://ddindia.co.in/2026/12/india-targets-100-gw-nuclear-power-capacity-by-2047-current-capacity-stands-at-8-78-gw/"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Planned",
+      "title": "Google will cool Vizag centre with air",
+      "summary": "Google's planned AI centre in Visakhapatnam will use air cooling to save water. Google expects this to need about 10% more electricity.",
+      "why": "The first part is expected in late 2028. Google says it will use Andhra Pradesh's clean power, so the state will need plants and lines on time.",
+      "sources": [
+       {
+        "name": "Pivot News, citing BusinessLine",
+        "date": "2026-12-25",
+        "url": "https://pivotnews.ai/five/google-executive-says-vizag-ai-hub-will-run-air-cooled-on"
+       }
+      ]
+     },
+     {
+      "tag": "Power demand",
+      "title": "Computer centres may need 26 GW",
+      "summary": "The Power Ministry expects computer centres to add 26.3 GW of demand by 2031-32. Its earlier estimate was 13.56 GW.",
+      "why": "This is a forecast based on projects reported by states. India's grid chief warned that fast changes in this demand could make the grid less stable.",
+      "sources": [
+       {
+        "name": "Energetica India",
+        "date": "2026-07-28",
+        "url": "https://energetica-india.net/news/indias-ai-data-centre-boom-set-to-add-263-gw-load-raising-grid-stability-concerns"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Forecasting",
+      "title": "Grid operator uses AI forecasts",
+      "summary": "Grid-India built a forecasting system with the national weather office. It predicts power demand and renewable output, from hours to a month ahead.",
+      "why": "The report gives no accuracy results. Learning weather data, Python and grid basics together is useful for this kind of work.",
+      "sources": [
+       {
+        "name": "Power Line",
+        "date": "2026-06-01",
+        "url": "https://powerline.net.in/2026/06/01/rise-of-ai-unlocking-new-capabilities-in-grid-management-and-asset-performance/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "tag": "Approved plan",
+      "title": "Floating solar with batteries included",
+      "summary": "A national scheme will support 5,000 MW of solar panels on water. The plan includes at least two hours of storage.",
+      "why": "The government approved ₹5,070 crore in July. Floating plants save land, but engineers must also plan for anchors, waves and wet cables.",
+      "sources": [
+       {
+        "name": "DD News, energy ministry review",
+        "date": "2026-12-25",
+        "url": "https://ddnews.gov.in/en/new-renewable-energy-ministry-year-end-review-2026-india-crosses-300-gw-non-fossil-energy-capacity-milestone-renewable-capacity-reaches-309-70-gw-in-2026/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Pilot planned",
+      "title": "NTPC looks for sodium batteries",
+      "summary": "The state company NTPC asked firms in September to propose sodium battery trials. The basic size is 100 kWh, at its power stations or offices.",
+      "why": "Sodium batteries do not need lithium. The trial is very small, and we found no start date, so wait for results from Indian heat.",
+      "sources": [
+       {
+        "name": "ESS News",
+        "date": "2026-09-10",
+        "url": "https://www.ess-news.com/2026/09/10/ntpc-invites-bids-for-sodium-ion-battery-pilot-in-india/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Early stage",
+      "title": "Mumbai lab cell reaches 30.2%",
+      "summary": "IIT Bombay researchers put a new material, perovskite, over a silicon cell. Together they turned 30.2% of light into electricity.",
+      "why": "The silicon cell alone reached 25.5%. This is a laboratory result, and the report gives no long outdoor test.",
+      "sources": [
+       {
+        "name": "TaiyangNews",
+        "date": "2026-03-05",
+        "url": "https://taiyangnews.info/technology/iit-bombay-achieves-302-efficiency-in-4t-silicon-perovskite-tandem-solar-cell"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Pay",
+      "title": "Power Grid will hire through GATE",
+      "summary": "Power Grid will choose trainee engineers by their GATE 2027 scores. It estimates a yearly package of ₹11 lakh in training and ₹22.5 lakh afterwards.",
+      "why": "GATE registration has closed. If you registered, watch powergrid.in; applications may open in March or April. Read the three-year service bond first.",
+      "sources": [
+       {
+        "name": "Power Grid, official notice",
+        "date": "2026-09-24",
+        "url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/ET2027_Detailed_Advertisement_For%20Website.pdf"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Jobs",
+      "title": "Rooftops create most clean energy work",
+      "summary": "India added about 6.5 lakh clean energy workers in four years. Rooftop solar gave 62% of that growth, say CEEW and NRDC.",
+      "why": "Rooftop work is local and split into many small jobs. The figures are converted to full-time work, so they do not all mean permanent posts.",
+      "sources": [
+       {
+        "name": "CEEW and NRDC India",
+        "date": "2026-06-03",
+        "url": "https://www.ceew.in/sites/default/files/ceew-nrdc-re-jobs-study-press-release.pdf"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Training",
+      "title": "Suryamitra trains rooftop solar technicians",
+      "summary": "This 600-hour government course includes a place to stay. It takes people with an ITI certificate or diploma, not degree holders.",
+      "why": "By November about 70,525 people had been trained and 37,351 had found work. Ask your centre about its own job results before you join.",
+      "sources": [
+       {
+        "name": "National Institute of Solar Energy",
+        "date": "",
+        "url": "https://suryamitra.nise.res.in/info/About-Suryamitra.html"
+       },
+       {
+        "name": "DD News, energy ministry review",
+        "date": "2026-12-25",
+        "url": "https://ddnews.gov.in/en/new-renewable-energy-ministry-year-end-review-2026-india-crosses-300-gw-non-fossil-energy-capacity-milestone-renewable-capacity-reaches-309-70-gw-in-2026/"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "Check your state's electrical licence rules",
+      "summary": "States run their own licensing boards. In Kerala, a top-grade supervisor needs an electrical degree with one year's experience, or a diploma with three years.",
+      "why": "Kerala's rule book notes that national safety rules require a licensed contractor for installation work. Ask your own state's electrical inspectorate, because its rules may be different.",
+      "sources": [
+       {
+        "name": "Kerala licensing rules, 2020",
+        "date": "",
+        "url": "https://www.dei.kerala.gov.in/storage/downloads/pdfs/uxEaT4OcneUqQ51qF5OWp1S5ziMWhMgBndfjYOKC.pdf"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Skills",
+      "title": "Battery skills could open more doors",
+      "summary": "India invited bids for 155.1 GWh of battery storage in 2026. That is about 2.5 times the amount in 2025.",
+      "why": "Not every bid becomes a plant. Useful skills are fire safety, high-voltage DC work, start-up tests and battery control systems.",
+      "sources": [
+       {
+        "name": "ESS News",
+        "date": "2026-12-28",
+        "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Rooftop solar design",
+    "title": "how many panels in one string",
+    "steps": [
+     "Start with the coldest morning. A string is a row of panels joined one after another, so their voltages add up. Cold panels give a higher voltage, and too much can damage the inverter. Use the lowest temperature on record for your town, not the average.",
+     "Example: a panel gives 52 V with no load at 25°C, and gains 0.25% for each degree colder. At 5°C it is 20 degrees colder: 20 × 0.25 = 5%, and 52 × 1.05 = 54.6 V. For a 1,000 V inverter, 1,000 ÷ 54.6 = 18.3. Round down: 18 panels at most.",
+     "Now check the hottest afternoon, because heat lowers the working voltage. It must stay inside the inverter's working range. Check the current limit too. Take every value from the panel and inverter data sheets, and follow the makers' manuals and local safety rules."
+    ],
+    "paper": {
+     "finding": "Researchers watched two solar panels on a university roof in Lucknow in June 2024. The hottest cell temperature was 64°C. Use a high cell temperature, not the air temperature, when you check the hot afternoon.",
+     "limit": "It covers only two panels for one month, and it did not test cold mornings or string length.",
+     "source": {
+      "name": "Scientific Reports",
+      "date": "2025-11-26",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658225/"
+     }
+    }
+   }
+  }
+ ]
+}

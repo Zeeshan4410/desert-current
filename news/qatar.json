@@ -1,0 +1,472 @@
+{
+ "editions": [
+  {
+   "place": "qatar",
+   "date": "2026-12-31",
+   "updated": "2026-12-31T08:59:30+03:00",
+   "headline": "Gas plants recover, but ships face danger",
+   "standfirst": "Most of Qatar's usable gas units seem to be running again, but another Qatari gas ship was hit on Monday.",
+   "lead": {
+    "paras": [
+     "Unidentified objects hit the gas ship Bu Samra in the Strait of Hormuz on Monday. Its owner, Nakilat, said the ship was damaged but no crew were hurt. News reports count it as the fourth Nakilat ship hit in December.",
+     "On land, satellite images in mid-December showed activity at 11 or more of the 12 usable units at Ras Laffan. Some may not be at full power. About two gas ships a day left Qatar in December. Before the war, it was three."
+    ],
+    "sources": [
+     {
+      "name": "Gulf Times",
+      "date": "2026-12-29",
+      "url": "https://www.gulf-times.com/article/741086/qatar/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz"
+     },
+     {
+      "name": "SANA, citing Oil & Gas Middle East",
+      "date": "2026-12-29",
+      "url": "https://sana.sy/en/middle-east/2372349/"
+     },
+     {
+      "name": "Euronews",
+      "date": "2026-12-16",
+      "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Credit for spare rooftop solar, per kWh",
+     "value": "QAR 0.237",
+     "change": "Kahramaa's listed rate",
+     "source": {
+      "name": "Kahramaa, BeSolar page",
+      "date": "",
+      "url": "https://www.km.qa/RenewableEnergy/Pages/Besolar.aspx"
+     }
+    },
+    {
+     "label": "Large solar plants now running",
+     "value": "1,675 MW",
+     "change": "2 GW more by 2029, planned",
+     "source": {
+      "name": "Oxford Business Group",
+      "date": "2026-07-29",
+      "url": "https://oxfordbusinessgroup.com/reports/qatar/2026-report/energy-utilities/harnessing-the-elements-qatar-seeks-to-expand-its-wind-solar-and-waste-power-generating-capabilities-to-meet-the-countrys-energy-goals-analysis/"
+     }
+    },
+    {
+     "label": "Premium petrol, one litre",
+     "value": "QAR 2.05",
+     "change": "December, up QAR 0.10",
+     "source": {
+      "name": "The Peninsula",
+      "date": "2026-11-30",
+      "url": "https://thepeninsulaqatar.com/article/30/11/2026/qatarenergy-announces-fuel-prices-for-december-2026"
+     }
+    },
+    {
+     "label": "Gas units active, out of 12 usable",
+     "value": "11+",
+     "change": "satellite images, 14 December",
+     "source": {
+      "name": "Euronews",
+      "date": "2026-12-16",
+      "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Dukhan will be Qatar's biggest solar plant",
+    "prefix": "",
+    "suffix": " MW",
+    "note": "Dukhan is planned to reach full size by mid-2029. The other three plants are running.",
+    "source": {
+     "name": "PV Tech",
+     "date": "2025-09-17",
+     "url": "https://www.pv-tech.org/qatarenergy-samsung-ct-ink-epc-contract-for-2gw-solar-pv-project-in-qatar/"
+    },
+    "bars": [
+     {
+      "label": "Dukhan (planned)",
+      "value": 2000,
+      "highlight": true
+     },
+     {
+      "label": "Al Kharsaah",
+      "value": 800,
+      "highlight": false
+     },
+     {
+      "label": "Ras Laffan",
+      "value": 458,
+      "highlight": false
+     },
+     {
+      "label": "Mesaieed",
+      "value": 417,
+      "highlight": false
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Gas",
+      "title": "First new gas unit due in 2027",
+      "summary": "QatarEnergy expects the first new North Field East unit to start in the first half of 2027. Reports differ on whether three or four will start that year.",
+      "why": "Two units damaged in March are expected back only from mid-2029. North Field South is also delayed, because large equipment cannot easily arrive by sea.",
+      "sources": [
+       {
+        "name": "Pipeline & Gas Journal",
+        "date": "2026-12-07",
+        "url": "https://pgjonline.com/news/2026/december/four-trains-in-2027-qatarenergy-sets-north-field-east-lng-startup-timeline-says-ras-laffan-repairs-to-run-to-2029"
+       },
+       {
+        "name": "The National",
+        "date": "2026-12-05",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/05/qatarenergys-damaged-facilities-to-be-back-online-ahead-of-schedule-energy-minister-says/"
+       },
+       {
+        "name": "Al Jazeera (Arabic)",
+        "date": "2026-12-05",
+        "url": "https://www.aljazeera.net/ebusiness/2026/12/5/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-%D8%B3%D9%86%D8%B4%D8%BA%D9%84-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9"
+       }
+      ]
+     },
+     {
+      "tag": "Gas",
+      "title": "South Korea will buy more gas",
+      "summary": "QatarEnergy signed a three-year deal with the Korean gas company KOGAS. It covers up to 2 million tonnes of liquid gas a year from 2028.",
+      "why": "The gas will come from the company's supplies around the world. So this sale does not depend only on Ras Laffan.",
+      "sources": [
+       {
+        "name": "Qatar Tribune",
+        "date": "2026-12-22",
+        "url": "https://www.qatar-tribune.com/article/270954/latest-news/qatarenergy-signs-three-year-lng-supply-deal-with-kogas-for-up-to-2-mtpa-starting-2028"
+       }
+      ]
+     },
+     {
+      "tag": "Power grid",
+      "title": "Kahramaa plans a smarter power grid",
+      "summary": "Kahramaa chose the consulting firm EY to plan a smart grid that can take more solar. In November, it said its move to smart electricity meters was complete.",
+      "why": "A smart grid uses meters, sensors and software to balance power. If you still have an old meter, Kahramaa asks you to report it.",
+      "sources": [
+       {
+        "name": "Tenders Arabia",
+        "date": "2026-12-03",
+        "url": "https://www.tendersarabia.com/blog/ey-wins-qatars-qar-116-million-smart-grid-road-map-913/"
+       },
+       {
+        "name": "Marsal Qatar, citing QNA",
+        "date": "2026-11-09",
+        "url": "https://marsalqatar.qa/post/92666/%D9%83%D9%87%D8%B1%D9%85%D8%A7%D8%A1-%D8%AA%D8%B3%D8%AA%D9%83%D9%85%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A5%D9%84%D9%89"
+       }
+      ]
+     },
+     {
+      "tag": "Home solar",
+      "title": "No new rooftop solar rules found",
+      "summary": "We found no new Kahramaa solar news this month. Its page still lists a credit of QAR 0.237 for each spare kWh you send to the grid.",
+      "why": "Kahramaa may reduce or clear unused credit at the end of the year. So plan the system around your own daytime use.",
+      "sources": [
+       {
+        "name": "Kahramaa, BeSolar page",
+        "date": "",
+        "url": "https://www.km.qa/RenewableEnergy/Pages/Besolar.aspx"
+       },
+       {
+        "name": "Arady",
+        "date": "2026-11-11",
+        "url": "https://arady.qa/en/research/solar-panels-qatar"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Signed",
+      "title": "A big substation for Semaisma",
+      "summary": "Elsewedy Cables Qatar won a Kahramaa contract worth over QAR 500 million. It will build a 400 kV substation, which changes voltage and shares out power.",
+      "why": "Work was due to start in December and last three years. Larsen & Toubro, LS Cable and Taihan also signed Kahramaa contracts in November, so check their job pages.",
+      "sources": [
+       {
+        "name": "The Middle East Observer",
+        "date": "2026-12-01",
+        "url": "https://meobserver.news/energy/2026/12/01/elsewedy-cables-qatar-wins-qar-500mn-plus-power-transmission-contract/"
+       },
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-11-26",
+        "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Solar",
+      "title": "Dukhan solar plant gets grid links",
+      "summary": "In June, Kahramaa awarded contracts worth over QAR 2.2 billion, including grid links for the Dukhan solar plant. The first half of the 2 GW plant is due by the end of 2028.",
+      "why": "Samsung C&T has the contract to build the plant. High-voltage cable, substation and solar skills will all be useful for this work.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-06-24",
+        "url": "https://www.saudigulfprojects.com/2026/06/qatar-awards-over-604-million-in-contracts-for-dukhan-solar-project-grid-connection-infrastructure/"
+       },
+       {
+        "name": "PV Tech",
+        "date": "2025-09-17",
+        "url": "https://www.pv-tech.org/qatarenergy-samsung-ct-ink-epc-contract-for-2gw-solar-pv-project-in-qatar/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Being built",
+      "title": "Two gas power plants are coming",
+      "summary": "A 511 MW plant at Ras Abu Fontas is due to start testing in early 2027. The larger Facility E, at 2.4 GW, should begin in stages from 2028.",
+      "why": "The smaller plant is for hours when demand is highest. Qatar's highest demand grew from 8,600 MW in 2020 to 10,220 MW in 2024.",
+      "sources": [
+       {
+        "name": "Oxford Business Group",
+        "date": "2026-07-29",
+        "url": "https://oxfordbusinessgroup.com/reports/qatar/2026-report/energy-utilities/natural-resilience-qatars-enduring-importance-in-global-energy-markets-helps-drive-investment-in-power-water-and-sustainability-projects-overview/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Data centres",
+      "title": "A new AI computer centre is ready",
+      "summary": "MEEZA says its 4 MW M-VAULT 8 data centre in Qatar is ready. The company plans to pass 60 MW in total.",
+      "why": "Using 4 MW all day adds up to 96 MWh. Cooling also takes a lot of power in a data centre, so efficient cooling matters in Qatar's long summer.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-29",
+        "url": "https://www.saudigulfprojects.com/2026/12/meeza-m-vault-8-4mw-data-centre-completed-eight-months-qatar/"
+       }
+      ]
+     },
+     {
+      "tag": "Oil and gas",
+      "title": "AI will help Qatar's drilling teams",
+      "summary": "Jaidah Energy won a five-year contract that starts in January 2027. Its AI will look for early signs of drilling problems on land and at sea.",
+      "why": "Engineers will still check the results, and people will make the decisions. Drilling knowledge plus data skills is a useful mix.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-29",
+        "url": "https://www.saudigulfprojects.com/2026/12/jaidah-energy-five-year-ai-real-time-drilling-optimization-contract-qatari-riyal/"
+       },
+       {
+        "name": "Trade Arabia",
+        "date": "2026-12-30",
+        "url": "https://tradearabia.com/News/491973/Jaidah-Energy-lands-five-year-AI-drilling-optimisation-contract-in-Qatar"
+       }
+      ]
+     },
+     {
+      "tag": "Data centres",
+      "title": "Syntys starts a 20 MW centre",
+      "summary": "Syntys began building a data centre for heavy AI work in Qatar on 12 November. It gave no finish date.",
+      "why": "The company is using a site that already has power and fibre links. It says this helps it add space faster.",
+      "sources": [
+       {
+        "name": "Syntys, on Yahoo Finance",
+        "date": "2026-11-12",
+        "url": "https://ca.finance.yahoo.com/news/syntys-breaks-ground-20mw-data-121100202.html"
+       },
+       {
+        "name": "Data Centre Magazine",
+        "date": "2026-11-13",
+        "url": "https://datacentremagazine.com/news/how-syntyss-20mw-data-centre-in-qatar-targets-ai-workloads"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "tag": "Field tests",
+      "title": "Solar tube handles Doha's dust well",
+      "summary": "Hamad Bin Khalifa University tested five pole designs in Doha for a year. If never cleaned, tilted panels need about 16% extra panel power; a standing tube needs under 1%.",
+      "why": "The tube also uses little ground, but even when clean it needs about 2.7 times as much panel power as the best design. It may suit places that are hard to clean.",
+      "sources": [
+       {
+        "name": "Solarbytes",
+        "date": "2026-12-21",
+        "url": "https://now.solar/2026/12/21/qatar-researchers-test-a-footprint-based-metric-for-pole-mounted-pv-solarbytes/"
+       },
+       {
+        "name": "pv magazine, on Now.Solar",
+        "date": "2026-11-02",
+        "url": "https://now.solar/2026/11/02/the-impact-of-dust-and-shading-on-pole-mounted-pv-pv-magazine-global/"
+       }
+      ]
+     },
+     {
+      "tag": "Early stage",
+      "title": "Qatar prepares a large grid battery",
+      "summary": "In January, Kahramaa asked for offers from advisers on its first major grid battery project. The report gave no battery size or start date.",
+      "why": "We found no report that building has begun. Kahramaa also held a contest this year for ways to reuse old electric car batteries.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-01-21",
+        "url": "https://www.saudigulfprojects.com/2026/01/qatar-invite-bids-for-consultancy-services-of-first-major-battery-energy-storage-system-bess-project/"
+       },
+       {
+        "name": "Qatar Open Innovation",
+        "date": "",
+        "url": "https://qoi.qrdi.org.qa/en/challenges/revive-and-recharge-the-second-life-ev-battery-challenge/pages/timeline?lang=en"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Goal for 2035",
+      "title": "Ras Laffan aims to capture more carbon",
+      "summary": "QatarEnergy can now capture 2.2 million tonnes of carbon dioxide a year at Ras Laffan. It aims for more than 11 million tonnes a year by 2035.",
+      "why": "Low-carbon \"blue\" ammonia also needs carbon capture. The Ammonia-7 plant started this year, but its capture unit was still being built in February.",
+      "sources": [
+       {
+        "name": "Oil & Gas News",
+        "date": "2026-10-01",
+        "url": "https://ognnews.com/ArticleOGN/486979/qatar-deploys-twin-clean-energy-tracks-to-accelerate-industrial-decarbonisation"
+       },
+       {
+        "name": "Al Jazeera (Arabic)",
+        "date": "2026-12-05",
+        "url": "https://www.aljazeera.net/ebusiness/2026/12/5/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-%D8%B3%D9%86%D8%B4%D8%BA%D9%84-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9"
+       },
+       {
+        "name": "Quantum Commodity Intelligence",
+        "date": "2026-02-17",
+        "url": "https://www.qcintel.com/ammonia/article/qafco-7-set-to-run-as-grey-ammonia-facility-for-whole-of-2026-58892.html"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Certificates",
+      "title": "Skilled workers will need a licence",
+      "summary": "Ministry of Labour decision No. 63 of 2026 sets licences for technical and skilled jobs. Workers in the covered trades must pass an exam, and a licence lasts five years.",
+      "why": "Employers get six months to follow the rule. Experts named electrical and cooling work as examples. We found no fee amount or full list of trades, so ask the ministry.",
+      "sources": [
+       {
+        "name": "Gulf Times",
+        "date": "2026-12-27",
+        "url": "https://www.gulf-times.com/article/740960/qatar/new-licensing-rules-set-to-improve-quality-and-safety-of-technical-workforce-experts"
+       },
+       {
+        "name": "Al-Sharq",
+        "date": "2026-10-25",
+        "url": "https://al-sharq.com/article/25/10/2026/%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-3-%D8%B4%D8%B1%D9%88%D8%B7-%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%A7%D9%84%D8%AD%D8%B1%D9%81%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%B1"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Certificates",
+      "title": "What Kahramaa asks of solar engineers",
+      "summary": "Approved solar contractors need registered engineers with an electrical degree and at least 3 years' experience. These engineers also take an 8-hour course and pass a test.",
+      "why": "Engineers register through the government site Hukoomi, often called UPDA registration. One guide lists checked degree papers, a test and a QAR 300 fee; confirm this on Hukoomi.",
+      "sources": [
+       {
+        "name": "Kahramaa contractor guide",
+        "date": "",
+        "url": "https://www.km.qa/RenewableEnergy/Documents/Solar%20PV%20Contractor%20Requirements%20Guideline.pdf"
+       },
+       {
+        "name": "Wathim guide",
+        "date": "2026-10-31",
+        "url": "https://www.wathim.com/blog/upda-registration-qatar-engineers"
+       },
+       {
+        "name": "Hukoomi",
+        "date": "",
+        "url": "https://hukoomi.gov.qa"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Jobs",
+      "title": "MEEZA lists data centre engineer jobs",
+      "summary": "MEEZA's page lists a data centre engineer and a senior engineer. The first needs a degree and 2-3 years' experience; the senior job needs 5-7 years.",
+      "why": "The page shows no closing dates. Kahramaa has its own job page too, but QatarEnergy's job site was out of service when we checked.",
+      "sources": [
+       {
+        "name": "MEEZA careers",
+        "date": "",
+        "url": "https://www.meeza.net/career/"
+       },
+       {
+        "name": "Kahramaa jobs",
+        "date": "",
+        "url": "https://www.km.qa/Careers/Pages/JobOpportunities.aspx"
+       },
+       {
+        "name": "QatarEnergy careers",
+        "date": "",
+        "url": "https://www.qatarenergy.qa/en/Careers/Pages/Careers.aspx"
+       }
+      ]
+     },
+     {
+      "tag": "Pay",
+      "title": "Engineer pay depends on the employer",
+      "summary": "Engineer adverts, mostly from contractors and consultants, typically offer about QAR 5,900 to 9,000 a month. Kahramaa engineers reported about QAR 16,900.",
+      "why": "Treat these as a rough guide. They rest on 36 adverts and only four Kahramaa reports, for engineers of all kinds.",
+      "sources": [
+       {
+        "name": "Arady",
+        "date": "2026-12-09",
+        "url": "https://arady.qa/en/research/salaries-qatar-profession"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Private companies hire more Qataris",
+      "summary": "Private companies have hired more than 8,500 Qatari citizens since 2022, Al-Sharq reports. A law on hiring citizens in private companies took effect in April 2025.",
+      "why": "Qatari graduates can look beyond the state energy companies. Kahramaa's job page also keeps a separate list of jobs for Qataris.",
+      "sources": [
+       {
+        "name": "Al-Sharq",
+        "date": "2026-12-27",
+        "url": "https://al-sharq.com/article/27/12/2026/%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-2026"
+       },
+       {
+        "name": "Kahramaa jobs",
+        "date": "",
+        "url": "https://www.km.qa/Careers/Pages/JobOpportunities.aspx"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Battery system design",
+    "title": "keep batteries cool in Qatar's summer",
+    "steps": [
+     "List every heat source in the battery room: battery losses, the inverter, the walls and the roof. Then cut the heat you can avoid. Shade the room, insulate the roof and seal gaps against dust. Never block safety vents.",
+     "Work out the cooling load. Example: a battery delivers 50 kW and loses 4% as heat, so 50 × 0.04 = 2 kW. Add 1 kW for the inverter and 2 kW for walls and roof: 2 + 1 + 2 = 5 kW. With 20% extra, 5 × 1.2 = 6 kW. Check that the cooling unit still gives 6 kW on Qatar's hottest days, not only at its label temperature.",
+     "Leave the gaps the maker asks for, so cool air reaches every battery. Put a sensor at the hottest point. Set the system to reduce its power, then stop, if cooling fails. Follow Kahramaa and Civil Defence rules and the maker's manual."
+    ],
+    "paper": {
+     "finding": "A study listed by Qatar's Hamad Bin Khalifa University tested lithium batteries at 55°C. They lost about 36% of their capacity in 350 charge cycles. The authors say this is similar to 1,000 cycles at 25°C.",
+     "limit": "We read only the summary, and the cells were a lithium-cobalt type, so it does not show how long a home solar battery will last.",
+     "source": {
+      "name": "Journal of Energy Storage, HBKU page",
+      "date": "2025-01-15",
+      "url": "https://elmi.hbku.edu.qa/en/publications/thermal-challenges-in-lithium-ion-battery-technology-investigatin/"
+     }
+    }
+   }
+  }
+ ]
+}
