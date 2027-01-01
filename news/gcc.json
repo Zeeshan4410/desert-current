@@ -2,6 +2,402 @@
  "editions": [
   {
    "place": "gcc",
+   "date": "2027-01-01",
+   "updated": "2027-01-01T06:50:02+03:00",
+   "headline": "Houthi warning covers seven Saudi ports",
+   "standfirst": "The Gulf starts 2027 with its oil ships at risk on two seas and oil prices near $90.",
+   "lead": {
+    "paras": [
+     "Yemen's Houthi group called for seven Saudi ports on the Red Sea to be evacuated, Al-Monitor reports. It also says it attacked energy sites in Jazan and Najran. The Saudi-led coalition said it stopped a Houthi cruise missile, two drones and a boat carrying a bomb.",
+     "Saudi Arabia's Red Sea ports matter more while the Strait of Hormuz is dangerous. Brent oil closed 2026 at $90.33 a barrel. CNBC reports the biggest yearly rise in 5 years."
+    ],
+    "sources": [
+     {
+      "name": "Al-Monitor",
+      "date": "2026-12-30",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthis-warn-7-saudi-ports-evacuate-putting-oil-exports-risk"
+     },
+     {
+      "name": "Gulf News",
+      "date": "",
+      "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130"
+     },
+     {
+      "name": "CNBC",
+      "date": "2026-12-31",
+      "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+     },
+     {
+      "name": "Global Oil Shock",
+      "date": "2026-12-31",
+      "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Brent oil, one barrel",
+     "value": "$90.33",
+     "change": "last close of 2026",
+     "source": {
+      "name": "Global Oil Shock",
+      "date": "2026-12-31",
+      "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+     }
+    },
+    {
+     "label": "Qatar premium petrol, one litre",
+     "value": "QAR 2.00",
+     "change": "January, down QAR 0.05",
+     "source": {
+      "name": "Gulf Times",
+      "date": "2026-12-31",
+      "url": "https://www.gulf-times.com/article/741224/qatar/qatarenergy-announces-fuel-prices-for-2027"
+     }
+    },
+    {
+     "label": "Hormuz ships in 7 days, minimum count",
+     "value": "176",
+     "change": "about 80% below pre-war",
+     "source": {
+      "name": "Palaemon Maritime",
+      "date": "2026-12-28",
+      "url": "https://palaemonmaritime.com/post/maritime-security-report-21st-27th-december-2026"
+     }
+    },
+    {
+     "label": "Saudi power projects being built",
+     "value": "58 GW",
+     "change": "36 projects",
+     "source": {
+      "name": "Arab News",
+      "date": "2026-12-16",
+      "url": "https://www.arabnews.com/energy/saudi-energy-plans-over-1266bn-to-bolster-power-grid-3016664"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Clean power: Saudi Arabia leads the Gulf",
+    "prefix": "",
+    "suffix": " GW",
+    "note": "Total solar, wind and other renewable power in 2025, rounded.",
+    "source": {
+     "name": "IRENA",
+     "date": "",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_statistics_2026.pdf"
+    },
+    "bars": [
+     {
+      "label": "Saudi Arabia",
+      "value": 12.33,
+      "highlight": true
+     },
+     {
+      "label": "UAE",
+      "value": 7.91
+     },
+     {
+      "label": "Oman",
+      "value": 1.72
+     },
+     {
+      "label": "Qatar",
+      "value": 1.7
+     },
+     {
+      "label": "Bahrain",
+      "value": 0.12
+     },
+     {
+      "label": "Kuwait",
+      "value": 0.11
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "UAE",
+      "title": "UAE fuel gets cheaper in January",
+      "summary": "The UAE has cut its fuel prices for January, The National reports. Qatar also lowered premium petrol, to QAR 2.00 a litre.",
+      "why": "Both countries set new prices each month. Oil jumped on the last day of 2026, so the February prices could go the other way.",
+      "sources": [
+       {
+        "name": "The National",
+        "date": "2026-12-31",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/31/uae-fuel-prices-to-fall-for-january/"
+       },
+       {
+        "name": "Gulf Times",
+        "date": "2026-12-31",
+        "url": "https://www.gulf-times.com/article/741224/qatar/qatarenergy-announces-fuel-prices-for-2027"
+       }
+      ]
+     },
+     {
+      "tag": "Qatar",
+      "title": "Qatar looks for older gas ships",
+      "summary": "Bloomberg reported in mid-December that Qatar was seeking older gas ships. The aim is to move more gas through the Strait of Hormuz.",
+      "why": "Most of Qatar's usable gas units seem to work again. Now ships and safe passage are the harder part.",
+      "sources": [
+       {
+        "name": "Bloomberg",
+        "date": "2026-12-16",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/qatar-seeks-older-lng-ships-to-boost-flows-through-hormuz"
+       }
+      ]
+     },
+     {
+      "tag": "Gulf oil",
+      "title": "Gulf producers look beyond Hormuz",
+      "summary": "Gulf News reports that oil producers are working to rely less on the Strait of Hormuz. But it says pipelines on key export routes also face security risks.",
+      "why": "A second route helps only if it is safe. Pipeline control, repair and security staff are part of that answer.",
+      "sources": [
+       {
+        "name": "Gulf News",
+        "date": "",
+        "url": "https://gulfnews.com/business/energy/middle-east-oil-pipelines-face-rising-security-threats-amid-houthi-warnings-1.500801188"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Saudi Arabia",
+      "title": "Saudi dairy firm signs for solar, batteries",
+      "summary": "Almarai signed in November to buy power from a new solar and battery plant in Hail. The planned size is 48 MW of solar and 200 MWh of batteries.",
+      "why": "The batteries can store about four hours of full solar output: 200 ÷ 48 = 4.2. That helps a farm that also needs power after sunset.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "",
+        "url": "https://www.saudigulfprojects.com/2026/11/x-noor-almarai-ppa-48mwp-solar-200mwh-bess-hail-saudi-arabia/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Oman",
+      "title": "Oman opens wind and solar plants",
+      "summary": "Two wind farms and one solar plant are now running. Together they can send out 327 MW, and Petroleum Development Oman buys the power.",
+      "why": "The buyer produces oil and gas. This shows that fuel companies can also need people who know wind and solar.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-30",
+        "url": "https://www.saudigulfprojects.com/2026/12/riyah-1-riyah-2-north-oman-solar-327-mw-inaugurated-pdo-oqae-totalenergies/"
+       }
+      ]
+     },
+     {
+      "tag": "Kuwait",
+      "title": "Kuwait power and water plant gets funding",
+      "summary": "Lenders agreed to provide $3.66 billion for the next part of Az-Zour North. The gas plant is planned to supply more than 2,700 MW.",
+      "why": "It will also make drinking water from the sea. Full business operation is expected in 2029, so it cannot help next summer.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-10",
+        "url": "https://www.saudigulfprojects.com/2026/12/az-zour-north-phase-2-3-iwpp-financial-close-3-66-billion-acwa-kuwait/"
+       }
+      ]
+     },
+     {
+      "tag": "UAE",
+      "title": "Dubai picks Masdar for solar and batteries",
+      "summary": "Dubai's power authority chose Masdar's offer for the next part of its big solar park. The plan is 3.2 GW of solar and 9.6 GWh of batteries.",
+      "why": "The batteries could deliver full power for about six hours after sunset. Being chosen is a step before building starts.",
+      "sources": [
+       {
+        "name": "TaiyangNews",
+        "date": "2026-12-11",
+        "url": "https://taiyangnews.info/markets/solar-storage-project-secures-record-tariff"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Qatar",
+      "title": "Cloud giant rents Qatar data centre",
+      "summary": "In December, MEEZA signed a data centre lease worth QAR 444 million. The customer is a large global cloud company.",
+      "why": "A signed customer makes it easier to plan power and cooling. It also points to steady work for operating staff.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "",
+        "url": "https://www.saudigulfprojects.com/2026/12/meeza-qar-444-million-122-million-data-centre-lease-global-hyperscaler-qatar/"
+       }
+      ]
+     },
+     {
+      "tag": "UAE",
+      "title": "Abu Dhabi AI site tests first buildings",
+      "summary": "Khazna finished two buildings for the first 200 MW of its AI campus. The equipment is now being tested before use.",
+      "why": "The full campus is planned at 5 GW. Nuclear, solar and gas power are named as sources, but no shares are given.",
+      "sources": [
+       {
+        "name": "DC Market Insights",
+        "date": "2026-12-09",
+        "url": "https://www.dcmarketinsights.com/news/khazna-finishes-buildings-for-first-200-mw-at-uae-us-ai-campus-moves-to-commissioning"
+       }
+      ]
+     },
+     {
+      "tag": "Saudi Arabia",
+      "title": "Movable grid stations for Riyadh AI centres",
+      "summary": "Humain signed contracts for six movable substations and 318 km of cable. Substations change high voltage to a level the site can use.",
+      "why": "They let the centres start before permanent stations are ready. High-voltage and cable skills are central to this work.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-18",
+        "url": "https://www.saudigulfprojects.com/2026/12/saudi-energy-pdc-solutions-valley-humain-ai-data-centers-mobile-substations-saudi-arabia/"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Early stage",
+      "title": "Saudi Arabia starts next solar, wind round",
+      "summary": "In November, the Saudi power buyer invited companies to apply for its eighth round of clean power projects. It covers 3,200 MW of solar and wind.",
+      "why": "This is only the first step: companies show that they are able to do the work. Building jobs would come later.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "",
+        "url": "https://www.saudigulfprojects.com/2026/11/sppc-round-8-solar-wind-projects-rfq-3200-mw-tumair-amoah-mozeraah/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "First shipment 2027",
+      "title": "NEOM hydrogen plant nears first shipment",
+      "summary": "The Saudi plant is about 98% complete, says Acwa. It expects to ship the first ammonia made with clean power in May 2027.",
+      "why": "Hydrogen is hard to ship, so the plant turns it into ammonia. That work needs strict gas safety skills.",
+      "sources": [
+       {
+        "name": "Arab News",
+        "date": "2026-12-15",
+        "url": "https://www.arabnews.com/saudi-arabia/saudi-electricity-procurement-embraces-data-and-ai-3016545"
+       },
+       {
+        "name": "Technical Review Middle East",
+        "date": "2026-08-12",
+        "url": "https://technicalreviewmiddleeast.com/power-a-water/renewables/acwa-power-completes-us-8-5bn-neom-green-hydrogen-facility"
+       }
+      ]
+     },
+     {
+      "tag": "Target 2033",
+      "title": "Oman plans storage using a mountain",
+      "summary": "Oman chose a group led by France's EDF to store energy with water at Wadi Dayqah. It could deliver 2,000 MW for up to nine hours.",
+      "why": "Spare power pumps water uphill. The water then runs down and makes electricity. Studies are still going on.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-22",
+        "url": "https://www.saudigulfprojects.com/2026/12/edf-led-consortium-wadi-dayqah-pumped-hydro-oman-2000-mw-ro-1-36-billion/"
+       }
+      ]
+     }
+    ],
+    "career": [
+     {
+      "tag": "Saudi Arabia",
+      "title": "Acwa looks for technical staff",
+      "summary": "The Saudi power company Acwa lists a technical hiring campaign for Saudi Arabia on its own job site.",
+      "why": "Apply on the company's site, not through agents who ask for money. We could not see a closing date, so check that it is still open.",
+      "sources": [
+       {
+        "name": "Acwa careers",
+        "date": "",
+        "url": "https://careers.acwapower.com/job/KSA-Technical-Recruitment-Campaign/1368514123/"
+       }
+      ]
+     },
+     {
+      "tag": "Qatar",
+      "title": "Learn desert solar from a Doha university",
+      "summary": "Hamad Bin Khalifa University has an online certificate on the site edX. Its subject is solar energy in hot desert climates.",
+      "why": "It suits people who work with solar in the Gulf's climate. Check the page for start dates and cost; it does not replace a work licence.",
+      "sources": [
+       {
+        "name": "edX, Hamad Bin Khalifa University",
+        "date": "",
+        "url": "https://www.edx.org/professional-certificate/hbkux-solar-energy-in-hot-desert-climates"
+       }
+      ]
+     },
+     {
+      "tag": "Saudi Arabia",
+      "title": "More engineering jobs reserved for Saudis",
+      "summary": "Saudis must hold 30% of listed engineering jobs in firms with five or more such workers. Their pay must be at least SAR 8,000 a month.",
+      "why": "The rule asks for accreditation from the Saudi Council of Engineers. Check your job title and papers with the council before you accept an offer.",
+      "sources": [
+       {
+        "name": "Saudi Press Agency",
+        "date": "2026-01-04",
+        "url": "https://www.spa.gov.sa/en/w2481165"
+       },
+       {
+        "name": "KPMG",
+        "date": "2026-01-15",
+        "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-012.html"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Oman",
+      "title": "Oman links energy work permits to licences",
+      "summary": "Under a rule set for 1 June, many energy and mining workers need a professional licence. Electricians, welders and maintenance technicians are on the list.",
+      "why": "Without it, a permit for a listed job will not be given or renewed. Ask the employer to confirm the current rule and licence step in writing.",
+      "sources": [
+       {
+        "name": "The Arabian Stories",
+        "date": "2026-05-24",
+        "url": "https://www.thearabianstories.com/2026/05/24/oman-to-enforce-mandatory-professional-licences-for-energy-mining-sector-workers-from-june-1-2026/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Pay",
+      "title": "Small pay rises expected in 2027",
+      "summary": "Recruiter Cooper Fitch expects average pay to rise 3.1% in Saudi Arabia and 2.8% in the UAE.",
+      "why": "The figures cover many kinds of work, not only energy. In the UAE, engineering and technical jobs are among the hardest to fill.",
+      "sources": [
+       {
+        "name": "EnterpriseAM",
+        "date": "2026-11-27",
+        "url": "https://enterpriseam.com/uae/2026/11/27/hiring-is-likely-to-pick-up-next-year-but-most-are-rebuilding-not-expanding/"
+       },
+       {
+        "name": "Khaleej Times",
+        "date": "2026-11-16",
+        "url": "https://www.khaleejtimes.com/business/uae-employers-plan-28-pay-rises-in-2027-but-hiring-appetite-cools"
+       }
+      ],
+      "background": true
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Solar in hot, dusty places",
+    "title": "work out when cleaning pays for itself",
+    "steps": [
+     "Measure how fast dust cuts your power. Clean one group of panels and leave a similar group dirty. Compare their daily energy for two weeks.",
+     "Turn the loss into money. Example: a clean system makes 500 kWh a day, and dust takes 0.5% more each day. Over 10 days the daily losses add up to 27.5% of one day: 500 × 0.275 = 137.5 kWh. At AED 0.30 per kWh, that is about AED 41. Cleaning every 10 days pays only if it costs less than this.",
+     "After a dust storm, check at once and do not wait for the planned day. Clean in the early morning, when the glass is cool. Use soft tools and clean water. Follow the maker's manual and local rules for work at height."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "gcc",
    "date": "2026-12-31",
    "updated": "2026-12-31T08:58:53+03:00",
    "headline": "Gulf energy shipping faces two danger zones",

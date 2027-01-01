@@ -2,6 +2,408 @@
  "editions": [
   {
    "place": "asia",
+   "date": "2027-01-01",
+   "updated": "2027-01-01T06:50:02+03:00",
+   "headline": "Singapore power prices rise from January",
+   "standfirst": "Tension in the Middle East has made fuel more expensive, and homes in Singapore now see it in their bills.",
+   "lead": {
+    "paras": [
+     "Electricity for homes in Singapore costs 7.3% more from January to March 2027. The new price is 30.68 cents per kWh before tax. The Energy Market Authority points to higher fuel costs and tension in the Middle East.",
+     "A family in a four-room public flat will pay about S$7.86 more a month before tax, the authority estimates. Other countries act differently. In South Korea, the state company KEPCO is keeping its rates frozen for the same three months, although its costs are rising."
+    ],
+    "sources": [
+     {
+      "name": "Energy Market Authority, Singapore",
+      "date": "2026-12-30",
+      "url": "https://www.ema.gov.sg/news-events/news/media-releases/2026/higher-fuel-prices-amid-middle-east-tension-lead-to-increase-electricity-town-gas-tariffs"
+     },
+     {
+      "name": "BusinessToday",
+      "date": "2026-12-30",
+      "url": "https://www.businesstoday.com.my/2026/12/30/singapore-households-to-pay-higher-electricity-bill-from-1q-2027/"
+     },
+     {
+      "name": "The Korea Herald",
+      "date": "",
+      "url": "https://www.koreaherald.com/article/10975507"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Singapore home electricity, per kWh",
+     "value": "30.68¢",
+     "change": "up 7.3%, before tax",
+     "source": {
+      "name": "Energy Market Authority, Singapore",
+      "date": "2026-12-30",
+      "url": "https://www.ema.gov.sg/news-events/news/media-releases/2026/higher-fuel-prices-amid-middle-east-tension-lead-to-increase-electricity-town-gas-tariffs"
+     }
+    },
+    {
+     "label": "Gas by ship to Asia, per MMBtu",
+     "value": "$21.80",
+     "change": "up $0.90 in a week",
+     "source": {
+      "name": "The Peninsula",
+      "date": "2026-12-27",
+      "url": "https://thepeninsulaqatar.com/pdf/20261226_1798318549-67.pdf"
+     }
+    },
+    {
+     "label": "Coal, one tonne",
+     "value": "$158.60",
+     "change": "up 47.5% in a year",
+     "source": {
+      "name": "Trading Economics",
+      "date": "2026-12-30",
+      "url": "https://tradingeconomics.com/commodity/coal"
+     }
+    },
+    {
+     "label": "Korea's biggest factory power cut, per kWh",
+     "value": "₩17.4",
+     "change": "planned from April 2027",
+     "source": {
+      "name": "BigGo Finance",
+      "date": "",
+      "url": "https://finance.biggo.com/news/35384c6b-ef8d-4ad2-80a1-a222371d7f11"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Three Asian countries import more coal",
+    "prefix": "",
+    "suffix": "%",
+    "note": "Growth this year in coal bought abroad for power stations. Estimates by DBX Commodities.",
+    "source": {
+     "name": "IntelliNews",
+     "date": "2026-12-17",
+     "url": "https://www.intellinews.com/asian-coal-hits-three-year-high-on-china-cold-snap-and-indonesian-quotas-as-lng-prices-fall/"
+    },
+    "bars": [
+     {
+      "label": "Bangladesh",
+      "value": 19,
+      "highlight": true
+     },
+     {
+      "label": "South Korea",
+      "value": 13
+     },
+     {
+      "label": "Vietnam",
+      "value": 10
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "South Korea",
+      "title": "Korea will price factory power by region",
+      "summary": "From April, factories far from Seoul should pay less for electricity. The biggest cut is 17.4 won per kWh. The farther a place is from the capital, the lower the price.",
+      "why": "The plan aims to draw investment to other regions. Companies choosing a factory site can add power prices to their comparison.",
+      "sources": [
+       {
+        "name": "Asia Business Daily",
+        "date": "2026-12-22",
+        "url": "https://view.asiae.co.kr/en/article/2026122208582696649"
+       },
+       {
+        "name": "BigGo Finance",
+        "date": "",
+        "url": "https://finance.biggo.com/news/35384c6b-ef8d-4ad2-80a1-a222371d7f11"
+       },
+       {
+        "name": "Energy Connects",
+        "date": "",
+        "url": "https://www.energyconnects.com/news/utilities/2026/december/south-korea-to-reduce-power-rates-to-spur-regional-investment/"
+       }
+      ]
+     },
+     {
+      "tag": "China",
+      "title": "China's battery tax refund has ended",
+      "summary": "From 1 January 2027, China no longer gives a tax refund on battery exports. The refund was 6% until the end of December.",
+      "why": "In one worked example, a seller needs a price about 5% higher to earn the same. Ask if your offer was made before or after the change.",
+      "sources": [
+       {
+        "name": "ESS News",
+        "date": "2026-12-07",
+        "url": "https://www.ess-news.com/2026/12/07/battery-pack-prices-rise-5-in-2026-as-storage-costs-jump/"
+       },
+       {
+        "name": "Shanghai Metals Market",
+        "date": "2026-12-28",
+        "url": "https://news.metal.com/newscontent/YQLJSSVFIFQLTU32R2ENVDA4OA4SMT5AKCOH7IY-smm-analysis-china-is-ending-its-battery-export-vat-rebate-who-pays"
+       },
+       {
+        "name": "Mysteel",
+        "date": "2026-01-12",
+        "url": "https://www.mysteel.net/analysis/5109808-chinas-phase-out-of-export-tax-rebates-on-batteries-policy-rationale-industry-impacts-and-strategic-responses"
+       }
+      ]
+     },
+     {
+      "tag": "Thailand",
+      "title": "Higher power price starts for Thai factories",
+      "summary": "From January to April, larger businesses and factories pay an average of 4.73 baht per unit. Homes, small businesses and farm pumps stay at 3.86 baht. Tax is extra.",
+      "why": "A higher price means each unit a factory saves, or makes on its own roof, is worth more.",
+      "sources": [
+       {
+        "name": "Pattaya Mail",
+        "date": "2026-12-02",
+        "url": "https://www.pattayamail.com/latestnews/news/thailand-keeps-household-electricity-tariff-at-3-86-baht-while-businesses-face-4-73-baht-573661"
+       },
+       {
+        "name": "The Nation",
+        "date": "2026-11-30",
+        "url": "https://www.nationthailand.com/business/economy/40074088"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Bangladesh",
+      "title": "Solar replaces a coal plan at Rampal",
+      "summary": "Bangladesh is asking companies to bid to build a 442 MW solar plant with eight hours of batteries. The land was once kept for a second coal unit. Bids are due on 16 February 2027.",
+      "why": "It would be the country's largest solar plant. The plan is to finish by March 2029, but no builder has been chosen.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-29",
+        "url": "https://now.solar/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project-pv-magazine-global/"
+       }
+      ]
+     },
+     {
+      "tag": "India",
+      "title": "Karnataka starts a large water battery",
+      "summary": "Greenko has started building a 1.6 GW pumped storage plant in Belagavi district. It lifts water with spare power and makes electricity later.",
+      "why": "The estimated cost is ₹11,400 crore and the target start is 2028. Civil, water and electrical engineers all work on plants like this.",
+      "sources": [
+       {
+        "name": "Renewable Watch",
+        "date": "2026-12-15",
+        "url": "https://renewablewatch.in/news/greenko-commences-construction-of-16-gw-psp-in-karnataka-12910595"
+       },
+       {
+        "name": "Business Upturn",
+        "date": "",
+        "url": "https://businessupturn.com/nation/karnataka-to-launch-rs-11-400-crore-pumped-storage-project-in-belagavi/"
+       }
+      ]
+     },
+     {
+      "tag": "South Korea",
+      "title": "Korea picks its first sea-wind zones",
+      "summary": "South Korea approved two early zones for wind farms at sea, with 2.5 GW planned. The zones are off Jeonbuk and South Chungcheong. This is planning; nothing is being built yet.",
+      "why": "Government studies of wind, seabed and grid links start in 2027. Developers will be chosen later, so survey work comes first.",
+      "sources": [
+       {
+        "name": "offshoreWIND.biz",
+        "date": "2026-12-30",
+        "url": "https://www.offshorewind.biz/2026/12/30/south-korea-greenlights-countrys-first-offshore-wind-preliminary-zones"
+       },
+       {
+        "name": "reNEWS",
+        "date": "2026-12-30",
+        "url": "https://www.renews.biz/offshore-wind/south-korea-unveils-2-5gw-of-offshore-wind-acreage/"
+       }
+      ]
+     },
+     {
+      "tag": "Indonesia",
+      "title": "New rooftop solar plant in Indonesia",
+      "summary": "J&V Energy has finished a 3.77 MW rooftop solar project in Indonesia. It worked with TotalEnergies ENEOS, under a 25-year agreement.",
+      "why": "A plant of this size is small next to large solar farms on land. But it needs no extra land, and a long agreement means long-term repair work.",
+      "sources": [
+       {
+        "name": "The Manila Times",
+        "date": "2026-12-03",
+        "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/pr-newswire/jv-energy-completes-377mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos/2482663"
+       },
+       {
+        "name": "SolarQuarter",
+        "date": "2026-12-03",
+        "url": "https://solarquarter.com/2026/12/03/jv-energy-commissions-3-77-mw-rooftop-solar-project-in-indonesia-under-25-year-agreement/"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Japan",
+      "title": "Japan plans power for AI centres",
+      "summary": "Japan's government expects data centres to need more than 20 GW of extra power by 2035. Its new plan aims to secure about 30 GW of power infrastructure by then.",
+      "why": "Centres that agree to use less power at busy times could get a grid link sooner. That makes on-site batteries more useful.",
+      "sources": [
+       {
+        "name": "DatacenterDynamics",
+        "date": "2026-12-23",
+        "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/"
+       }
+      ]
+     },
+     {
+      "tag": "Malaysia",
+      "title": "New grid station for Johor data centre",
+      "summary": "Malaysia's power company TNB gave MN Holdings a RM77.33 million contract. It will build a 275-kilovolt switching station, which passes grid power to the K2 Sedenak Data Centre in Johor.",
+      "why": "The work should take 540 days from its start. Data centres create work for high-voltage engineers, not only computer staff.",
+      "sources": [
+       {
+        "name": "The Star",
+        "date": "2026-12-28",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/28/mn-holdings-bags-rm773mil-power-supply-contract-from-tnb"
+       }
+      ]
+     },
+     {
+      "tag": "South Korea",
+      "title": "Korea prepares an AI virtual grid",
+      "summary": "State power company KEPCO is building a virtual grid that uses AI. In November it said it planned to check it in 2026. From 2027 it would start to develop uses for Jeju and the Honam region.",
+      "why": "A computer model can let engineers try a change before they touch real lines. We found no report yet that the checks are done.",
+      "sources": [
+       {
+        "name": "Seoul Economic Daily",
+        "date": "2026-11-05",
+        "url": "https://en.sedaily.com/finance/2026/11/05/ai-power-grid-tools-take-center-stage-at-koreas-bixpo"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "tag": "Factory planned for 2027",
+      "title": "Japan plans solar film for weak roofs",
+      "summary": "Sekisui and the TEPCO power group will promote light, bendable solar film made with a material called perovskite. They will start with metal roofs. Large-scale production is planned for fiscal 2027.",
+      "why": "The film could suit roofs too weak for heavy glass panels. Before you buy, ask for proof of its life in humid weather.",
+      "sources": [
+       {
+        "name": "Perovskite-Info",
+        "date": "2026-12-01",
+        "url": "https://www.perovskite-info.com/sekisui-solar-film-and-tepco-group-sign-pact-roll-out-film-perovskite-solar"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Planned for fiscal 2029",
+      "title": "Japan plans to burn ammonia with coal",
+      "summary": "Power company JERA says it is on track to use 20% ammonia at one unit of its Hekinan coal plant. The target is fiscal 2029.",
+      "why": "Ammonia has no carbon, but most of the fuel would still be coal. Ammonia is also toxic, so staff need special safety training.",
+      "sources": [
+       {
+        "name": "Reuters via TradingView",
+        "date": "",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N3YC00Y:0-jera-on-track-for-20-ammonia-co-firing-at-hekinan-coal-power-plant-in-fy29/"
+       }
+      ]
+     },
+     {
+      "tag": "Building planned from 2030",
+      "title": "Korea plans a floating wind test",
+      "summary": "South Korea approved a test wind farm of up to 100 MW that floats at sea. It will compare several kinds of floating base, with turbines of 10 MW or more.",
+      "why": "Floating bases can work where the sea is too deep for fixed towers. Local areas will be invited to offer a site in early 2027.",
+      "sources": [
+       {
+        "name": "reNEWS",
+        "date": "2026-12-30",
+        "url": "https://www.renews.biz/offshore-wind/south-korea-unveils-2-5gw-of-offshore-wind-acreage/"
+       }
+      ]
+     }
+    ],
+    "career": [
+     {
+      "tag": "Vietnam",
+      "title": "Vietnam must train nuclear plant teams",
+      "summary": "Two planned plants, Ninh Thuan 1 and 2, need about 1,920 and 1,980 staff by 2033 and 2035. Trainers are few. One state institute has about 10 nuclear power experts who can teach.",
+      "why": "Electrical and mechanical students can ask universities now about nuclear courses and study abroad under state programmes.",
+      "sources": [
+       {
+        "name": "VietnamPlus",
+        "date": "2026-10-03",
+        "url": "https://en.vietnamplus.vn/intl-cooperation-helps-address-nuclear-power-workforce-shortages-post352965.vnp"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Singapore",
+      "title": "Singapore has many green energy jobs",
+      "summary": "The job site Glassdoor showed 297 renewable energy jobs in Singapore in December. This is a count of adverts, so some may be old or listed twice.",
+      "why": "Apply on the employer's own page where you can. Ask early about work pass rules if you live abroad.",
+      "sources": [
+       {
+        "name": "Glassdoor Singapore",
+        "date": "",
+        "url": "https://www.glassdoor.sg/Job/singapore-renewable-energy-jobs-SRCH_IL.0,9_IC3235921_KO10,26.htm"
+       }
+      ]
+     },
+     {
+      "tag": "Singapore",
+      "title": "Singapore: pay and the engineer's licence",
+      "summary": "Electrical engineers in Singapore had a middle monthly pay of S$6,042 in June 2025. To register as a Professional Engineer you need an approved degree, two exams, an interview and four years of experience.",
+      "why": "Check that your degree is on the board's approved list first. Years of experience do not excuse you from the exams.",
+      "sources": [
+       {
+        "name": "Professional Engineers Board",
+        "date": "",
+        "url": "https://www1.peb.gov.sg/peregistration/requirements/"
+       },
+       {
+        "name": "Smart Calculator, ministry wage data",
+        "date": "",
+        "url": "https://www.smartcalculator.sg/salary/electrical-engineer-21511"
+       }
+      ]
+     },
+     {
+      "tag": "Japan",
+      "title": "What energy engineers earn in Japan",
+      "summary": "Recruiter Robert Walters lists 7 to 12 million yen a year for engineers who test and start up energy plants. It says jobs are growing in battery storage and data centres.",
+      "why": "These are one recruiter's 2026 figures, so they may not show every employer. It says holders of the second-class chief electrical engineer licence are in demand.",
+      "sources": [
+       {
+        "name": "Robert Walters Japan",
+        "date": "",
+        "url": "https://www.robertwalters.co.jp/content/dam/robert-walters-redesign/country/japan/files/others/RWJ-SS2026-English.pdf"
+       }
+      ]
+     },
+     {
+      "tag": "Malaysia",
+      "title": "Malaysia's extra licence for live equipment",
+      "summary": "The Energy Commission certifies Competent Electrical Engineers. Applicants must be Malaysian, already registered as professional engineers, and have at least five years of experience that includes supervising live equipment.",
+      "why": "Data centre and grid work at 11 kilovolts and above can call for this. The page gives the official fees: RM20 to apply and RM220 for the exam.",
+      "sources": [
+       {
+        "name": "Energy Commission of Malaysia",
+        "date": "",
+        "url": "https://www.st.gov.my/stakeholders/electricity/register-as-competent-person/electrical-engineers"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Floating and monsoon-climate solar",
+    "title": "lead heavy rain safely off the site",
+    "steps": [
+     "Ask the weather office for the heaviest rain in one hour, not only the yearly total. Then walk the site or roof and find where water collects today. Mark low points, drains and soft ground.",
+     "Example: a roof is 200 m² and the heaviest rain is 100 mm in an hour. 100 mm is 0.1 m, so 200 × 0.1 = 20 m³ of water, or 20,000 litres. 20,000 ÷ 60 = about 333 litres a minute. All drains together must carry more than this.",
+     "Keep panel frames and cable trays away from drains. Put inverters and boxes above the highest flood mark. Clear leaves before the rains start. Never open wet electrical boxes. Follow local rules and the maker's manual."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "asia",
    "date": "2026-12-31",
    "updated": "2026-12-31T08:58:26+03:00",
    "headline": "Vietnam warns of power gaps in 2027",
