@@ -1,0 +1,586 @@
+{
+ "place": "qatar",
+ "made": "2027-01-02",
+ "topic": "Keeping solar panels clean in the desert",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Signed",
+    "title": "Ten firms sign power and water contracts",
+    "summary": "Kahramaa signed contracts worth more than QAR 3 billion in November. Five Qatari and five foreign companies will extend the power and water networks.",
+    "why": "The work will serve land plots for citizens. Kahramaa did not say how much each company will get.",
+    "sources": [
+     {
+      "name": "SaudiGulf Projects",
+      "date": "2026-11-26",
+      "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Starting work",
+    "title": "Giant sea platforms will support gas output",
+    "summary": "Saipem and China's COOEC won a contract worth about $4 billion for two gas compression sites at sea. In July, a trade magazine said the work was moving into the building stage.",
+    "why": "Compression keeps gas flowing as pressure in an old field drops. The platforms should be placed at sea in about 2029 and 2030, so this is long work.",
+    "sources": [
+     {
+      "name": "Offshore Energy",
+      "date": "2025-12-22",
+      "url": "https://www.offshore-energy.biz/saipem-and-cooec-rake-in-4-billion-for-work-at-qatarenergys-giant-offshore-gas-field/"
+     },
+     {
+      "name": "Construction Review",
+      "date": "2026-07-20",
+      "url": "https://constructionreviewonline.com/5bn-qatar-offshore-megaproject-advances-as-contest-narrows-for-north-field-compression-project/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Contract won",
+    "title": "Samsung to build Ras Laffan carbon plant",
+    "summary": "Samsung C&T won a $1.3 billion job from QatarEnergy LNG in 2025. The plant would send up to 4.1 million tonnes of carbon dioxide a year underground.",
+    "why": "The finish date given then was 2030. We found no newer report on progress, and the 2026 conflict has delayed other gas work.",
+    "sources": [
+     {
+      "name": "Construction Briefing",
+      "date": "2025-11-13",
+      "url": "https://www.constructionbriefing.com/news/samsung-ct-seals-us13bn-deal-to-build-qatari-carbon-compression-and-transport-project/8094391.article"
+     },
+     {
+      "name": "Bloomberg",
+      "date": "2026-03-09",
+      "url": "https://www.bloomberg.com/news/articles/2026-03-09/qatar-said-to-push-lng-expansion-to-2027-after-iran-drone-attack"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Water",
+    "title": "Qatar loses less water from its pipes",
+    "summary": "Kahramaa has cut water losses to below 11%, The Peninsula reported in December. The newspaper puts the saving at 70 million cubic metres.",
+    "why": "Turning seawater into drinking water takes a lot of energy. So every leak that is repaired also saves fuel and power.",
+    "sources": [
+     {
+      "name": "The Peninsula",
+      "date": "2026-12-23",
+      "url": "http://thepeninsulaqatar.com/article/23/12/2026/qatar-cuts-water-losses-below-11-saves-70-million-cubic-metres"
+     }
+    ]
+   },
+   {
+    "tag": "Water",
+    "title": "New water pipes are ready in Qatar",
+    "summary": "Kahramaa has put 132 km of water pipelines into service, an October report said. It is working on projects that cover another 116 km.",
+    "why": "More drinking water is planned too, when the Facility E power and water plant opens in 2028. Pipe, pump and control skills will be needed.",
+    "sources": [
+     {
+      "name": "Zawya, on TradingView",
+      "date": "2026-10-26",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-10-26:newsml_Zaw3W2xvZ:0-zawya-qatar-boosts-water-security-through-expanding-networks-and-desalination-capacity/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Running",
+    "title": "Lusail cooling network sets a world record",
+    "summary": "Lusail's shared cooling network is 123.5 km long. Guinness listed it in 2026 as the world's largest. Its tall cold-water tank can improve energy efficiency by up to 14%, the report says.",
+    "why": "Shared plants send cold water to many buildings. They need operators who know pumps, large cooling machines and water treatment.",
+    "sources": [
+     {
+      "name": "Qatar Tribune",
+      "date": "2026-07-01",
+      "url": "https://www.qatar-tribune.com/article/242306/latest-news/lusail-city-sets-two-guinness-world-records-for-district-cooling-infrastructure"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Power grid",
+    "title": "Kahramaa planned thousands of small substations",
+    "summary": "Qatar had 23,114 local substations at the end of 2023. Kahramaa's website gives a plan for more than 26,450 by the end of 2026.",
+    "why": "The page does not say if the plan was reached. Small substations bring power to streets and buildings, so they need regular checks by trained staff.",
+    "sources": [
+     {
+      "name": "Kahramaa, electricity sector page",
+      "date": "",
+      "url": "https://www.km.qa/AboutUs/pages/electricitysector.aspx"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "ai": [
+   {
+    "tag": "Water network",
+    "title": "AI helps plan Qatar's water pumping",
+    "summary": "Kahramaa uses AI to forecast how much water people will need and to plan its pumps. A Kahramaa engineer explained this to Gulf Times in May.",
+    "why": "Pumps use a lot of electricity, so good timing can save energy. Water staff with data skills could help here.",
+    "sources": [
+     {
+      "name": "Gulf Times",
+      "date": "2026-05-18",
+      "url": "https://www.gulf-times.com/article/725727/qatar/kahramaa-actively-using-ai-to-maintain-quality-of-services/amp"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Data centres",
+    "title": "Qatar plans a large AI computer centre",
+    "summary": "Qai, an AI company owned by Qatar's state wealth fund, and Brookfield formed a $20 billion partnership in December 2025. Plans include a computer centre in Qatar.",
+    "why": "The money is for Qatar and some other countries. The report gives no power need or opening date, so the effect on Qatar's grid is not known yet.",
+    "sources": [
+     {
+      "name": "Reuters, in Gulf Times",
+      "date": "2025-12-09",
+      "url": "https://www.gulf-times.com/article/716718/qatar/qatar-brookfield-launch-20bn-ai-infrastructure-plan/amp"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Solar forecasts",
+    "title": "AI forecasts solar power a day ahead",
+    "summary": "A study listed by Hamad Bin Khalifa University compared four computer methods. They forecast solar power up to 24 hours ahead, in steps of 30 minutes. A method called Random Forest did best.",
+    "why": "Good forecasts tell grid operators when to run gas plants. We read only the summary, which does not say where the solar data came from.",
+    "sources": [
+     {
+      "name": "Electronics journal, HBKU page",
+      "date": "2025-02-21",
+      "url": "https://elmi.hbku.edu.qa/en/publications/using-machine-learning-algorithms-to-forecast-solar-energy-power-/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Gas",
+    "title": "Qatar expects AI to need more gas",
+    "summary": "Qatar's energy minister named AI and data centres among the reasons for growing demand for liquid gas. QatarEnergy LNG's magazine reported this in July.",
+    "why": "This is a seller's view, not a neutral forecast. Solar, batteries and nuclear also compete to power these centres.",
+    "sources": [
+     {
+      "name": "The Pioneer, QatarEnergy LNG",
+      "date": "",
+      "url": "https://www.qatarenergylng.qa/Portals/0/DNNGalleryPro/uploads/2026/7/21/ThePioneerEN169spread.pdf"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "Field tests",
+    "title": "Five cleaning robots tested for a year",
+    "summary": "Researchers in Qatar tested five robots that clean solar panels for 12 months. With daily cleaning, the panels stayed more than 99% clean.",
+    "why": "Some one-sided panels slowly lost power during the test, but no robot type showed a steady effect. Test a robot on your own panels before you buy many.",
+    "sources": [
+     {
+      "name": "Applied Energy journal",
+      "date": "2026-07-22",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306261926011165"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Early stage",
+    "title": "A dust map for Qatar's solar plants",
+    "summary": "A Qatari research institute is working on the Qatar Dust Atlas. Sensors will measure how dust builds up on solar panels, so that it can be mapped and forecast.",
+    "why": "A map could show new solar plants where more cleaning is needed. The paper is from 2025, and we found no public map yet.",
+    "sources": [
+     {
+      "name": "IEEE PV conference, HBKU page",
+      "date": "",
+      "url": "https://elmi.hbku.edu.qa/en/publications/implementation-of-a-countrywide-monitoring-network-for-pv-soiling/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Research to April 2027",
+    "title": "Car charger joins sun, batteries and hydrogen",
+    "summary": "A Hamad Bin Khalifa University project is developing a charging station for electric cars. It joins solar panels, batteries and hydrogen fuel cells, and could also give backup power.",
+    "why": "Tests are planned in laboratories and then on a small local grid. Students can read the project's papers to learn how the parts work together.",
+    "sources": [
+     {
+      "name": "HBKU, project page",
+      "date": "",
+      "url": "https://elmi.hbku.edu.qa/en/projects/next-generation-electric-vehicle-charging-station-a-sustainable-s/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Research to April 2027",
+    "title": "Better sun forecasts for dusty skies",
+    "summary": "Hamad Bin Khalifa University and a Greek university are studying how dust and clouds change sunshine in Qatar. They want to improve solar forecasts.",
+    "why": "The team will also study costs for a solar plant at Education City that makes power and heat. This is a study, not a building plan.",
+    "sources": [
+     {
+      "name": "HBKU, project page",
+      "date": "",
+      "url": "https://elmi.hbku.edu.qa/en/projects/improving-solar-radiation-forecasting-by-explicit-inclusion-of-at/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Design only",
+    "title": "Solar idea for desert water and cooling",
+    "summary": "Two Doha engineers designed a solar system for remote desert places. On paper, it makes 52.8 cubic metres of fresh water a day, plus cooling and hydrogen.",
+    "why": "It freezes salty well water to remove the salt, and stores some energy as ice. We found no report that it has been built.",
+    "sources": [
+     {
+      "name": "Interesting Engineering",
+      "date": "2024-12-07",
+      "url": "https://interestingengineering.com/science/pv-powered-system-to-desalinate-water"
+     },
+     {
+      "name": "The Cool Down",
+      "date": "2025-01-27",
+      "url": "https://www.thecooldown.com/green-tech/modular-desalination-system-qatar-electricity/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "Jobs",
+    "title": "Kahramaa's page lists grid engineering jobs",
+    "summary": "Kahramaa's job page shows posts dated March 2026 for power network planning, substation design and high-voltage technicians. It gives no closing dates.",
+    "why": "Some posts may already be filled, so check first. Qataris may apply for any job on the page; some jobs are listed for them only.",
+    "sources": [
+     {
+      "name": "Kahramaa, job opportunities",
+      "date": "",
+      "url": "https://www.km.qa/Careers/Pages/JobOpportunities.aspx"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "New workers may test after they arrive",
+    "summary": "Qatar's new licence covers certain technical jobs. Workers who cannot take the test at home may get the licence within three months of arriving, a December report says.",
+    "why": "The job on the licence must match the visa. If a worker fails the first test, the employer must arrange training at an approved centre.",
+    "sources": [
+     {
+      "name": "Akhbarna, in Arabic",
+      "date": "2026-12-27",
+      "url": "https://www.akhbrna.ae/services/qtr-dwabt-trakhys-mzawla-almhn/"
+     }
+    ]
+   },
+   {
+    "tag": "Certificates",
+    "title": "Electricians need a licence from Kahramaa",
+    "summary": "Applicants must pass a written and a practical test set by Kahramaa. A licence lasts one year and can be renewed, The Peninsula reported in 2025.",
+    "why": "A personal licence covers maintenance only, under rules from 2023. New power connections must go through an approved company.",
+    "sources": [
+     {
+      "name": "The Peninsula",
+      "date": "2025-04-20",
+      "url": "https://thepeninsulaqatar.com/article/20/04/2025/campaign-launched-to-curb-electrical-work-without-licence"
+     },
+     {
+      "name": "Qatar Tribune",
+      "date": "2023-10-03",
+      "url": "https://www.qatar-tribune.com/article/86261/latest-news/kahramaa-introduces-new-licensing-process-for-electrical-connections-water-installations"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "Engineers must register before they practise",
+    "summary": "Qatar's engineering law says only registered engineers may practise. They need an engineering degree and must pass a test in their own field.",
+    "why": "Working without registration can bring a heavy fine or prison. The law copy we read has no date, so check the rules with the ministry.",
+    "sources": [
+     {
+      "name": "Qatar municipality ministry, engineering law",
+      "date": "",
+      "url": "https://www.mme.gov.qa/static/cat_doc/pdf/org_eng_rule.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "Prepare your engineer papers before you apply",
+    "summary": "A ministry guide asks for a degree attested by Qatar's foreign ministry and marks for every year. Only work done after graduation counts as experience.",
+    "why": "Ask each past employer for a stamped letter with your job title and exact dates. The guide shows no date, so confirm the list with the ministry.",
+    "sources": [
+     {
+      "name": "Qatar municipality ministry, in Arabic",
+      "date": "",
+      "url": "https://www.mme.gov.qa/static/cat_doc/pdf/com_cond_exp_cert.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Pay",
+    "title": "Experience lifts electrical engineers' pay",
+    "summary": "The job site GulfTalent shows average pay of QAR 4,500 a month for electrical engineers with 1 to 5 years' experience. After 6 to 10 years, it is QAR 8,000.",
+    "why": "Only 32 people are in this sample, and the page has no date. Use it as a rough guide, and compare housing and flights too.",
+    "sources": [
+     {
+      "name": "GulfTalent",
+      "date": "",
+      "url": "https://www.gulftalent.com/qatar/salaries/electrical-engineer"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "Cable and substation firms to follow",
+    "summary": "Kahramaa's November contracts went to ten named companies. They include Larsen & Toubro, LS Cable, Taihan, Voltage Engineering and Elsewedy Cables.",
+    "why": "The report gives no job numbers. Signed work often leads to hiring, so follow the firms' own pages and never pay for a job offer.",
+    "sources": [
+     {
+      "name": "SaudiGulf Projects",
+      "date": "2026-11-26",
+      "url": "https://www.saudigulfprojects.com/2026/11/kahramaa-signs-qar-3-billion-824-million-power-water-network-contracts-qatar/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Energy master's course opens for 2027",
+    "summary": "Hamad Bin Khalifa University teaches a two-year master's in sustainable energy, in English. A course site says students from abroad should apply before 1 February 2027.",
+    "why": "The site lists a fee of QAR 66,000 a year. Check the date, the fee and any scholarship on the university's own website.",
+    "sources": [
+     {
+      "name": "Mastersportal",
+      "date": "",
+      "url": "https://www.mastersportal.com/studies/289512/sustainable-energy.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Learn to check how buildings use energy",
+    "summary": "The GORD Academy has run an entry-level course on energy checks in buildings, with Kahramaa's energy-saving programme. It listed a price of QAR 3,750, with the exam included.",
+    "why": "Sign-up was closed on the page we read, with no new date. Write to the academy to ask about the next course.",
+    "sources": [
+     {
+      "name": "GORD Academy",
+      "date": "",
+      "url": "https://academy.gord.qa/2023/12/26/accredited-energy-practitioner-aep/"
+     }
+    ],
+    "background": true
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "measure how much power dust takes",
+   "steps": [
+    "Choose two panels or rows of the same type, angle and age. Keep one clean every day and leave the other as it is. Measure both separately.",
+    "Compare the energy from the same clear day. Example: the clean row gives 5.0 kWh and the dusty row 4.6 kWh. 5.0 − 4.6 = 0.4 kWh. 0.4 ÷ 5.0 = 8% lost to dust.",
+    "First clean both rows and check that they give the same power. If they do not, write down the difference and allow for it later."
+   ],
+   "paper": {
+    "finding": "Researchers collected dust from panels in Doha over two years. Each gram of dust on a square metre cut output by about 2% to 3.7%. The effect was weaker in summer.",
+    "limit": "We read only the summary, and the result is for dust in Doha, so other places may differ.",
+    "source": {
+     "name": "Solar Energy journal, HBKU page",
+     "date": "2021-05-15",
+     "url": "https://elmi.hbku.edu.qa/en/publications/dust-potency-in-the-context-of-solar-photovoltaic-pv-soiling-loss/"
+    }
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "title": "work out when cleaning pays",
+   "steps": [
+    "Find three figures: the daily energy of the clean system, the extra loss that dust adds each day, and the cost of one cleaning.",
+    "Example with made-up figures: a system gives 500 kWh a day, and dust adds 0.4% loss each day. After 20 days the loss is 8%, so the average is 4%. 500 × 20 × 0.04 = 400 kWh. At QAR 0.25 per kWh, that is QAR 100.",
+    "Clean when the money lost since the last cleaning is about the same as the cost of one cleaning. Here, if a cleaning costs QAR 100, clean about every 20 days."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-05",
+   "title": "choose the right hour to clean",
+   "steps": [
+    "Clean early in the morning or in the evening, when the glass is cool. Cold water on hot glass can crack it, and midday heat is dangerous for workers.",
+    "Look for dew first. Do not use a dry brush on damp dust, because it turns into mud. Wait until the glass is dry, or wash it properly with water.",
+    "Plan the time. Example: a team cleans 40 panels in half an hour. For 200 panels, 200 ÷ 40 = 5 half hours, so 2.5 hours. If the glass gets hot at 8:00, start by 5:30."
+   ],
+   "paper": {
+    "finding": "Outdoor tests in Doha found that dew makes dust stick hard to solar glass. Tiny mineral crystals act like cement. Stopping dew by heating the glass can cut dust a lot.",
+    "limit": "We read only the summary, and it does not say if heating the glass is worth its cost.",
+    "source": {
+     "name": "Solar Energy Materials journal, HBKU page",
+     "date": "",
+     "url": "https://elmi.hbku.edu.qa/en/publications/comprehensive-analysis-of-soiling-and-cementation-processes-on-pv/"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "wash panels without harming them",
+   "steps": [
+    "Read the panel maker's cleaning rules before you buy tools. Use a soft brush or cloth. Hard brushes, strong soap and high-pressure water can damage glass and seals.",
+    "Use water with few minerals, or white marks will stay on the glass. Example: 100 panels at 2 litres each need 200 litres. Add 10% spare: 200 × 1.1 = 220 litres.",
+    "Do not step on panels. Never wash a panel with broken glass or a damaged cable, because of electric shock. Report it, and follow local rules for work on roofs."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-07",
+   "title": "decide if a cleaning robot is worth it",
+   "steps": [
+    "Check that the robot fits your rows: length, gaps, slope and the step between tables. Ask the panel maker in writing if this robot keeps the warranty valid.",
+    "Work out the real gain. Example: a clean system gives 500 kWh a day. Output rises from 94% to 99% of this, so 500 × 0.05 = 25 kWh more. If the robot uses 1 kWh, the gain is 24 kWh a day.",
+    "Try one robot for some months and leave one row without it. Look for scratches, worn brushes and broken panels. Have a plan for the days when the robot stops."
+   ],
+   "paper": {
+    "finding": "Five robots worked for 12 months at a test site in Qatar. Daily cleaning kept panels more than 99% clean. With longer gaps between cleanings, this fell below 95%.",
+    "limit": "The authors say results will probably differ in other climates and with other equipment.",
+    "source": {
+     "name": "Applied Energy journal",
+     "date": "2026-07-22",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0306261926011165"
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "title": "test a dust coating before you pay",
+   "steps": [
+    "Some coatings promise that dust will not stick. Ask the seller for outdoor results from a dusty, humid place, not only from a laboratory.",
+    "Coat a few panels and compare them with uncoated ones. Example: uncoated panels give 100 kWh a day and coated ones 101.5 kWh. The gain is 1.5 kWh. 1.5 × 365 = about 548 kWh a year. At QAR 0.25, that is about QAR 137.",
+    "Ask how many years the coating lasts under brushes and sand. Divide its price by those years and compare with the yearly gain. Check the panel warranty first."
+   ],
+   "paper": {
+    "finding": "Small coated glass samples stood outdoors in Doha for weeks. On average, they let through less than 1.5% more light energy than plain samples. The authors call the benefit small.",
+    "limit": "This is a 2018 test of small samples without dust storms, so newer coatings may do better or worse.",
+    "source": {
+     "name": "Qatar Foundation research conference, HBKU page",
+     "date": "",
+     "url": "https://elmi.hbku.edu.qa/en/publications/performance-of-antisoiling-coatings-for-enhancement-of-pv-panel-p/"
+    }
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "title": "act quickly after a dust storm",
+   "steps": [
+    "Before the season, write a storm plan: who decides, who cleans, and where water, brushes and spare parts are kept. Stop all roof work when the wind is strong.",
+    "After the storm, compare with a clear day of the same season. Example: 480 kWh before and 360 kWh after. 480 − 360 = 120 kWh, and 120 ÷ 480 = 25% lost. A loss this large needs cleaning at once.",
+    "Look at more than the glass. Check for loose panels and blocked inverter fans and filters. Write down the date, the loss and the cost, to improve the next plan."
+   ],
+   "paper": {
+    "finding": "Researchers in Doha measured dew and dust on a solar panel for 2.5 years. Weather data alone did not explain the daily dust loss well. They advise measuring dew directly.",
+    "limit": "We read only the summary, and the tests were at one site, so it does not show what happens after each storm.",
+    "source": {
+     "name": "Solar Energy journal",
+     "date": "2022-04-14",
+     "url": "https://www.sciencedirect.com/science/article/abs/pii/S0038092X22002730"
+    }
+   }
+  }
+ ],
+ "charts": [
+  {
+   "title": "Qatar's highest power demand keeps growing",
+   "prefix": "",
+   "suffix": " MW",
+   "note": "The highest demand in each year shown, from Kahramaa's website. The years are not equally spaced.",
+   "source": {
+    "name": "Kahramaa, electricity sector page",
+    "date": "",
+    "url": "https://www.km.qa/AboutUs/pages/electricitysector.aspx"
+   },
+   "bars": [
+    {
+     "label": "1988",
+     "value": 941,
+     "highlight": false
+    },
+    {
+     "label": "2008",
+     "value": 3990,
+     "highlight": false
+    },
+    {
+     "label": "2012",
+     "value": 6255,
+     "highlight": false
+    },
+    {
+     "label": "2024",
+     "value": 10220,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "Qatar's main substations have multiplied",
+   "prefix": "",
+   "suffix": "",
+   "note": "Number of primary substations, from Kahramaa's website. The 2024 figure is for May.",
+   "source": {
+    "name": "Kahramaa, electricity sector page",
+    "date": "",
+    "url": "https://www.km.qa/AboutUs/pages/electricitysector.aspx"
+   },
+   "bars": [
+    {
+     "label": "2000",
+     "value": 87,
+     "highlight": false
+    },
+    {
+     "label": "2008",
+     "value": 139,
+     "highlight": false
+    },
+    {
+     "label": "2024",
+     "value": 415,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "Electrical engineers earn more with experience",
+   "prefix": "",
+   "suffix": " QAR",
+   "note": "Average monthly pay in Qatar by years of experience. It is based on only 32 people who registered with the site.",
+   "source": {
+    "name": "GulfTalent",
+    "date": "",
+    "url": "https://www.gulftalent.com/qatar/salaries/electrical-engineer"
+   },
+   "bars": [
+    {
+     "label": "1-5 years",
+     "value": 4500,
+     "highlight": false
+    },
+    {
+     "label": "6-10 years",
+     "value": 8000,
+     "highlight": false
+    },
+    {
+     "label": "11-20 years",
+     "value": 9000,
+     "highlight": true
+    }
+   ]
+  }
+ ]
+}
