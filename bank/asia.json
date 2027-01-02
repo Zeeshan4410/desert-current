@@ -1,0 +1,597 @@
+{
+ "place": "asia",
+ "made": "2027-01-02",
+ "topic": "Air conditioning that uses less power",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Taiwan",
+    "title": "Taiwan's 920 MW sea wind farm opens",
+    "summary": "Ørsted's Greater Changhua 2b and 4 wind farm has started normal commercial work. Its 66 turbines stand 35 to 60 km off the coast.",
+    "why": "Chip maker TSMC buys the power under a contract signed in 2020. A long contract with one large customer can help pay for a sea wind farm.",
+    "sources": [
+     {
+      "name": "offshoreWIND.biz",
+      "date": "2026-12-18",
+      "url": "https://www.offshorewind.biz/2026/12/18/920-mw-taiwanese-offshore-wind-project-enters-commercial-operation"
+     }
+    ]
+   },
+   {
+    "tag": "Japan",
+    "title": "Japan builds a large battery in Oita",
+    "summary": "Pacifico Energy started building a grid battery in Oita City on 30 November. It will store about 200 MWh and should start work in the second half of 2027.",
+    "why": "The battery can give about 50 MW for four hours. Banks are lending money to this one project, partly through a green bond.",
+    "sources": [
+     {
+      "name": "Pacifico Energy, on @Press",
+      "date": "2026-12-04",
+      "url": "https://www.atpress.ne.jp/news/655349"
+     }
+    ]
+   },
+   {
+    "tag": "Kazakhstan",
+    "title": "Kazakhstan's giant wind project gets its money",
+    "summary": "TotalEnergies and two state companies decided in April to go ahead with the Mirny project. It plans 1 GW of wind power and a battery that stores 600 MWh.",
+    "why": "Full power is expected only in 2029, so building work will last years. The government has agreed to buy the power for 25 years.",
+    "sources": [
+     {
+      "name": "reNEWS",
+      "date": "2026-04-24",
+      "url": "https://www.renews.biz/onshore-wind/totalenergies-green-light-for-1gw-kazak-wind-giant/"
+     },
+     {
+      "name": "EBRD",
+      "date": "",
+      "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--250-million-in-kazakhstan-s-wind-farm-with-stor.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Bhutan",
+    "title": "Bhutan plans a dam for dry months",
+    "summary": "The Asian Development Bank approved a $250 million loan for the Bunakha water power project. The 180 MW plant will keep water behind a dam and use it later.",
+    "why": "River plants make less power when rivers run low. Stored water helps in those months. The bank expects the work to end in 2032.",
+    "sources": [
+     {
+      "name": "Asian Development Bank",
+      "date": "2026-12-03",
+      "url": "https://www.adb.org/news/adb-approves-250-million-loan-bhutans-first-major-storage-hydropower-plant"
+     }
+    ]
+   },
+   {
+    "tag": "Malaysia",
+    "title": "Malaysia starts building a four-hour battery",
+    "summary": "Leader Energy is building a 100 MW battery at Pajam in Negeri Sembilan state. It will store 400 MWh and should be ready in 2027.",
+    "why": "It is one of four projects of the same size in a national programme. The others may also need builders and electrical staff.",
+    "sources": [
+     {
+      "name": "Renewable Watch",
+      "date": "2026-10-15",
+      "url": "https://renewablewatch.in/2026/10/15/leader-energy-begins-construction-of-400-mwh-bess-in-malaysia/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "India",
+    "title": "Rooftop solar loan for India's Tripura",
+    "summary": "The Asian Development Bank approved a $175.5 million loan for the state of Tripura. It supports solar on the roofs of 100,000 low-income homes.",
+    "why": "The money is paid when agreed results are reached. The plan also includes batteries and training in green skills.",
+    "sources": [
+     {
+      "name": "Asian Development Bank",
+      "date": "2026-12-07",
+      "url": "https://www.adb.org/news/adb-approves-175-5-million-loan-advance-renewable-energy-adoption-tripura-india"
+     }
+    ]
+   },
+   {
+    "tag": "Pakistan",
+    "title": "Two big grid batteries proposed for Pakistan",
+    "summary": "The Asian Development Bank is studying two batteries for Pakistan's main north-south power lines. Each could give about 500 MW and store about 1,000 MWh.",
+    "why": "This is only a proposal: the loan is not approved and the page gives no approval date. Batteries can help when a long line is full.",
+    "sources": [
+     {
+      "name": "Asian Development Bank",
+      "date": "2026-09-09",
+      "url": "https://www.adb.org/projects/60126-001/main"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Philippines",
+    "title": "Philippine sea wind plans worry fishers",
+    "summary": "The Philippines has given 88 contracts to study and develop wind farms at sea. Together they could reach 68.3 GW, but they are at an early stage.",
+    "why": "Fishers fear smaller catches. Talking early with coastal villages is part of the job for project teams, not an extra.",
+    "sources": [
+     {
+      "name": "Mongabay",
+      "date": "2026-12-21",
+      "url": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "tag": "Singapore",
+    "title": "Singapore sets rules for data centres",
+    "summary": "Parliament passed a law in October to license data centres with computers using 3 MW or more. Detailed rules are still being written.",
+    "why": "Winners of 200 MW of new space on Jurong Island must use at least 50% green energy. People who can cut cooling power should be useful there.",
+    "sources": [
+     {
+      "name": "Eco-Business",
+      "date": "2026-10-08",
+      "url": "https://www.eco-business.com/news/singapore-sets-southeast-asias-first-binding-data-centre-rules-building-demand-for-clean-energy/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Indonesia",
+    "title": "AI watches worker safety at Sumatran substations",
+    "summary": "State power company PLN opened an AI control centre in Pekanbaru on 22 December. Cameras spot workers without full safety gear and warn the control room.",
+    "why": "It is PLN's first centre of this kind in Sumatra. A camera warning supports good habits; it does not replace a safety check before work.",
+    "sources": [
+     {
+      "name": "Listrik Indonesia",
+      "date": "2026-12-29",
+      "url": "https://listrikindonesia.com/detail/22171/pln-resmikan-pusat-kendali-keselamatan-dan-keandalan-sistem-berbasis-ai-di-sumatra"
+     }
+    ]
+   },
+   {
+    "tag": "South Korea",
+    "title": "Korea may cut its AI power forecast",
+    "summary": "In August, Korea raised its 2040 forecast for AI data centre demand from 4 GW to 11.9 GW. The energy minister now wants to count only confirmed projects.",
+    "why": "No new figure was set in October. A forecast that is too high means costly lines and plants; one too low can slow new sites.",
+    "sources": [
+     {
+      "name": "Seoul Economic Daily",
+      "date": "2026-10-27",
+      "url": "https://en.sedaily.com/finance/2026/10/27/korea-to-trim-ai-data-center-power-forecast-minister-says"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Malaysia",
+    "title": "Malaysia's TNB uses AI on its cables",
+    "summary": "Power company TNB says it already uses AI to study sudden power trips and to plan cable repairs before faults happen. Camera tools also help field teams work safely.",
+    "why": "This is the company's own account, with no savings figure. Clear records of old faults are what make such tools work.",
+    "sources": [
+     {
+      "name": "RinggitPlus",
+      "date": "2026-05-19",
+      "url": "https://ringgitplus.com/en/blog/personal-finance-news/tenaga-nasional-berhad-turns-to-ai-to-run-a-smarter-more-reliable-power-grid.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Thailand",
+    "title": "Thai data centres may pay special prices",
+    "summary": "In July, Thailand's energy policy council approved a separate power price for data centres. It was projected at about 5 to 6 baht per kWh, but detailed rules were still to come.",
+    "why": "Big users would also leave a deposit for grid space. That can stop firms from reserving power lines they never use.",
+    "sources": [
+     {
+      "name": "Asia Economic Review",
+      "date": "2026-08-21",
+      "url": "https://asiaeconomicreview.com/article/thailand-introduces-thb5-6-kwh-data-centre-electricity-tariff"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "First unit being tested",
+    "title": "China stores power as squeezed air",
+    "summary": "PowerChina started the first 300 MW unit of an air storage plant in Feicheng on 24 December. The full plant is designed to store 3,600 MWh in salt caves.",
+    "why": "Spare power presses air into the caves; later the air turns a turbine. The first test ran for two hours, while the design is six.",
+    "sources": [
+     {
+      "name": "Interesting Engineering",
+      "date": "2026-12-28",
+      "url": "https://interestingengineering.com/energy/compressed-air-energy-storage-china-feicheng"
+     }
+    ]
+   },
+   {
+    "tag": "Planned for end-2028",
+    "title": "Korean two-layer solar cells by 2028",
+    "summary": "Hanwha wants to mass-produce two-layer solar cells by the end of 2028. A small test line is already running at its Jincheon factory.",
+    "why": "Two layers catch more of the sunlight than one. The firm's earlier goal was 2027, so treat new dates with care.",
+    "sources": [
+     {
+      "name": "MoneyToday",
+      "date": "2026-10-16",
+      "url": "https://www.mt.co.kr/en/industry/2026/10/16/2026101610132665033"
+     },
+     {
+      "name": "Perovskite-Info",
+      "date": "2026-10-17",
+      "url": "https://www.perovskite-info.com/hanwha-targets-end-2028-mass-production-perovskite-tandem-solar-cells"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Support until 2030",
+    "title": "Japan pays to try deeper underground heat",
+    "summary": "Japan plans about €650 million of support by fiscal 2030 for new kinds of underground heat power. One kind moves liquid through closed pipes; another uses very hot, deep rock.",
+    "why": "This heat makes only about 0.3% of Japan's power now. Site studies and test wells can be paid for, which means work for drillers and geologists.",
+    "sources": [
+     {
+      "name": "TEI Times",
+      "date": "2026-04-17",
+      "url": "https://teitimes.com/post/japan-to-provide-euro-650-million-in-subsidies-to-develop-next-generation-geothermal-power-solutions"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Being built",
+    "title": "Uzbekistan builds small nuclear reactors",
+    "summary": "A nuclear site in Uzbekistan's Jizzakh region will have two small reactors of 55 MW each. Two large reactors are planned beside them. Russia's Rosatom is the builder.",
+    "why": "The national agency said in September that work was on schedule. But news site Kun.uz reported in January that the small plant had moved back by nine months.",
+    "sources": [
+     {
+      "name": "UzDaily",
+      "date": "2026-09-03",
+      "url": "https://www.uzdaily.uz/en/construction-of-jizzakh-nuclear-plant-proceeds-on-schedule/"
+     },
+     {
+      "name": "Kun.uz",
+      "date": "2026-01-27",
+      "url": "https://kun.uz/en/news/2026/01/27/small-nuclear-power-plant-construction-in-uzbekistan-pushed-back-by-nine-months"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Target 2027",
+    "title": "Southeast Asia writes rules for sea cables",
+    "summary": "ASEAN countries are discussing shared rules for power cables under the sea. Singapore leads the group in 2027 and hopes the rules will be agreed that year.",
+    "why": "A cable between two countries needs clear answers on permits, repairs and damage. Without them, lenders may wait.",
+    "sources": [
+     {
+      "name": "The Star, Bernama",
+      "date": "2026-10-25",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/25/singapore-to-advance-asean-power-grid-subsea-cable-framework-during-2027-chairmanship"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "Taiwan",
+    "title": "Taiwan's Taipower hires 584 workers",
+    "summary": "High school and vocational graduates can apply from 5 to 18 January. Pay is about NT$37,000 a month in the training year. Some site technicians can start above NT$40,000.",
+    "why": "Almost half the jobs, 272, are for looking after local power lines. The first exam is on 9 May. Check the official notice for who may apply.",
+    "sources": [
+     {
+      "name": "Knews",
+      "date": "2026-12-23",
+      "url": "https://www.knews.com.tw/news/937F2A2A2DDF490A06552BD04906DED4"
+     },
+     {
+      "name": "Central News Agency, on Yahoo",
+      "date": "2026-12-22",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E9%9B%BB2027%E5%B9%B4%E5%83%B1%E5%93%A1%E6%8B%9B%E8%80%83584%E5%90%8D%E9%A1%8D-%E8%B5%B7%E8%96%AA%E6%9C%80%E9%AB%98%E9%80%BE4%E8%90%AC%E5%85%83-043034075.html"
+     }
+    ]
+   },
+   {
+    "tag": "Sri Lanka",
+    "title": "Sri Lanka will require solar technician certificates",
+    "summary": "From January 2028, solar technicians will need a level 3 national vocational certificate. From 2030 they will need level 4 in solar, and must be registered.",
+    "why": "People with over two years of experience can have their skills tested for level 3 for free. Start early, before the rush.",
+    "sources": [
+     {
+      "name": "Ada Derana",
+      "date": "2026-09-03",
+      "url": "https://adaderana.lk/news/cmtla7k930003356p6frvd490"
+     },
+     {
+      "name": "Newswire",
+      "date": "2026-09-03",
+      "url": "https://www.newswire.lk/2026/09/03/sri-lanka-moves-to-make-nvq-qualifications-mandatory-for-solar-cooling-technicians/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Indonesia",
+    "title": "Free Indonesian course for solar technicians",
+    "summary": "Indonesia's Manpower Ministry lists a free solar course with a training certificate. It is for people aged 17 to 60 who finished senior high school.",
+    "why": "It covers fitting, running and repairing solar plants, on and off the grid. People who are colour-blind cannot join. Check the page for open classes.",
+    "sources": [
+     {
+      "name": "Skillhub, Ministry of Manpower",
+      "date": "",
+      "url": "https://skillhub.kemnaker.go.id/pelatihan/teknisi-pembangkit-listrik-tenaga-surya--instalasi,-operasi-dan-pemeliharaan-039f222b-7b3a-46f3-aae6-c05b503229a0"
+     }
+    ]
+   },
+   {
+    "tag": "South Korea",
+    "title": "Korean centre will teach sea wind repair",
+    "summary": "Kunsan National University and the Korea Energy Agency plan to train people to look after sea wind farms. A new centre in Gunsan should be finished in August 2027.",
+    "why": "The plan includes a training pool for sea conditions. Finding blade damage early is one skill they will study together.",
+    "sources": [
+     {
+      "name": "offshoreWIND.biz",
+      "date": "2026-12-16",
+      "url": "https://www.offshorewind.biz/2026/12/16/south-korean-partners-team-up-to-develop-offshore-wind-oandm-expertise"
+     },
+     {
+      "name": "Windtech International",
+      "date": "2026-12-21",
+      "url": "https://www.windtech-international.com/industry-news/kunsan-national-university-and-kea-cooperate-on-offshore-wind-o-m-training"
+     }
+    ]
+   },
+   {
+    "tag": "Japan",
+    "title": "Two exams for construction work in Japan",
+    "summary": "Foreign workers who want Japan's skilled worker status in construction normally need two passes. One is a building skills exam. The other is basic Japanese, level N4 or an equal test.",
+    "why": "People who finished level 2 of Japan's trainee programme do not take the language test. Ask the official body which exam fits electrical work.",
+    "sources": [
+     {
+      "name": "JAC, construction skills body",
+      "date": "2026-02-04",
+      "url": "https://jac-skill.or.jp/en/columns/hint/specified-skilled-worker-japanese-level.php"
+     },
+     {
+      "name": "JAC manual",
+      "date": "",
+      "url": "https://jac-skill.or.jp/en/howto/1-03.php"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Vietnam",
+    "title": "Vietnam's nuclear plants need college-trained technicians",
+    "summary": "Vietnam aims to train about 3,900 people by 2030 for its two planned nuclear plants. About 1,830 of them need college-level technical training.",
+    "why": "A college teacher told a ministry newspaper that practice on simulators matters most. Good pump, valve and electrical skills are also useful in other plants.",
+    "sources": [
+     {
+      "name": "Báo Công Thương",
+      "date": "2026-11-26",
+      "url": "https://congthuong.vn/chuan-bi-nhan-luc-cho-nha-may-dien-hat-nhan-dau-tien-o-viet-nam-482794.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Sri Lanka",
+    "title": "Free cooling training offered in Sri Lanka",
+    "summary": "Sri Lanka will also require certificates for people who repair fridges and air conditioners, from 2028. Official bodies offer them free training, Newswire reports.",
+    "why": "Southeast Asia's number of home air conditioners may triple by 2035, the IEA says. Repair skills should be wanted well beyond Sri Lanka.",
+    "sources": [
+     {
+      "name": "Newswire",
+      "date": "2026-09-03",
+      "url": "https://www.newswire.lk/2026/09/03/sri-lanka-moves-to-make-nvq-qualifications-mandatory-for-solar-cooling-technicians/"
+     },
+     {
+      "name": "IEA",
+      "date": "",
+      "url": "https://www.iea.org/reports/southeast-asia-energy-outlook-2026/executive-summary"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Indonesia",
+    "title": "Indonesia prepares examiners for solar workers",
+    "summary": "Indonesia put 60 teachers and instructors through a skills programme in October so they can assess solar workers. The country has a target of 100 GW of solar.",
+    "why": "The three subjects show what skills count: fitting roof systems, testing plants and advanced repair. Experienced trainers could look at this path.",
+    "sources": [
+     {
+      "name": "ANTARA News",
+      "date": "2026-10-31",
+      "url": "https://en.antaranews.com/news/439139/indonesia-certifies-solar-energy-assessors-to-support-100-gwp-target"
+     }
+    ],
+    "background": true
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "use a fan and a higher setting",
+   "steps": [
+    "Turn on a fan and raise the air conditioner by one or two degrees. Moving air helps skin feel cooler, so the machine can do less work.",
+    "Example: an air conditioner uses 1.2 kW for 8 hours, so 9.6 kWh. If it uses 10% less, you save 0.96 kWh. A 50 W fan uses 0.4 kWh. The real saving is 0.96 − 0.4 = 0.56 kWh.",
+    "Switch the fan off when the room is empty, because it cools people, not rooms. Keep the room cooler for babies, older people and anyone who is ill."
+   ],
+   "paper": {
+    "finding": "A 2025 study in a Taiwan office raised the setting from 25°C to 27°C and added a ceiling fan. Power use fell by about 10%. In a survey, 85% of people said they felt much the same.",
+    "limit": "It was one small office measured for 9 hours, so a year of use may differ.",
+    "source": {
+     "name": "Energy Engineering (free to read)",
+     "date": "2025-04-25",
+     "url": "https://www.techscience.com/energy/v122n5/60688/html"
+    }
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "title": "clean the filter and check the gain",
+   "steps": [
+    "Switch the unit off at the main switch. Take out the indoor filter, wash off the dust as the manual says, and let it dry fully before you put it back.",
+    "Use an energy meter on two days with similar weather and hours. Example: 7.5 kWh before and 6.9 kWh after. The gain is 0.6 kWh, and 0.6 ÷ 7.5 = 8%.",
+    "Write the cleaning date on a small label. If air still feels weak, call a trained technician. Ice on the pipes or a hissing sound can mean a gas leak; do not open the pipes yourself."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-05",
+   "title": "stop heat before it enters",
+   "steps": [
+    "Find where the sun gets in. Stand in the room in the afternoon and look at west windows, the roof and gaps around doors.",
+    "Example: 500 W of sun falls on each square metre of a 2 m² window, and the glass passes 70%. Heat inside is 500 × 2 × 0.7 = 700 W. An outside shade that stops 80% removes 560 W and leaves 140 W.",
+    "Shade outside works better than a curtain inside, because the heat never passes the glass. A light-coloured roof also helps. Work on roofs only with fall protection."
+   ],
+   "paper": {
+    "finding": "Singapore researchers put heat-reflecting paint on roofs, walls and roads in part of an industrial area. In the afternoon, air there was up to 2°C cooler than in a similar unpainted area.",
+    "limit": "It lasted two months and did not test how long the paint keeps working.",
+    "source": {
+     "name": "Nanyang Technological University, on phys.org",
+     "date": "2024-03-25",
+     "url": "https://www3.ntu.edu.sg/CorpComms2/Documents/2024/03_Mar/PhysOrg_240325_coolpaint.pdf"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "choose the right size of machine",
+   "steps": [
+    "List what makes the room hot: its size, sunny walls and windows, the number of people, and computers or cooking. Two rooms of the same size can need different machines.",
+    "Example with a local guide figure of 150 W of cooling per square metre: a 4 m by 4 m room is 16 m², so 16 × 150 = 2,400 W. Add 200 W for two extra people. You need about 2,600 W, or 2.6 kW of cooling.",
+    "Do not buy far too big. A large simple machine stops and starts often and may leave the air damp. Ask the installer to show the sum for your room."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-07",
+   "title": "compare machines by yearly power use",
+   "steps": [
+    "Look for the seasonal efficiency number on the label. It tells how many units of cooling you get from one unit of electricity over a typical season. Higher is better.",
+    "Example: a room needs 3,000 kWh of cooling a year. With a rating of 3, the machine uses 3,000 ÷ 3 = 1,000 kWh. With a rating of 5, it uses 3,000 ÷ 5 = 600 kWh. That saves 400 kWh a year.",
+    "Multiply the saving by your power price and compare it with the extra cost. Compare only labels from the same country, because tests differ."
+   ],
+   "paper": {
+    "finding": "A 2025 review by a US national laboratory looked at air conditioners sold in Malaysia. Machines that change their speed, with ratings of 5 to 6, were priced close to less efficient fixed-speed ones.",
+    "limit": "It studied the market and did not measure power use in homes.",
+    "source": {
+     "name": "Lawrence Berkeley National Laboratory (free to read)",
+     "date": "",
+     "url": "https://escholarship.org/uc/item/75h9f0xc"
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "title": "give the outdoor unit cool air",
+   "steps": [
+    "The outdoor unit must throw heat away. Look for walls, plants, boxes or a second unit that block its air or blow hot air back into it.",
+    "Example: suppose power use rises 3% for each degree of hotter air. Trapped air is 4°C hotter, so the rise is 12%. A 1.0 kW unit then uses 1.12 kW. Over 8 hours that wastes 0.12 × 8 = 0.96 kWh.",
+    "Leave the free space shown in the manual and shade the unit without covering it. Never lean out of a window to reach it. Leave high units to a trained crew."
+   ],
+   "paper": {
+    "finding": "In Chennai, India, engineers cooled the air entering an outdoor unit with wet pads and fine water spray. Power savings averaged about 39% in their tests, published in 2025.",
+    "limit": "It was one small unit in short tests, and the water use and long-term wear were not settled.",
+    "source": {
+     "name": "Scientific Reports (free to read)",
+     "date": "2025-02-10",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11811024"
+    }
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "title": "measure the room, not the remote",
+   "steps": [
+    "The number on the remote is a wish, not a result. Put a cheap thermometer where people sit, away from sun and from the cold air stream.",
+    "Example: the remote says 24°C. Four places read 24, 25, 27 and 28. The average is 104 ÷ 4 = 26°C, so the room is 2°C warmer than the setting, and one corner is 4°C warmer.",
+    "Before you choose a colder setting, move what blocks the air and point the vents across the room. A small fan can mix the air. Then measure again."
+   ],
+   "paper": {
+    "finding": "Researchers put a grid of sensors in a Seoul office with a standing air conditioner. With the setting at 20°C, the average room temperature differed from it by up to 2.77°C.",
+    "limit": "It was one office in runs of about two hours, so other rooms will give other gaps.",
+    "source": {
+     "name": "Int. Journal of Air-Conditioning and Refrigeration",
+     "date": "",
+     "url": "https://link.springer.com/content/pdf/10.1007/s44189-024-00050-2.pdf"
+    }
+   }
+  }
+ ],
+ "charts": [
+  {
+   "title": "More Southeast Asian homes will have cooling",
+   "prefix": "",
+   "suffix": "%",
+   "note": "Share of homes with an air conditioner. Rounded IEA figures; 2035 is a forecast.",
+   "source": {
+    "name": "IEA",
+    "date": "",
+    "url": "https://www.iea.org/reports/energy-technology-supply-chains-in-southeast-asia/southeast-asia-in-the-age-of-electricity"
+   },
+   "bars": [
+    {
+     "label": "Now",
+     "value": 30,
+     "highlight": false
+    },
+    {
+     "label": "2035 forecast",
+     "value": 55,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "Korea's AI power forecast jumped",
+   "prefix": "",
+   "suffix": " GW",
+   "note": "Forecast need of AI data centres in 2040, at the busiest hour. In October the minister said the newer figure would be cut.",
+   "source": {
+    "name": "Seoul Economic Daily",
+    "date": "2026-10-27",
+    "url": "https://en.sedaily.com/finance/2026/10/27/korea-to-trim-ai-data-center-power-forecast-minister-says"
+   },
+   "bars": [
+    {
+     "label": "Older forecast",
+     "value": 4,
+     "highlight": false
+    },
+    {
+     "label": "August 2026",
+     "value": 11.9,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "Taipower mostly needs power line workers",
+   "prefix": "",
+   "suffix": " jobs",
+   "note": "Jobs in the 2027 hiring round, 584 in all. Other jobs are 14 smaller groups together.",
+   "source": {
+    "name": "Central News Agency, on Yahoo",
+    "date": "2026-12-22",
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E9%9B%BB2027%E5%B9%B4%E5%83%B1%E5%93%A1%E6%8B%9B%E8%80%83584%E5%90%8D%E9%A1%8D-%E8%B5%B7%E8%96%AA%E6%9C%80%E9%AB%98%E9%80%BE4%E8%90%AC%E5%85%83-043034075.html"
+   },
+   "bars": [
+    {
+     "label": "Local lines",
+     "value": 272,
+     "highlight": true
+    },
+    {
+     "label": "Office work",
+     "value": 87,
+     "highlight": false
+    },
+    {
+     "label": "Other jobs",
+     "value": 225,
+     "highlight": false
+    }
+   ]
+  }
+ ]
+}
