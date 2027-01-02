@@ -1,4 +1,4 @@
-# Desert Current
+# Desert Current Energy
 
 The daily brief for people who work in energy, in English, Arabic and Urdu.
 
