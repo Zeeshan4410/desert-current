@@ -2,6 +2,400 @@
  "editions": [
   {
    "place": "pakistan",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:56:14+03:00",
+   "headline": "New base power price awaits final notice",
+   "standfirst": "Nepra has set a slightly higher average price for 2027, but bills do not change until the government decides.",
+   "lead": {
+    "paras": [
+     "The power regulator Nepra has set the average base price at Rs33.49 per unit for 2027. This is 11 paisa more than the level it worked out for 2026. The base price is the price before fuel changes and other extra charges.",
+     "Your bill does not change yet. The government used a lower average of Rs30.93 in 2026, and it must now give the final notice. An unnamed official told The Nation that the government will probably keep its price unchanged."
+    ],
+    "sources": [
+     {
+      "name": "The Nation",
+      "date": "2027-01-02",
+      "url": "https://www.nation.com.pk/02-Jan-2027/nepra-sets-average-electricity-base-tariff-rs33-49-per-unit"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Nepra's average base price, per unit",
+     "value": "Rs33.49",
+     "change": "for 2027; not final yet",
+     "source": {
+      "name": "The Nation",
+      "date": "2027-01-02",
+      "url": "https://www.nation.com.pk/02-Jan-2027/nepra-sets-average-electricity-base-tariff-rs33-49-per-unit"
+     }
+    },
+    {
+     "label": "Gas ships planned for January",
+     "value": "6",
+     "change": "11 are needed",
+     "source": {
+      "name": "Profit",
+      "date": "2026-12-29",
+      "url": "https://profit.pakistantoday.com.pk/2026/12/29/pakistan-to-receive-fourth-qatari-lng-cargo-in-december-six-more-shipments-scheduled-for-january"
+     }
+    },
+    {
+     "label": "Solar power sold to the grid, per unit",
+     "value": "Rs8.13",
+     "change": "for new net billing users",
+     "source": {
+      "name": "Nepra",
+      "date": "2026-12-05",
+      "url": "https://nepra.org.pk/tariff/Tariff/Ex-WAPDA%20DISCOS/2026/TRF-100%20XWDISCOS%20PERIODIC%20ADJUSTMENT%203rd%20QUARTER%20OF%20CY%202026%2005-12-2026%2022908-25.pdf"
+     }
+    },
+    {
+     "label": "Petrol, per litre",
+     "value": "Rs308",
+     "change": "price on 1 January",
+     "source": {
+      "name": "Pakistan Times",
+      "date": "",
+      "url": "https://www.pakistantimes.com/petrol-price-pakistan-rs308-diesel-rs309-january-1-2027-22736/"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Power plant charges cost the most",
+    "prefix": "Rs",
+    "suffix": " billion",
+    "note": "Nepra's cost of buying power in 2027. Plant charges are fixed sums for keeping plants ready, even if they run little.",
+    "source": {
+     "name": "The Nation",
+     "date": "2027-01-02",
+     "url": "https://www.nation.com.pk/02-Jan-2027/nepra-sets-average-electricity-base-tariff-rs33-49-per-unit"
+    },
+    "bars": [
+     {
+      "label": "Plant charges",
+      "value": 1633,
+      "highlight": true
+     },
+     {
+      "label": "Energy charges",
+      "value": 1195,
+      "highlight": false
+     },
+     {
+      "label": "Grid and market",
+      "value": 224.3,
+      "highlight": false
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Gas",
+      "title": "No offers for an extra gas ship",
+      "summary": "Pakistan LNG Limited asked for an extra gas ship around New Year, but no seller made an offer. It was the third try since early November, Profit reports, and none has brought a ship.",
+      "why": "Imported gas made about 14% of Pakistan's electricity in 2026. With fewer ships, costlier fuels may have to fill the gap, so save power at peak hours.",
+      "sources": [
+       {
+        "name": "Profit",
+        "date": "2026-12-29",
+        "url": "https://profit.pakistantoday.com.pk/2026/12/29/pakistan-to-receive-fourth-qatari-lng-cargo-in-december-six-more-shipments-scheduled-for-january"
+       }
+      ]
+     },
+     {
+      "tag": "Gas contracts",
+      "title": "Qatar gas deal may get smaller",
+      "summary": "Pakistan may take less gas from Qatar under new contract terms, Profit reports. The supply would fall from 108 to 60 ships a year. No signing has been announced.",
+      "why": "A smaller contract means fewer ships that Pakistan must pay for. It also means less certain supply in a winter like this one.",
+      "sources": [
+       {
+        "name": "Profit",
+        "date": "2026-12-29",
+        "url": "https://profit.pakistantoday.com.pk/2026/12/29/pakistan-to-receive-fourth-qatari-lng-cargo-in-december-six-more-shipments-scheduled-for-january"
+       }
+      ]
+     },
+     {
+      "tag": "Fuel prices",
+      "title": "Petrol levy rule extended to January 7",
+      "summary": "The cabinet has extended the present petrol levy system for a few days, The Express Tribune reports. Refineries pay Rs10.95 of the Rs80 levy on each litre, and buyers pay the rest.",
+      "why": "A committee will suggest what comes next. Pump owners want monthly prices back in place of daily changes.",
+      "sources": [
+       {
+        "name": "The Express Tribune",
+        "date": "2027-01-02",
+        "url": "https://tribune.com.pk/story/2648536/fuel-price-mechanism-extended-till-jan-7"
+       }
+      ]
+     },
+     {
+      "tag": "Power companies",
+      "title": "Nepra rejects most old cost claims",
+      "summary": "Power supply companies asked for Rs437.7 billion for costs from past years. Nepra allowed Rs24.3 billion, The Nation reports.",
+      "why": "Costs that Nepra allows become part of the price for customers. Without this cut, the new base price would have been higher.",
+      "sources": [
+       {
+        "name": "The Nation",
+        "date": "2027-01-02",
+        "url": "https://www.nation.com.pk/02-Jan-2027/nepra-sets-average-electricity-base-tariff-rs33-49-per-unit"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Water power, planned",
+      "title": "Plan adds 1,960 MW of water power",
+      "summary": "A power schedule reported in August plans 1,960 MW of new water power by June 2027. Three new units at Tarbela make up 1,530 MW of it.",
+      "why": "The Tarbela units were due between September and December. We could not confirm if they are running. Water power needs no imported fuel.",
+      "sources": [
+       {
+        "name": "INP, WealthPK",
+        "date": "2026-08-11",
+        "url": "https://www.inp.net.pk/news-detail/inp-wealthpk/pakistan-to-commission-1960mw-of-new-hydropower-capacity-in-2026-27/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Factory solar",
+      "title": "Pioneer Cement adds 30 MW of solar",
+      "summary": "Pioneer Cement is adding 30 MW to its solar power, Business Recorder reports. Fecto Cement has also approved a smaller plant of 5 MW.",
+      "why": "Cement plants use much power by day and can use solar directly. Projects like these need designers, installers and maintenance staff.",
+      "sources": [
+       {
+        "name": "Business Recorder",
+        "date": "",
+        "url": "https://www.brecorder.com/news/40454085/pakistans-pioneer-cement-doubles-down-on-solar-with-30-mw-addition"
+       },
+       {
+        "name": "Business Recorder",
+        "date": "",
+        "url": "https://www.brecorder.com/news/40453715"
+       }
+      ]
+     },
+     {
+      "tag": "Batteries, planned",
+      "title": "IPAK company will buy factory batteries",
+      "summary": "A company owned by IPAK plans to spend Rs365 million on battery storage. The aim is to lower its power costs.",
+      "why": "If industry power becomes cheaper, a battery may save less money. Factories should redo this calculation with the new price.",
+      "sources": [
+       {
+        "name": "ProPakistani",
+        "date": "2026-12-10",
+        "url": "https://propakistani.pk/2026/12/10/ipak-subsidiary-to-spend-rs-365-million-on-battery-storage-to-cut-power-costs/"
+       }
+      ]
+     },
+     {
+      "tag": "Batteries, planned",
+      "title": "Four cities plan grid battery tests",
+      "summary": "The Power Division plans four test batteries of 10 MWh each. They are for the power companies of Lahore, Multan, Islamabad and Peshawar. Germany's GIZ has offered expert help for two.",
+      "why": "A battery near a busy transformer can take in midday solar and reduce overload in the evening. No start date has been given.",
+      "sources": [
+       {
+        "name": "Business Recorder",
+        "date": "2026-12-10",
+        "url": "https://www.brecorder.com/news/40452923/bess-in-2-discos-giz-offers-technical-assistance-to-pd"
+       },
+       {
+        "name": "Dawn",
+        "date": "2026-11-16",
+        "url": "https://www.dawn.com/news/2044825/battery-boom-amp-grid-cost-dilemma"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Data centres",
+      "title": "Much power set aside, few AI centres",
+      "summary": "Pakistan's data centres have a total size of only about 30 MW, the head of telecom company JazzWorld writes. The government has set aside 2,000 MW for data centres and Bitcoin mining.",
+      "why": "One AI cabinet can need over 100 kW and liquid cooling, he says. Engineers who know both power and cooling will be useful here.",
+      "sources": [
+       {
+        "name": "Business Recorder (opinion)",
+        "date": "2026-12-02",
+        "url": "https://www.brecorder.com/news/amp/40451768"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Smart meters",
+      "title": "Lahore connects smart meters to control room",
+      "summary": "Lahore's power company LESCO is putting SIM cards in smart home meters. The meters can then send readings to its control room by themselves.",
+      "why": "This is automation, not AI. But good meter data is the first thing AI tools need to forecast demand or find theft.",
+      "sources": [
+       {
+        "name": "Daily Pakistan",
+        "date": "2026-12-22",
+        "url": "https://en.dailypakistan.com.pk/22-Dec-2026/lesco-starts-smart-meter-billing-through-m2m-sim-based-technology"
+       }
+      ]
+     },
+     {
+      "tag": "Research",
+      "title": "AI predicts home power demand in Punjab",
+      "summary": "Researchers trained AI on 21 years of home demand from one LESCO power line. Looking 30 days ahead, its average error was about 2.35%.",
+      "why": "For the next day, a simpler method did better. The study used one line and no solar data, so it needs wider tests.",
+      "sources": [
+       {
+        "name": "Sensors (free to read)",
+        "date": "2026-08-06",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13468927/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "tag": "Ten-year plan",
+      "title": "Plan to replace 88 million fans",
+      "summary": "A government programme aims to replace about 88 million ceiling fans over ten years. An energy official says this could cut peak demand by about 5,000 MW once it is complete.",
+      "why": "An ordinary fan uses 90 to 120 watts, and an efficient one about 30. People can pay for the new fans through their power bills.",
+      "sources": [
+       {
+        "name": "INP, WealthPK",
+        "date": "2026-12-31",
+        "url": "https://www.inp.net.pk/news-detail/inp-wealthpk/energy-efficiency-can-cut-pakistans-electricity-consumption-by-up-to-40-experts"
+       }
+      ]
+     },
+     {
+      "tag": "Bids due in January",
+      "title": "Big users may choose their power seller",
+      "summary": "Pakistan plans a first 400 MW auction of rights to sell power across the grid to large users. Bids are expected by January and winners by March.",
+      "why": "Today most users can buy only from their local company. The first deadline was in November, so check the dates with the market operator ISMO.",
+      "sources": [
+       {
+        "name": "Pakistan Times",
+        "date": "2026-12-20",
+        "url": "https://www.pakistantimes.com/pakistan-electricity-tariff-reset-january-15-2027-20409/"
+       },
+       {
+        "name": "Dawn",
+        "date": "2026-09-21",
+        "url": "https://www.dawn.com/news/2031441"
+       }
+      ]
+     },
+     {
+      "tag": "Rules being written",
+      "title": "Home batteries may sell evening power",
+      "summary": "The government is writing rules for homes to send stored solar power to the grid in the evening. An adviser has suggested paying Rs18 to Rs22 per unit.",
+      "why": "That price is only an idea today. Do not count this income when you decide on a battery, but ask if the inverter can support it later.",
+      "sources": [
+       {
+        "name": "Dawn",
+        "date": "2026-11-16",
+        "url": "https://www.dawn.com/news/2044825/battery-boom-amp-grid-cost-dilemma"
+       },
+       {
+        "name": "Digital Pakistan",
+        "date": "2026-09-18",
+        "url": "https://digitalpakistan.pk/pakistan-advances-virtual-grid-amid-battery-revolution/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Jobs",
+      "title": "Engro takes new engineers for one year",
+      "summary": "Engro's trainee programme is for graduates of 2025 or 2026 with a CGPA of at least 2.8. Electrical, mechanical, civil and mining engineers can work at sites such as its Thar power plant.",
+      "why": "The company's page says applications are open, but gives no closing date or pay. Apply only on Engro's own site.",
+      "sources": [
+       {
+        "name": "Engro",
+        "date": "",
+        "url": "https://www.engrocorporation.com/join-us/talent-enablers-2026/"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "How to become a Professional Engineer",
+      "summary": "Graduates first register with the Pakistan Engineering Council. After five years of work and 17 training points, they can take its exam to become a Professional Engineer.",
+      "why": "A Professional Engineer can certify designs. The last exam was set for November 8. We found no date for 2027, so watch the council's own site and start collecting points now.",
+      "sources": [
+       {
+        "name": "ProPakistani",
+        "date": "2026-07-16",
+        "url": "https://propakistani.pk/2026/07/16/pec-announces-professional-engineer-exam-schedule-across-pakistan/"
+       },
+       {
+        "name": "Pakera",
+        "date": "2026-10-19",
+        "url": "https://pakera.pk/pec-engineering-practice-examination-epe-professional-engineer-8-november-2026/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Training",
+      "title": "Free six-month course for solar technicians",
+      "summary": "The national training body NAVTTC lists a free solar technician course. It is in person, for ages 18 to 40, and asks for middle school or Matric.",
+      "why": "Pay data is limited. A 2025 study for Germany's GIZ put full-time solar technician pay at about Rs450,000 a year.",
+      "sources": [
+       {
+        "name": "NAVTTC",
+        "date": "",
+        "url": "https://navttc.gov.pk/courses/solar-pv-technician/"
+       },
+       {
+        "name": "GIZ",
+        "date": "",
+        "url": "https://www.giz.de/sites/default/files/media/document/2025-11/giz-2025-0122-en-pakistan-country-study-skills-development-green-economy-focus-renewable-energy-and.pdf"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "What a certified solar firm needs",
+      "summary": "Solar installers can be certified by the government power board PPIB. The firm needs an engineering council licence with solar code EE-11 or ME-07, and a Rs500,000 bank guarantee.",
+      "why": "If you want to start a firm, plan for these costs. If you are buying solar, ask the installer to show the certificate.",
+      "sources": [
+       {
+        "name": "PPIB",
+        "date": "",
+        "url": "https://ppib.gov.pk/Netmetering/check_list_for_certified_installers.pdf"
+       }
+      ]
+     },
+     {
+      "tag": "Skills",
+      "title": "Experts call for faster AI training",
+      "summary": "Technology experts say Pakistan should speed up AI training to prepare its workers, Business Recorder reports.",
+      "why": "Energy workers can start small. Put your meter or inverter readings in a spreadsheet, draw a graph and look for unusual days.",
+      "sources": [
+       {
+        "name": "Business Recorder",
+        "date": "",
+        "url": "https://www.brecorder.com/news/40452220"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Rooftop solar with batteries",
+    "title": "work out what stored power really costs",
+    "steps": [
+     "Ask the seller for three things in writing: the full price with fitting, the usable size in kWh, and how many full charges the warranty covers.",
+     "Example with made-up prices: a battery costs Rs300,000, holds 8 usable kWh and has a warranty for 6,000 charges. 8 × 6,000 = 48,000 units. 300,000 ÷ 48,000 = Rs6.25 per unit. The solar power you store could earn Rs8.13. If 10% is lost, 8.13 ÷ 0.9 = Rs9.03. Together: 6.25 + 9.03 = Rs15.28 per unit.",
+     "Compare the result with the evening price on your own bill. This is the best case: batteries weaken with age, and you may not use them fully every day. Use a trained electrician, and follow local rules and the maker's manual."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "pakistan",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "Factory power plan still needs approvals",

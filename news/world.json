@@ -2,6 +2,410 @@
  "editions": [
   {
    "place": "world",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:56:02+03:00",
+   "headline": "China wants far more water batteries",
+   "standfirst": "A new national goal would more than double the country's pumped water storage by 2030.",
+   "lead": {
+    "paras": [
+     "China's energy authority set a new goal on 30 December. It wants about 160 GW of pumped water storage by 2030, up from 65.94 GW at the end of 2025. These plants pump water uphill when power is plentiful, and let it run down to make power later.",
+     "New plants should usually run for at least 6 hours, and longer where possible. Building one takes 6 to 8 years, so much depends on work already under way. More than 200 GW is approved or being built, the report says."
+    ],
+    "sources": [
+     {
+      "name": "Sina Tech, from Jiemian",
+      "date": "2027-01-01",
+      "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Oil, one barrel",
+     "value": "$90.33",
+     "change": "last close of 2026",
+     "source": {
+      "name": "Global Oil Shock",
+      "date": "2027-01-01",
+      "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+     }
+    },
+    {
+     "label": "Gas by ship to Asia, per MMBtu",
+     "value": "$21.80",
+     "change": "up $0.90 in a week",
+     "source": {
+      "name": "The Peninsula",
+      "date": "2026-12-27",
+      "url": "https://thepeninsulaqatar.com/pdf/20261226_1798318549-67.pdf"
+     }
+    },
+    {
+     "label": "China's water storage goal for 2030",
+     "value": "160 GW",
+     "change": "was 66 GW in 2025",
+     "source": {
+      "name": "Sina Tech, from Jiemian",
+      "date": "2027-01-01",
+      "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+     }
+    },
+    {
+     "label": "New solar worldwide in 2027",
+     "value": "462 GW",
+     "change": "Rystad forecast, up 4%",
+     "source": {
+      "name": "Rystad Energy",
+      "date": "",
+      "url": "https://www.rystadenergy.com/news/energy-predictions-for-2027"
+     }
+    }
+   ],
+   "chart": {
+    "title": "China aims to more than double water storage",
+    "prefix": "",
+    "suffix": " GW",
+    "note": "Pumped water storage in China. The 2030 figure is a goal and is approximate.",
+    "source": {
+     "name": "Sina Tech, from Jiemian",
+     "date": "2027-01-01",
+     "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+    },
+    "bars": [
+     {
+      "label": "End of 2025",
+      "value": 65.94,
+      "highlight": false
+     },
+     {
+      "label": "Goal for 2030",
+      "value": 160,
+      "highlight": true
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Ukraine",
+      "title": "Ukraine plans more power cuts",
+      "summary": "Grid operator Ukrenergo planned power cuts for 2 January. News agency UNN says they could last 2 to 12 hours, depending on the area.",
+      "why": "Factories also face limits on their power use. Ukrenergo says plans may change during the day, so users must follow local notices.",
+      "sources": [
+       {
+        "name": "UNN",
+        "date": "2027-01-01",
+        "url": "https://unn.ua/en/news/on-january-2-outage-schedules-will-be-in-effect-in-ukraine-how-long-youll-have-to-go-without-electricity"
+       }
+      ]
+     },
+     {
+      "tag": "Italy",
+      "title": "Italy waits longer for Qatari gas",
+      "summary": "QatarEnergy has extended its notice of missed deliveries to Italy's Edison until early May. It covers 13 more gas shipments, Forbes Middle East reports.",
+      "why": "Such a notice means events outside a seller's control stop it from keeping a contract. Buyers must find other gas, which can keep prices high.",
+      "sources": [
+       {
+        "name": "Forbes Middle East",
+        "date": "",
+        "url": "https://www.forbesmiddleeast.com/industry/energy/qatarenergy-extends-lng-supply-disruption-to-italys-edison-until-may-2027"
+       },
+       {
+        "name": "LNG Prime",
+        "date": "2026-12-21",
+        "url": "https://lngprime.com/middle-east/edison-says-qatarenergy-extends-force-majeure-until-early-may-2027/201903/"
+       }
+      ]
+     },
+     {
+      "tag": "US",
+      "title": "US homes face higher power prices",
+      "summary": "US government forecasters expect home electricity prices to rise another 2.8% in 2027. Fortune counts a rise of 45.5% from October 2019 to October 2026.",
+      "why": "Data centres are part of the debate about who should pay. Some power companies now charge them separate rates.",
+      "sources": [
+       {
+        "name": "Fortune",
+        "date": "2027-01-01",
+        "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays"
+       }
+      ]
+     },
+     {
+      "tag": "Oil",
+      "title": "Oil may get cheaper, one forecaster says",
+      "summary": "Research firm Rystad Energy expects Brent oil to ease toward $80 a barrel. It says the price could reach the low $70s by the end of 2027.",
+      "why": "This is a forecast, and it assumes shipping through the Strait of Hormuz slowly returns to normal. Oil ended 2026 near $90 after reports of possible new US strikes on Iran.",
+      "sources": [
+       {
+        "name": "Rystad Energy",
+        "date": "",
+        "url": "https://www.rystadenergy.com/news/energy-predictions-for-2027"
+       },
+       {
+        "name": "Global Oil Shock",
+        "date": "2027-01-01",
+        "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Türkiye",
+      "title": "Türkiye's first nuclear plant nears start",
+      "summary": "Start-up work began on 28 December at the first Akkuyu reactor. Fuel is not in the reactor yet. Builder Rosatom expects first power in late March or early April 2027.",
+      "why": "All four planned reactors could meet about 10% of the country's power needs. Earlier start dates were missed, so this one could also move.",
+      "sources": [
+       {
+        "name": "Turkish Minute",
+        "date": "2026-12-28",
+        "url": "https://www.turkishminute.com/2026/12/28/russia-begins-startup-of-turkeys-first-nuclear-power-plant-pushes-back-electricity-generation-target-report/"
+       },
+       {
+        "name": "Türkiye Today",
+        "date": "2026-12-28",
+        "url": "https://www.turkiyetoday.com/business/rosatom-starts-fuel-loading-at-turkiyes-akkuyu-plant-eyes-spring-startup-3235420"
+       }
+      ]
+     },
+     {
+      "tag": "Uzbekistan",
+      "title": "Uzbek wind farm adds big batteries",
+      "summary": "A 200 MW wind farm with 100 MWh of batteries was almost ready in November. By then 25 of its 26 turbines were sending power to the grid.",
+      "why": "The battery tests were due to end in November, but we could not confirm this. The project director said up to 800 people worked on construction.",
+      "sources": [
+       {
+        "name": "Euronews",
+        "date": "2026-11-10",
+        "url": "https://www.euronews.com/2026/11/10/central-asias-first-wind-farm-with-large-scale-batteries-nears-completion-in-uzbekistan"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "South Africa",
+      "title": "South Africa agrees seven power projects",
+      "summary": "The main contracts are agreed for five solar plants and two battery projects. Together they are 1,240 MW, and 1,040 MW of that is solar.",
+      "why": "The battery projects now move to building work. The solar plants are expected to start by February 2029.",
+      "sources": [
+       {
+        "name": "TaiyangNews",
+        "date": "2026-12-18",
+        "url": "https://taiyangnews.info/markets/south-africa-closes-124-gw-solar-storage-projects"
+       },
+       {
+        "name": "Channel Africa",
+        "date": "2026-12-10",
+        "url": "https://www.channelafrica.co.za/channelafrica/news/sa-closes-1-2-billion-renewable-energy-battery-projects/"
+       }
+      ]
+     },
+     {
+      "tag": "Australia",
+      "title": "Huge Queensland wind farm is approved",
+      "summary": "Australia's government approved the 1.4 GW Bungaban wind farm in September. Its developer hopes to start building in 2027.",
+      "why": "It still needed approval for an 80 km power line at that time. A good wind site is of little use without a grid connection.",
+      "sources": [
+       {
+        "name": "Renew Economy",
+        "date": "2026-09-25",
+        "url": "https://reneweconomy.com.au/australias-biggest-wind-project-aims-for-2027-construction-start-after-federal-green-tick/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "ai": [
+     {
+      "tag": "US",
+      "title": "Amazon may use power from nuclear plant",
+      "summary": "Texas regulators approved a plan for Amazon data centres beside the Comanche Peak nuclear plant. The plant would supply up to 1.2 GW by the end of 2031.",
+      "why": "The approval has conditions. Amazon must cut its use within 30 minutes when the grid operator asks.",
+      "sources": [
+       {
+        "name": "Utility Dive",
+        "date": "2026-12-22",
+        "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/"
+       }
+      ]
+     },
+     {
+      "tag": "AI at work",
+      "title": "More energy companies now use AI",
+      "summary": "Two-thirds of energy companies in an IEA survey now use AI. A year earlier it was less than half.",
+      "why": "The IEA says AI can do about a quarter of energy workers' tasks today. Physical skills are harder to replace, and people must still check AI results.",
+      "sources": [
+       {
+        "name": "International Energy Agency",
+        "date": "2026-12-15",
+        "url": "https://www.iea.org/reports/world-energy-employment-2026/executive-summary"
+       },
+       {
+        "name": "Euronews",
+        "date": "2026-12-15",
+        "url": "https://www.euronews.com/2026/12/15/this-sector-is-short-of-workers-and-households-could-pay-the-price"
+       }
+      ]
+     },
+     {
+      "tag": "Malaysia",
+      "title": "New grid station for Johor data centre",
+      "summary": "Malaysia's power company TNB gave MN Holdings a RM77.33 million contract. It will build a 275-kilovolt switching station, which passes grid power to the K2 Sedenak Data Centre in Johor.",
+      "why": "The work should take 540 days from its start. Data centres create work for high-voltage engineers, not only computer staff.",
+      "sources": [
+       {
+        "name": "The Star",
+        "date": "2026-12-28",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/28/mn-holdings-bags-rm773mil-power-supply-contract-from-tnb"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Factory planned for 2027",
+      "title": "Japan plans solar film for weak roofs",
+      "summary": "Sekisui and the TEPCO power group will promote light, bendable solar film made with a material called perovskite. They will start with metal roofs. Large-scale production is planned for fiscal 2027.",
+      "why": "The film could suit roofs too weak for heavy glass panels. Before you buy, ask for proof of its life in humid weather.",
+      "sources": [
+       {
+        "name": "Perovskite-Info",
+        "date": "2026-12-01",
+        "url": "https://www.perovskite-info.com/sekisui-solar-film-and-tepco-group-sign-pact-roll-out-film-perovskite-solar"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Starting now",
+      "title": "Power from hot rock deep underground",
+      "summary": "Fervo opens cracks in deep hot rock and pumps water through them to collect heat. Its first three units in Utah, US, about 100 MW in total, now work.",
+      "why": "The first units cost about $7,000 per kW, and the company wants to cut this. Small earthquakes were recorded there, so the ground must be watched closely.",
+      "sources": [
+       {
+        "name": "Fervo Energy",
+        "date": "2026-12-28",
+        "url": "https://fervoenergy.com/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule/"
+       },
+       {
+        "name": "POWER Magazine",
+        "date": "2026-12-01",
+        "url": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/"
+       }
+      ]
+     },
+     {
+      "tag": "Planned for 2028",
+      "title": "An iron battery that runs for days",
+      "summary": "Dutch firm Ore Energy signed a deal to supply iron-air batteries to energy company Budget Thuis. The first 400 MWh are planned for 2028.",
+      "why": "They could cover days with little wind. But they are larger and waste more energy than lithium batteries, and need new factories.",
+      "sources": [
+       {
+        "name": "Electrek",
+        "date": "2026-08-04",
+        "url": "https://electrek.co/2026/08/04/europe-is-betting-big-on-a-battery-that-runs-for-four-days/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Australia",
+      "title": "Electricians lead the trades for new jobs",
+      "summary": "Australia may add about 16,700 electrician jobs by 2031, more than any other trade. Typical full-time pay is A$2,191 a week.",
+      "why": "The figures use government data, but a training company published them. Data centres, batteries and rooftop solar all need licensed electricians.",
+      "sources": [
+       {
+        "name": "National Courses, in pv magazine",
+        "date": "2026-12-23",
+        "url": "http://www.pv-magazine-australia.com/press-releases/electricians-set-to-add-44-more-jobs-than-any-other-trade-by-2031/"
+       }
+      ]
+     },
+     {
+      "tag": "Vietnam",
+      "title": "Vietnam must train nuclear plant teams",
+      "summary": "Two planned plants, Ninh Thuan 1 and 2, need about 1,920 and 1,980 staff by 2033 and 2035. Trainers are few. One state institute has about 10 nuclear power experts who can teach.",
+      "why": "Electrical and mechanical students can ask universities now about nuclear courses and study abroad under state programmes.",
+      "sources": [
+       {
+        "name": "VietnamPlus",
+        "date": "2026-10-03",
+        "url": "https://en.vietnamplus.vn/intl-cooperation-helps-address-nuclear-power-workforce-shortages-post352965.vnp"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Japan",
+      "title": "What energy engineers earn in Japan",
+      "summary": "Recruiter Robert Walters lists 7 to 12 million yen a year for engineers who test and start up energy plants. It says jobs are growing in battery storage and data centres.",
+      "why": "These are one recruiter's 2026 figures, so they may not show every employer. It says holders of the second-class chief electrical engineer licence are in demand.",
+      "sources": [
+       {
+        "name": "Robert Walters Japan",
+        "date": "",
+        "url": "https://www.robertwalters.co.jp/content/dam/robert-walters-redesign/country/japan/files/others/RWJ-SS2026-English.pdf"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "Germany raises its Blue Card pay level",
+      "summary": "The EU Blue Card lets skilled people from outside the EU work there. In Germany it needs €53,100 a year from January 2027, or €48,108.60 for shortage jobs such as engineering.",
+      "why": "Germany had 14,670 open jobs in energy and electrical engineering in the third quarter. Some engineering jobs also need a licence, so check the official site first.",
+      "sources": [
+       {
+        "name": "Make it in Germany",
+        "date": "",
+        "url": "https://www.make-it-in-germany.com/en/visa-recognition/skilled-immigration-act"
+       },
+       {
+        "name": "Jobbatical",
+        "date": "2026-12-10",
+        "url": "https://www.jobbatical.com/blog/germany-latest-eu-blue-card-salaries-updated"
+       },
+       {
+        "name": "VDI",
+        "date": "2026-10-26",
+        "url": "https://www.vdi.de/news/detail/ingenieurmangel-trotz-rekordarbeitslosigkeit-der-arbeitsmarkt-ist-im-umbruch"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Wind needs 111,000 more technicians",
+      "summary": "Wind power will need about 682,000 technicians by 2030, two industry groups say. That is about 111,000 more than in 2026.",
+      "why": "China needs about half of the extra people. Demand is also rising in Europe, India, the Philippines and the UK, so look at wind firms there.",
+      "sources": [
+       {
+        "name": "Global Wind Energy Council",
+        "date": "",
+        "url": "https://www.gwec.net/reports/global-wind-workforce-outlook/2026"
+       },
+       {
+        "name": "Balkan Green Energy News",
+        "date": "2026-12-09",
+        "url": "https://balkangreenenergynews.com/wind-industry-needs-111000-more-technicians-by-2030/"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Battery system design",
+    "title": "find the real cost of stored power",
+    "steps": [
+     "Collect three figures from the offer and the warranty: the full installed price, the energy you can really use, and the number of full charges promised. A cheap battery with a short life can cost more in the end.",
+     "Example with made-up prices: a battery costs $3,000, gives 10 kWh and promises 6,000 charges. Allow for ageing with an average of 80%. 10 × 0.8 × 6,000 = 48,000 kWh. Then 3,000 ÷ 48,000 = about $0.06 for each stored kWh.",
+     "Add the cost of charging, including lost energy. At $0.10 per kWh and 10% loss, charging costs 0.10 ÷ 0.9 = about $0.11. So each used kWh costs about 0.06 + 0.11 = $0.17. Compare this with your evening price, and check the warranty's limits on heat and use."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "world",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "Oil ends 2026 with a big jump",

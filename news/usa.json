@@ -2,6 +2,382 @@
  "editions": [
   {
    "place": "usa",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:56:02+03:00",
+   "headline": "Who should pay for data centre power?",
+   "standfirst": "Home power prices keep rising, and states are writing new rules for the biggest users.",
+   "lead": {
+    "paras": [
+     "Average home electricity prices rose 45.5% from October 2019 to October 2026, by Fortune's count of government data. The US Energy Information Administration (EIA) expects another 2.8% in 2027.",
+     "Experts disagree on how much of this comes from data centres. One says they push up prices where the grid is short of supply. Another says it is too early to know if special rates for data centres will protect homes."
+    ],
+    "sources": [
+     {
+      "name": "Fortune",
+      "date": "2027-01-01",
+      "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Home electricity, average per kWh",
+     "value": "18.64¢",
+     "change": "October, up 3.8% in a year",
+     "source": {
+      "name": "Yahoo News",
+      "date": "2026-12-29",
+      "url": "https://www.yahoo.com/news/us/articles/map-shows-states-where-electricity-101747914.html"
+     }
+    },
+    {
+     "label": "Home power price rise expected in 2027",
+     "value": "+2.8%",
+     "change": "EIA forecast",
+     "source": {
+      "name": "Fortune",
+      "date": "2027-01-01",
+      "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays"
+     }
+    },
+    {
+     "label": "US crude in storage, million barrels",
+     "value": "428.3",
+     "change": "up 4.96 in a week",
+     "source": {
+      "name": "Global Oil Shock",
+      "date": "2027-01-01",
+      "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+     }
+    },
+    {
+     "label": "Large grid batteries running",
+     "value": "55.7 GW",
+     "change": "up 18.2 GW in a year",
+     "source": {
+      "name": "GCN",
+      "date": "2026-12-27",
+      "url": "https://gcn.com/eia-data-show-record-gigawatts-batteries/24298"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Data centres use far more power",
+    "prefix": "",
+    "suffix": " TWh",
+    "note": "Electricity used by US data centres in a year, from a 2024 Berkeley Lab report. 1 TWh is one billion kWh.",
+    "source": {
+     "name": "Berkeley Lab, via Fortune",
+     "date": "2027-01-01",
+     "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays"
+    },
+    "bars": [
+     {
+      "label": "2018",
+      "value": 76,
+      "highlight": false
+     },
+     {
+      "label": "2023",
+      "value": 176,
+      "highlight": true
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Ohio",
+      "title": "New data centre rates start in Ohio",
+      "summary": "Special power rates for data centres took effect at FirstEnergy and AES Ohio on January 1. At another Ohio company, data centres must pay for at least 85% of their recent highest demand.",
+      "why": "Such rules aim to stop other customers paying for lines that data centres leave unused. Ask your own state regulator if it has a similar rule.",
+      "sources": [
+       {
+        "name": "Fortune",
+        "date": "2027-01-01",
+        "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays"
+       }
+      ]
+     },
+     {
+      "tag": "Indiana",
+      "title": "Amazon deal may return money to customers",
+      "summary": "Customers of Indiana power company NIPSCO should get about $1.35 billion back over 15 years. That comes from its contract with Amazon, a state order said in November.",
+      "why": "Amazon says it pays all electricity costs of its Indiana data centres. The $1.35 billion is an expected figure, not money already paid.",
+      "sources": [
+       {
+        "name": "Fortune",
+        "date": "2027-01-01",
+        "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays"
+       }
+      ]
+     },
+     {
+      "tag": "Oil",
+      "title": "US oil growth may stay slow",
+      "summary": "Rystad Energy expects US shale oil output to grow only about 1% to 2% in 2027. Shale oil comes from cracking hard rock deep underground.",
+      "why": "Slow growth can mean fewer new drilling jobs. In the latest weekly count, crude stocks rose unexpectedly.",
+      "sources": [
+       {
+        "name": "Rystad Energy",
+        "date": "",
+        "url": "https://www.rystadenergy.com/news/energy-predictions-for-2027"
+       },
+       {
+        "name": "Global Oil Shock",
+        "date": "2027-01-01",
+        "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Approved",
+      "title": "Texas approves nuclear power for Amazon",
+      "summary": "Texas approved a plan on December 11 for Amazon data centres beside the Comanche Peak nuclear plant. They may take up to 1.2 GW, half of the plant's power.",
+      "why": "Amazon must cut its use within 30 minutes when the grid operator asks. Its use is expected to start at 100 MW at the end of 2027.",
+      "sources": [
+       {
+        "name": "Utility Dive",
+        "date": "2026-12-22",
+        "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/"
+       }
+      ]
+     },
+     {
+      "tag": "Now running",
+      "title": "Utah's deep-heat power plant grows",
+      "summary": "Fervo started two more units at Cape Station on December 23. That completes the first stage of about 100 MW. The plant makes power from hot rock deep underground.",
+      "why": "Another 400 MW is under construction for 2028. This work needs drilling skills, so oil and gas workers may find a place here.",
+      "sources": [
+       {
+        "name": "Fervo Energy",
+        "date": "2026-12-28",
+        "url": "https://fervoenergy.com/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule/"
+       },
+       {
+        "name": "POWER",
+        "date": "2026-12-17",
+        "url": "https://www.powermag.com/doe-offers-fervo-4-8b-in-conditional-financing-for-1-gw-of-enhanced-geothermal-expansion/"
+       }
+      ]
+     },
+     {
+      "tag": "Opening soon",
+      "title": "California solar farm adds big battery",
+      "summary": "Octopus Energy's fund has invested in a 67 MW solar farm in California with 200 MWh of batteries. The company says it will start soon.",
+      "why": "At 67 MW, full batteries could run for about three hours. That helps move midday solar power into the evening.",
+      "sources": [
+       {
+        "name": "Renewable Energy Magazine",
+        "date": "2026-12-16",
+        "url": "https://www.renewableenergymagazine.com/pv_solar/octopus-energy-generation-supports-us-solar-farm-20261216"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Power demand",
+      "title": "Many more data centres are coming",
+      "summary": "Rystad Energy expects over 30 GW of new US data centre capacity in 2027. It says nearly 95% of this is already being built.",
+      "why": "This is one firm's forecast. Finished buildings still need a grid connection, so some may have to wait for power.",
+      "sources": [
+       {
+        "name": "Rystad Energy",
+        "date": "",
+        "url": "https://www.rystadenergy.com/news/energy-predictions-for-2027"
+       }
+      ]
+     },
+     {
+      "tag": "Rules",
+      "title": "Grid watchdog wants a data centre pause",
+      "summary": "The watchdog for the biggest US grid called in December for a halt to new data centre connections.",
+      "why": "This is a request, not a rule. But anyone planning a site there should prepare for delays.",
+      "sources": [
+       {
+        "name": "Energy Connects",
+        "date": "",
+        "url": "https://www.energyconnects.com/news/utilities/2026/december/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups/"
+       }
+      ]
+     },
+     {
+      "tag": "Tests from March",
+      "title": "Data centre that can slow down",
+      "summary": "A 96 MW centre in Virginia will slow some AI work when the grid is under stress. The goal is to cut its power use by about 20%.",
+      "why": "If tests work, such centres could connect with fewer new power lines. There are no results from this site yet.",
+      "sources": [
+       {
+        "name": "IEEE Spectrum",
+        "date": "2026-12-09",
+        "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Being studied",
+      "title": "Small reactors considered in Pennsylvania",
+      "summary": "Vistra and X-energy are studying up to 12 small reactors at the Beaver Valley nuclear plant. Together they would add 960 MW, with money from Amazon.",
+      "why": "No final decision or date has been announced. Studies of the site and the environment come first, then a request for a building permit.",
+      "sources": [
+       {
+        "name": "Utility Dive",
+        "date": "2026-12-23",
+        "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
+       }
+      ]
+     },
+     {
+      "tag": "Planned for early 2027",
+      "title": "Sodium battery factory in Sacramento",
+      "summary": "Peak Energy plans to start making sodium grid batteries in California in early 2027. The factory is designed for up to 4 GWh a year.",
+      "why": "The company says they need no active cooling. That could cut costs in hot states, but wait for independent results.",
+      "sources": [
+       {
+        "name": "Peak Energy",
+        "date": "2026-07-08",
+        "url": "https://peakenergy.com/news/latest/gigafactory-announcement"
+       },
+       {
+        "name": "ElectVehicles",
+        "date": "2026-12-22",
+        "url": "https://www.electvehicles.com/2026/12/peak-energy-sodium-ion-battery-plant-sacramento.html"
+       }
+      ]
+     },
+     {
+      "tag": "First units by 2028",
+      "title": "Iron batteries that last for days",
+      "summary": "Google and Xcel Energy intend to add 300 MW of iron-air batteries to the Upper Midwest grid. The maker, Form Energy, says they can run for up to 100 hours.",
+      "why": "Most grid batteries run for only a few hours. Longer storage could help in a cold week with little wind or sun.",
+      "sources": [
+       {
+        "name": "Utility Dive",
+        "date": "2026-03-04",
+        "url": "https://www.utilitydive.com/news/worlds-largest-grid-battery-part-of-google-xcel-energy-agreement/813793/"
+       },
+       {
+        "name": "TechCrunch",
+        "date": "2026-12-28",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter"
+       }
+      ]
+     }
+    ],
+    "career": [
+     {
+      "tag": "Training",
+      "title": "National lab internships close January 6",
+      "summary": "The Energy Department's paid summer internships last 10 weeks at national laboratories. The listed deadline is January 6, 2027, at 5:00 pm US Eastern time.",
+      "why": "It is for undergraduates and recent graduates. You must be a US citizen or permanent resident, with a grade average of at least 3.0.",
+      "sources": [
+       {
+        "name": "US Department of Energy",
+        "date": "",
+        "url": "https://science.osti.gov/wdts/suli/How-to-Apply"
+       },
+       {
+        "name": "Who can apply",
+        "date": "",
+        "url": "https://science.osti.gov/wdts/suli/Eligibility"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Data centre building keeps growing fast",
+      "summary": "Private spending on building US data centres rose 54.9% in the first 10 months of 2026. Fortune worked this out from Census data.",
+      "why": "This money pays for power, cooling and backup systems as well as buildings. Electricians and cooling technicians can look at the builders' job pages too.",
+      "sources": [
+       {
+        "name": "Fortune",
+        "date": "2027-01-01",
+        "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays"
+       }
+      ]
+     },
+     {
+      "tag": "Pay",
+      "title": "What US energy jobs pay",
+      "summary": "Half of US electrical engineers earned more than $120,630 a year in May 2025. For electricians, the middle figure was $63,190.",
+      "why": "Solar installers earned less, $53,140. But official forecasts show their jobs growing 37% from 2025 to 2035.",
+      "sources": [
+       {
+        "name": "BLS: electrical engineers",
+        "date": "2026-10-29",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+       },
+       {
+        "name": "BLS: electricians",
+        "date": "2026-11-30",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+       },
+       {
+        "name": "BLS: solar installers",
+        "date": "2026-08-27",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/solar-photovoltaic-installers.htm"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Training",
+      "title": "Earn while you learn electrical work",
+      "summary": "Apprentice electricians get wages while they train. The programme run by the IBEW union and employers takes five years for building electricians.",
+      "why": "Power-line workers train for three and a half years. Practise basic algebra before the entry test. Most states also require an electrician's licence.",
+      "sources": [
+       {
+        "name": "electrical training ALLIANCE",
+        "date": "",
+        "url": "https://www.electricaltrainingalliance.org/SamplePage/Applicants"
+       },
+       {
+        "name": "BLS: electricians",
+        "date": "2026-11-30",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Certificates",
+      "title": "The licence that lets engineers sign",
+      "summary": "A Professional Engineer licence lets you approve designs and serve the public directly. The power exam has 80 questions and costs $400.",
+      "why": "Each state gives its own licence. Most ask for an engineering degree, a first exam, some years of work and then this exam. Entry-level jobs do not need it.",
+      "sources": [
+       {
+        "name": "NCEES",
+        "date": "",
+        "url": "https://ncees.org/exams/pe-exam/electrical-and-computer/"
+       },
+       {
+        "name": "BLS: electrical engineers",
+        "date": "2026-10-29",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+       }
+      ],
+      "background": true
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Connecting to the grid",
+    "title": "check the voltage where you connect",
+    "steps": [
+     "Power flowing into a long line lifts the voltage at your end. Ask the grid company for the line voltage, the resistance back to its substation, and the voltage rise it allows.",
+     "Make a first estimate: power × resistance ÷ voltage. Example: 5 MW into a 12,470 V line with 0.8 ohms. 5,000,000 × 0.8 ÷ 12,470 = about 321 V. Then 321 ÷ 12,470 = about 2.6%.",
+     "If the rise is too high, ask about inverter settings that hold the voltage down, a thicker line or a stronger connection point. This quick check does not replace the grid company's study. Follow its rules and the maker's manual."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "usa",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "Xcel signs a giant AI power deal",

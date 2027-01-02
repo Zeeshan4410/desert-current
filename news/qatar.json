@@ -2,6 +2,412 @@
  "editions": [
   {
    "place": "qatar",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:55:54+03:00",
+   "headline": "Gas buyers still wait for Qatar",
+   "standfirst": "India's gas importer has no news yet about January cargoes, but some Qatari gas is still on its way to other buyers.",
+   "lead": {
+    "paras": [
+     "India's Petronet says QatarEnergy has not told it about gas cargoes from January. The last notice it received covered loadings until 31 December 2026. Such a notice, called force majeure, lets a seller miss deliveries because of events it cannot control.",
+     "Italy's Edison has a new notice that runs until early May. Still, some gas is moving. In December, Edison said it expected one Qatari cargo in early January. Pakistan has five on its January schedule."
+    ],
+    "sources": [
+     {
+      "name": "Business Line, on TradingView",
+      "date": "",
+      "url": "https://www.tradingview.com/news/moodys:849b4e44f31e6:0-no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/"
+     },
+     {
+      "name": "LNG Prime",
+      "date": "2026-12-21",
+      "url": "https://lngprime.com/middle-east/edison-says-qatarenergy-extends-force-majeure-until-early-may-2027/201903/"
+     },
+     {
+      "name": "Egypt Oil & Gas",
+      "date": "2026-12-17",
+      "url": "https://egyptoil-gas.com/news/qatarenergy-to-deliver-lng-cargo-to-italys-edison-in-january/"
+     },
+     {
+      "name": "Profit",
+      "date": "2026-12-29",
+      "url": "https://profit.pakistantoday.com.pk/2026/12/29/pakistan-to-receive-fourth-qatari-lng-cargo-in-december-six-more-shipments-scheduled-for-january"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Edison cargoes hit, January to April",
+     "value": "13",
+     "change": "about 1.5 billion cubic metres",
+     "source": {
+      "name": "Forbes Middle East",
+      "date": "",
+      "url": "https://www.forbesmiddleeast.com/industry/energy/qatarenergy-extends-lng-supply-disruption-to-italys-edison-until-may-2027"
+     }
+    },
+    {
+     "label": "Qatari gas cargoes for Pakistan, January",
+     "value": "5",
+     "change": "scheduled, not yet delivered",
+     "source": {
+      "name": "Profit",
+      "date": "2026-12-29",
+      "url": "https://profit.pakistantoday.com.pk/2026/12/29/pakistan-to-receive-fourth-qatari-lng-cargo-in-december-six-more-shipments-scheduled-for-january"
+     }
+    },
+    {
+     "label": "Premium petrol, one litre",
+     "value": "QAR 2.00",
+     "change": "January, down QAR 0.05",
+     "source": {
+      "name": "Gulf Times",
+      "date": "2026-12-31",
+      "url": "https://www.gulf-times.com/article/741224/qatar/qatarenergy-announces-fuel-prices-for-2027"
+     }
+    },
+    {
+     "label": "Brent oil, one barrel",
+     "value": "$90.33",
+     "change": "last close of 2026",
+     "source": {
+      "name": "Global Oil Shock",
+      "date": "2027-01-01",
+      "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Qatar loaded far less gas in October",
+    "prefix": "",
+    "suffix": " million tonnes",
+    "note": "Liquid gas loaded onto ships in 2026, by the data firm Kpler's count. The conflict stopped production in March.",
+    "source": {
+     "name": "gasworld",
+     "date": "",
+     "url": "https://www.gasworld.com/story/qatar-pushes-north-field-east-lng-start-up-to-mid-2027/2265789.article/"
+    },
+    "bars": [
+     {
+      "label": "February",
+      "value": 6.2,
+      "highlight": false
+     },
+     {
+      "label": "October",
+      "value": 2.7,
+      "highlight": true
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Gas ships",
+      "title": "Pakistan expects five Qatari gas cargoes",
+      "summary": "Pakistan's January schedule has five gas cargoes from Qatar and one from Italy's ENI, Profit reports. The next Qatari ship, Borno, is due on 5 January.",
+      "why": "Pakistan needs 11 cargoes for the month, so it will still be short. Each Qatari ship must first pass safely through the Strait of Hormuz.",
+      "sources": [
+       {
+        "name": "Profit",
+        "date": "2026-12-29",
+        "url": "https://profit.pakistantoday.com.pk/2026/12/29/pakistan-to-receive-fourth-qatari-lng-cargo-in-december-six-more-shipments-scheduled-for-january"
+       }
+      ]
+     },
+     {
+      "tag": "Gas",
+      "title": "Qatar buys more gas from America",
+      "summary": "QatarEnergy has bought about 7 million tonnes of liquid gas from US producers, gasworld reported in December. It expects to buy 7 to 10 million tonnes more.",
+      "why": "US gas does not have to pass through Hormuz. Trading and shipping skills matter more when a seller also buys from others.",
+      "sources": [
+       {
+        "name": "gasworld",
+        "date": "",
+        "url": "https://www.gasworld.com/story/qatar-pushes-north-field-east-lng-start-up-to-mid-2027/2265789.article/"
+       }
+      ]
+     },
+     {
+      "tag": "Oil",
+      "title": "Oil may get cheaper during 2027",
+      "summary": "The research firm Rystad Energy expects Brent oil to ease towards $80 a barrel in 2027. It says a price in the low $70s is possible by the end of the year.",
+      "why": "This is one company's forecast, not a fact. A new attack in the Gulf could change it quickly.",
+      "sources": [
+       {
+        "name": "Rystad Energy",
+        "date": "",
+        "url": "https://www.rystadenergy.com/news/energy-predictions-for-2027"
+       }
+      ]
+     },
+     {
+      "tag": "Home solar",
+      "title": "No new Kahramaa solar offer yet",
+      "summary": "Our latest search found no new Kahramaa rule or offer for rooftop solar. The last credit we saw was QAR 0.237 for each spare kWh.",
+      "why": "Ask the contractor to write down the expected power for a year. Dust and heat lower it, so the offer should say by how much.",
+      "sources": [
+       {
+        "name": "Kahramaa, BeSolar page",
+        "date": "",
+        "url": "https://www.km.qa/RenewableEnergy/Pages/Besolar.aspx"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Repairs",
+      "title": "Two gas units need years of repair",
+      "summary": "QatarEnergy's chief, Saad Al-Kaabi, says repairs to gas units 4 and 6 will take three years. He expects their output back in mid to late 2029.",
+      "why": "The two units made 17% of production. Repairs this long usually need welders, pipe fitters and control engineers.",
+      "sources": [
+       {
+        "name": "gasworld",
+        "date": "",
+        "url": "https://www.gasworld.com/story/qatar-pushes-north-field-east-lng-start-up-to-mid-2027/2265789.article/"
+       }
+      ]
+     },
+     {
+      "tag": "Delayed",
+      "title": "Work on two gas projects is delayed",
+      "summary": "Building work on North Field South and North Field West has been put off, gasworld reports. Shipping problems have kept key equipment out of Qatar.",
+      "why": "With all its parts, the North Field plan would lift yearly capacity from 77 to 142 million tonnes. Jobs on these two parts will also come later.",
+      "sources": [
+       {
+        "name": "gasworld",
+        "date": "",
+        "url": "https://www.gasworld.com/story/qatar-pushes-north-field-east-lng-start-up-to-mid-2027/2265789.article/"
+       }
+      ]
+     },
+     {
+      "tag": "Signed",
+      "title": "Qatar firm wins AI centre contract",
+      "summary": "Elegancia C&I won a contract worth over QAR 500 million in September. It will build a MEEZA data centre made for AI work.",
+      "why": "Data centres need strong power supply, backup and cooling. Electrical and cooling staff can look at the builder's jobs as well as the owner's.",
+      "sources": [
+       {
+        "name": "The Peninsula",
+        "date": "2026-09-24",
+        "url": "https://thepeninsulaqatar.com/article/24/09/2026/estithmar-holding-qpsc-announces-elegancia-ci-awarded-contract-exceeding-qr500-mln-to-construct-ai-ready-meeza-data-center"
+       },
+       {
+        "name": "Qatar Tribune",
+        "date": "",
+        "url": "https://www.qatar-tribune.com/article/256089/business/elegancia-ci-wins-over-qr500-million-contract-to-build-meeza-data-centre"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Being built",
+      "title": "Two gas power plants are coming",
+      "summary": "A 511 MW plant at Ras Abu Fontas is due to start testing in early 2027. The larger Facility E, at 2.4 GW, should begin in stages from 2028.",
+      "why": "The smaller plant is for hours when demand is highest. Qatar's highest demand grew from 8,600 MW in 2020 to 10,220 MW in 2024.",
+      "sources": [
+       {
+        "name": "Oxford Business Group",
+        "date": "2026-07-29",
+        "url": "https://oxfordbusinessgroup.com/reports/qatar/2026-report/energy-utilities/natural-resilience-qatars-enduring-importance-in-global-energy-markets-helps-drive-investment-in-power-water-and-sustainability-projects-overview/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Data centres",
+      "title": "Cloud giant rents Qatar data centre",
+      "summary": "In December, MEEZA signed a data centre lease worth QAR 444 million. The customer is a large global cloud company.",
+      "why": "A signed customer makes it easier to plan power and cooling. It also points to steady work for operating staff.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "",
+        "url": "https://www.saudigulfprojects.com/2026/12/meeza-qar-444-million-122-million-data-centre-lease-global-hyperscaler-qatar/"
+       }
+      ]
+     },
+     {
+      "tag": "Oil and gas",
+      "title": "AI will help Qatar's drilling teams",
+      "summary": "Jaidah Energy won a five-year contract that starts in January 2027. Its AI will look for early signs of drilling problems on land and at sea.",
+      "why": "Engineers will still check the results, and people will make the decisions. Drilling knowledge plus data skills is a useful mix.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-29",
+        "url": "https://www.saudigulfprojects.com/2026/12/jaidah-energy-five-year-ai-real-time-drilling-optimization-contract-qatari-riyal/"
+       },
+       {
+        "name": "Trade Arabia",
+        "date": "2026-12-30",
+        "url": "https://tradearabia.com/News/491973/Jaidah-Energy-lands-five-year-AI-drilling-optimisation-contract-in-Qatar"
+       }
+      ]
+     },
+     {
+      "tag": "Data centres",
+      "title": "Syntys starts a 20 MW centre",
+      "summary": "Syntys began building a data centre for heavy AI work in Qatar on 12 November. It gave no finish date.",
+      "why": "The company is using a site that already has power and fibre links. It says this helps it add space faster.",
+      "sources": [
+       {
+        "name": "Syntys, on Yahoo Finance",
+        "date": "2026-11-12",
+        "url": "https://ca.finance.yahoo.com/news/syntys-breaks-ground-20mw-data-121100202.html"
+       },
+       {
+        "name": "Data Centre Magazine",
+        "date": "2026-11-13",
+        "url": "https://datacentremagazine.com/news/how-syntyss-20mw-data-centre-in-qatar-targets-ai-workloads"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "tag": "Expected by mid-2027",
+      "title": "Qatar's next gas unit needs more time",
+      "summary": "QatarEnergy expects the first North Field East unit to start producing by mid-2027. It plans to add three more units later in the year.",
+      "why": "The earlier target was the first three months of 2027. Starting a new unit takes many tests, so operators are trained well before the first gas.",
+      "sources": [
+       {
+        "name": "gasworld",
+        "date": "",
+        "url": "https://www.gasworld.com/story/qatar-pushes-north-field-east-lng-start-up-to-mid-2027/2265789.article/"
+       }
+      ]
+     },
+     {
+      "tag": "Field tests",
+      "title": "Solar tube handles Doha's dust well",
+      "summary": "Hamad Bin Khalifa University tested five pole designs in Doha for a year. If never cleaned, tilted panels need about 16% extra panel power; a standing tube needs under 1%.",
+      "why": "The tube also uses little ground, but even when clean it needs about 2.7 times as much panel power as the best design. It may suit places that are hard to clean.",
+      "sources": [
+       {
+        "name": "Solarbytes",
+        "date": "2026-12-21",
+        "url": "https://now.solar/2026/12/21/qatar-researchers-test-a-footprint-based-metric-for-pole-mounted-pv-solarbytes/"
+       },
+       {
+        "name": "pv magazine, on Now.Solar",
+        "date": "2026-11-02",
+        "url": "https://now.solar/2026/11/02/the-impact-of-dust-and-shading-on-pole-mounted-pv-pv-magazine-global/"
+       }
+      ]
+     },
+     {
+      "tag": "Early stage",
+      "title": "Qatar prepares a large grid battery",
+      "summary": "In January 2026, Kahramaa asked for offers from advisers on its first major grid battery project. The report gave no battery size or start date.",
+      "why": "We found no report that building has begun. Kahramaa also held a contest in 2026 for ways to reuse old electric car batteries.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-01-21",
+        "url": "https://www.saudigulfprojects.com/2026/01/qatar-invite-bids-for-consultancy-services-of-first-major-battery-energy-storage-system-bess-project/"
+       },
+       {
+        "name": "Qatar Open Innovation",
+        "date": "",
+        "url": "https://qoi.qrdi.org.qa/en/challenges/revive-and-recharge-the-second-life-ev-battery-challenge/pages/timeline?lang=en"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Certificates",
+      "title": "Skilled workers will need a licence",
+      "summary": "Ministry of Labour decision No. 63 of 2026 sets licences for technical and skilled jobs. Workers in the covered trades must pass an exam, and a licence lasts five years.",
+      "why": "Employers get six months to follow the rule. Experts named electrical and cooling work as examples. We found no fee amount or full list of trades, so ask the ministry.",
+      "sources": [
+       {
+        "name": "Gulf Times",
+        "date": "2026-12-27",
+        "url": "https://www.gulf-times.com/article/740960/qatar/new-licensing-rules-set-to-improve-quality-and-safety-of-technical-workforce-experts"
+       },
+       {
+        "name": "Al-Sharq",
+        "date": "2026-10-25",
+        "url": "https://al-sharq.com/article/25/10/2026/%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-3-%D8%B4%D8%B1%D9%88%D8%B7-%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%A7%D9%84%D8%AD%D8%B1%D9%81%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%B1"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "What Kahramaa asks of solar engineers",
+      "summary": "Approved solar contractors need registered engineers with an electrical degree and at least 3 years' experience. These engineers also take an 8-hour course and pass a test.",
+      "why": "Engineers register through the government site Hukoomi, often called UPDA registration. One guide lists checked degree papers, a test and a QAR 300 fee; confirm this on Hukoomi.",
+      "sources": [
+       {
+        "name": "Kahramaa contractor guide",
+        "date": "",
+        "url": "https://www.km.qa/RenewableEnergy/Documents/Solar%20PV%20Contractor%20Requirements%20Guideline.pdf"
+       },
+       {
+        "name": "Wathim guide",
+        "date": "2026-10-31",
+        "url": "https://www.wathim.com/blog/upda-registration-qatar-engineers"
+       },
+       {
+        "name": "Hukoomi",
+        "date": "",
+        "url": "https://hukoomi.gov.qa"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Training",
+      "title": "Learn desert solar from a Doha university",
+      "summary": "Hamad Bin Khalifa University has an online certificate on the site edX. Its subject is solar energy in hot desert climates.",
+      "why": "It suits people who work with solar in the Gulf's climate. Check the page for start dates and cost; it does not replace a work licence.",
+      "sources": [
+       {
+        "name": "edX, Hamad Bin Khalifa University",
+        "date": "",
+        "url": "https://www.edx.org/professional-certificate/hbkux-solar-energy-in-hot-desert-climates"
+       }
+      ]
+     },
+     {
+      "tag": "Training",
+      "title": "QatarEnergy offers a job training route",
+      "summary": "QatarEnergy's careers site has a page for its National Vocational Program. Vocational training teaches the practical skills for a job.",
+      "why": "The name suggests it is for Qatari citizens, but we could not confirm this. Kahramaa also has a training page in its section for Qataris.",
+      "sources": [
+       {
+        "name": "QatarEnergy careers",
+        "date": "",
+        "url": "https://careerportal.qatarenergy.qa/national-vocational-program"
+       },
+       {
+        "name": "Kahramaa",
+        "date": "",
+        "url": "https://www.km.qa/Qatarization/Pages/DevelopmentTrainingOpportinities.aspx"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Battery system design",
+    "title": "find the cost of each stored kWh",
+    "steps": [
+     "Ask each seller for three figures in writing: the usable energy, the number of full charges the warranty covers, and the energy lost in each charge. Compare only offers that give all three.",
+     "Example with made-up figures: a battery costs QAR 20,000, gives 10 kWh and is covered for 6,000 charges. 10 × 6,000 = 60,000 kWh. With 10% lost, 60,000 × 0.9 = 54,000 kWh. 20,000 ÷ 54,000 = about QAR 0.37 per kWh.",
+     "Compare this cost with the price you pay for power from the grid. If it is higher, the battery is for backup, not for saving money. Follow Kahramaa rules and the maker's manual."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "qatar",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "Cheaper petrol, but ships still face danger",

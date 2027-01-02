@@ -2,6 +2,443 @@
  "editions": [
   {
    "place": "europe",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:55:51+03:00",
+   "headline": "Ukraine plans more power cuts",
+   "standfirst": "Homes and factories in Ukraine face limits on 2 January, while Germany waits for the EU to approve support in its new energy law.",
+   "lead": {
+    "paras": [
+     "Ukraine has planned power cuts for 2 January, grid operator Ukrenergo says. All users are on hourly schedules, and industry has separate limits. The news agency UNN estimates that people may be without power for 2 to 12 hours, depending on the region.",
+     "Ukrenergo says the plan may change during the day. The day before, LIGA.net reported that some users could lose power for up to 16 hours. These are forecasts, so people should check the schedule of their local power company."
+    ],
+    "sources": [
+     {
+      "name": "UNN",
+      "date": "2027-01-01",
+      "url": "https://unn.ua/en/news/on-january-2-outage-schedules-will-be-in-effect-in-ukraine-how-long-youll-have-to-go-without-electricity"
+     },
+     {
+      "name": "LIGA.net",
+      "date": "",
+      "url": "https://news.liga.net/en/war/news/up-to-16-hours-without-electricity-per-day-ukrenergo-spoke-about-outages-on-the-first-day-of-2027"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Gas in Europe (TTF), per MWh",
+     "value": "€64.80",
+     "change": "price on 31 December",
+     "source": {
+      "name": "Trading Economics",
+      "date": "2026-12-31",
+      "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
+     }
+    },
+    {
+     "label": "How full EU gas stores are",
+     "value": "54.8%",
+     "change": "five-year average is 73%",
+     "source": {
+      "name": "FinancialMarkets",
+      "date": "2026-12-29",
+      "url": "https://www.financialmarkets.com/article/europes-ban-on-russian-lng-starts-friday-with-storage-barely-half-full-on-monday"
+     }
+    },
+    {
+     "label": "Time without power in Ukraine, per day",
+     "value": "2-12 h",
+     "change": "UNN estimate for 2 January",
+     "source": {
+      "name": "UNN",
+      "date": "2027-01-01",
+      "url": "https://unn.ua/en/news/on-january-2-outage-schedules-will-be-in-effect-in-ukraine-how-long-youll-have-to-go-without-electricity"
+     }
+    },
+    {
+     "label": "German power, January–March, per MWh",
+     "value": "€164.09",
+     "change": "contract price on 18 December",
+     "source": {
+      "name": "Montel News",
+      "date": "2026-12-18",
+      "url": "https://www.montelnews.com/news/gas-risks-cold-snaps-pose-q1-threat-despite-milder-outlook/3531148"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Gas stores could end winter very low",
+    "prefix": "",
+    "suffix": "%",
+    "note": "Three forecasts of how full EU gas stores will be at the end of winter, reported in December. Energy Flux said as little as 3%.",
+    "source": {
+     "name": "Montel News",
+     "date": "2026-12-18",
+     "url": "https://www.montelnews.com/news/gas-risks-cold-snaps-pose-q1-threat-despite-milder-outlook/3531148"
+    },
+    "bars": [
+     {
+      "label": "Kpler",
+      "value": 24,
+      "highlight": false
+     },
+     {
+      "label": "Wood Mackenzie",
+      "value": 19,
+      "highlight": false
+     },
+     {
+      "label": "Energy Flux",
+      "value": 3,
+      "highlight": true
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Germany",
+      "title": "Germany's renewables law awaits EU approval",
+      "summary": "Germany's upper house passed the new renewable energy law on 18 December. But support for solar, wind and biogas still needs approval from the EU.",
+      "why": "ESG News gives no date for the EU decision. If you plan a solar system in Germany, ask if your offer depends on that approval.",
+      "sources": [
+       {
+        "name": "ESG News",
+        "date": "2026-12-21",
+        "url": "https://esgnews.com/eeg-2027-bundesrat-eu-approval/"
+       }
+      ]
+     },
+     {
+      "tag": "Italy",
+      "title": "Qatar's gas delay for Italy gets longer",
+      "summary": "Italian firm Edison says QatarEnergy has extended its force majeure notice until early May 2027. This is a legal notice that events outside its control stop normal deliveries.",
+      "why": "Some gas may still arrive. In mid-December, Edison expected one Qatari ship in early January.",
+      "sources": [
+       {
+        "name": "LNG Prime",
+        "date": "2026-12-21",
+        "url": "https://lngprime.com/middle-east/edison-says-qatarenergy-extends-force-majeure-until-early-may-2027/201903/"
+       },
+       {
+        "name": "Egypt Oil & Gas",
+        "date": "2026-12-17",
+        "url": "https://egyptoil-gas.com/news/qatarenergy-to-deliver-lng-cargo-to-italys-edison-in-january/"
+       }
+      ]
+     },
+     {
+      "tag": "EU",
+      "title": "Forecasters expect expensive gas this winter",
+      "summary": "Research firm Wood Mackenzie expects Europe's main gas price at €73 to €83 per MWh, Montel reported in December. That was above the market price at the time.",
+      "why": "Forecasts can be wrong. Mild, windy weather would lower gas use, while a long cold spell could push prices up fast.",
+      "sources": [
+       {
+        "name": "Montel News",
+        "date": "2026-12-18",
+        "url": "https://www.montelnews.com/news/gas-risks-cold-snaps-pose-q1-threat-despite-milder-outlook/3531148"
+       }
+      ]
+     },
+     {
+      "tag": "Norway",
+      "title": "Norwegian power area has little stored water",
+      "summary": "Reservoirs in Norway's NO2 power area were 45% full in mid-December, Montel reports. The usual level for the season is 73%.",
+      "why": "Less water means less hydropower to use on cold, still days. Even so, Nordic contract prices had fallen from their November record.",
+      "sources": [
+       {
+        "name": "Montel News",
+        "date": "2026-12-18",
+        "url": "https://www.montelnews.com/news/gas-risks-cold-snaps-pose-q1-threat-despite-milder-outlook/3531148"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Denmark",
+      "title": "Money agreed for four Danish batteries",
+      "summary": "BattMan Energy and EDF power solutions have completed the financing of four batteries in Denmark. Separately, European Energy has put its fifth Danish battery into service, at 31 MW.",
+      "why": "Financed means the money is in place, not that the batteries are running. European Energy's five batteries came within 12 months, so this market is moving fast.",
+      "sources": [
+       {
+        "name": "Renewable Energy Magazine",
+        "date": "2026-12-15",
+        "url": "https://www.renewableenergymagazine.com/storage/battman-energy-and-edf-power-solutions-complete-20261215"
+       },
+       {
+        "name": "Energynews.pro",
+        "date": "",
+        "url": "https://energynews.pro/en/european-energy-commissions-fifth-danish-battery-of-31-mw-within-12-months"
+       }
+      ]
+     },
+     {
+      "tag": "Romania",
+      "title": "Israeli firm buys Romanian wind project",
+      "summary": "Enlight has bought the planned 300 MW South Wind project in Romania from the developer OX2. It expects to invest up to €625 million.",
+      "why": "The deal changes the owner; it does not mean the wind farm is running. Building and service work could follow, so watch for contracts.",
+      "sources": [
+       {
+        "name": "Enlight, on GlobeNewswire",
+        "date": "2026-12-31",
+        "url": "https://www.globenewswire.com/news-release/2026/12/31/3428776/0/en/enlight-acquires-300-mw-wind-project-in-romania-from-ox2.html"
+       },
+       {
+        "name": "Yahoo Finance",
+        "date": "",
+        "url": "https://finance.yahoo.com/energy/articles/israels-enlight-buys-300-mw-130319185.html"
+       },
+       {
+        "name": "EconoTimes",
+        "date": "",
+        "url": "https://econotimes.com/Enlight-Acquires-Romanian-Wind-Project-With-Up-to-625-Million-Planned-1791260"
+       }
+      ]
+     },
+     {
+      "tag": "Türkiye",
+      "title": "Türkiye's first nuclear plant nears start",
+      "summary": "Start-up work began on 28 December at the first Akkuyu reactor. Fuel is not in the reactor yet. Builder Rosatom expects first power in late March or early April 2027.",
+      "why": "All four planned reactors could meet about 10% of the country's power needs. Earlier start dates were missed, so this one could also move.",
+      "sources": [
+       {
+        "name": "Turkish Minute",
+        "date": "2026-12-28",
+        "url": "https://www.turkishminute.com/2026/12/28/russia-begins-startup-of-turkeys-first-nuclear-power-plant-pushes-back-electricity-generation-target-report/"
+       },
+       {
+        "name": "Türkiye Today",
+        "date": "2026-12-28",
+        "url": "https://www.turkiyetoday.com/business/rosatom-starts-fuel-loading-at-turkiyes-akkuyu-plant-eyes-spring-startup-3235420"
+       }
+      ]
+     },
+     {
+      "tag": "Netherlands",
+      "title": "Dutch sea wind farm gets final go-ahead",
+      "summary": "Vattenfall and the investor CIP have decided to build the first 1 GW of Zeevonk in the North Sea. Building is planned to start in 2028, with completion in 2029.",
+      "why": "It has no direct state support for running costs. Its income will depend on the market price of power.",
+      "sources": [
+       {
+        "name": "offshoreWIND.biz",
+        "date": "2026-12-03",
+        "url": "https://www.offshorewind.biz/2026/12/03/vattenfall-cip-take-fid-on-1-gw-zeevonk-offshore-wind-project-in-the-netherlands"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "EU",
+      "title": "AI centres wait years for power",
+      "summary": "New data centres in the EU wait about six years on average for a grid connection, the company AVK finds. The EU wants to triple its data centre capacity to 37 GW.",
+      "why": "A site with a working grid link can matter as much as land or computer chips. The waiting time is one company's finding, and it differs by country.",
+      "sources": [
+       {
+        "name": "Enlit World",
+        "date": "",
+        "url": "https://www.enlit.world/library/eu-data-centres-face-six-year-wait-for-grid-connection"
+       },
+       {
+        "name": "DC Market Insights",
+        "date": "",
+        "url": "https://www.dcmarketinsights.com/news/the-eu-wants-to-triple-data-centre-capacity-to-37-gw-ministers-review-its-cloud-law-on-1-december"
+       }
+      ]
+     },
+     {
+      "tag": "Germany",
+      "title": "Germany can take back unused grid space",
+      "summary": "Big users, such as data centres, often reserve more grid power than they use. From 1 January 2027, grid companies can cut a share left unused for over five years.",
+      "why": "They must warn users 12 months before. In Frankfurt, large new users may wait until the mid-2030s for a connection, the city's supplier Mainova expects.",
+      "sources": [
+       {
+        "name": "cloudmagazin",
+        "date": "2026-12-30",
+        "url": "https://www.cloudmagazin.com/2026/12/30/wie-viel-strom-bleibt-rechenzentren-fuer-den-ausbau"
+       },
+       {
+        "name": "Gleiss Lutz",
+        "date": "",
+        "url": "https://www.gleisslutz.com/de/know-how/das-netzanschlusspaket-tritt-kraft"
+       }
+      ]
+     },
+     {
+      "tag": "Nordics",
+      "title": "Nordic grids pause big new connections",
+      "summary": "Sweden has stopped deciding on new grid links of 50 MW or more until the end of June 2027. Norway has paused links for new data centres, until August 2027 at the latest.",
+      "why": "AI needs large amounts of power, and requests are bigger than the grids can serve. In Sweden, projects that bring matching new power plants are exempt.",
+      "sources": [
+       {
+        "name": "ArcticToday",
+        "date": "2026-12-08",
+        "url": "https://www.arctictoday.com/nordic-countries-curb-new-data-centers-as-power-requests-outstrip-supply/"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Waiting for approval",
+      "title": "Germany plans two-way price contracts",
+      "summary": "Germany's new energy law would move larger green power plants to two-way contracts. The state pays when market prices are low, and plants pay back when prices are high.",
+      "why": "This gives owners a steadier income but limits extra profit. The support rules still need EU approval.",
+      "sources": [
+       {
+        "name": "ESG News",
+        "date": "2026-12-21",
+        "url": "https://esgnews.com/eeg-2027-bundesrat-eu-approval/"
+       }
+      ]
+     },
+     {
+      "tag": "Starting now",
+      "title": "Volkswagen cars will send power back",
+      "summary": "Volkswagen's Elli set December for the German launch of its two-way charger, which costs €1,995 without fitting. Drivers can earn up to €720 in the first year.",
+      "why": "Read the terms first. For now they exclude owners of solar panels, and the bonus only lowers the power bill.",
+      "sources": [
+       {
+        "name": "MS Aktuell",
+        "date": "2026-12-02",
+        "url": "https://ms-aktuell.de/welt/elli-bidirektionales-laden-02-12-2026/"
+       },
+       {
+        "name": "electrive",
+        "date": "2026-11-24",
+        "url": "https://www.electrive.net/2026/11/24/vw-und-elli-starten-v2g-angebot-bidi-wallbox-kostet-1-995-euro/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Planned for 2028",
+      "title": "An iron battery that runs for days",
+      "summary": "Dutch firm Ore Energy signed a deal to supply iron-air batteries to energy company Budget Thuis. The first 400 MWh are planned for 2028.",
+      "why": "They could cover days with little wind. But they are larger and waste more energy than lithium batteries, and need new factories.",
+      "sources": [
+       {
+        "name": "Electrek",
+        "date": "2026-08-04",
+        "url": "https://electrek.co/2026/08/04/europe-is-betting-big-on-a-battery-that-runs-for-four-days/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Training",
+      "title": "Europe gets a new wind academy",
+      "summary": "The training group 28DIGITAL has announced a wind academy. It is working with the European Commission's jobs department and the EU innovation body EIT.",
+      "why": "For solar, InnoEnergy runs the European Solar Academy. WindEurope also keeps a page on training. Check the price, language and entry rules before you sign up.",
+      "sources": [
+       {
+        "name": "28DIGITAL",
+        "date": "",
+        "url": "https://28digital.eu/newsroom/news/2026/28digital-is-taking-the-wind-sector-by-storm-announcing-a-new-wind-academy-in-collaboration-with-dg-employment-and-eit/"
+       },
+       {
+        "name": "InnoEnergy",
+        "date": "",
+        "url": "https://innoenergy.com/skillsinstitute/community-programmes/european-solar-academy/"
+       },
+       {
+        "name": "WindEurope",
+        "date": "",
+        "url": "https://windeurope.org/careers-hub/education-and-training/"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Wind needs 111,000 more technicians",
+      "summary": "Wind power will need about 682,000 technicians by 2030, two industry groups say. That is about 111,000 more than in 2026.",
+      "why": "China needs about half of the extra people. Demand is also rising in Europe, India, the Philippines and the UK, so look at wind firms there.",
+      "sources": [
+       {
+        "name": "Global Wind Energy Council",
+        "date": "",
+        "url": "https://www.gwec.net/reports/global-wind-workforce-outlook/2026"
+       },
+       {
+        "name": "Balkan Green Energy News",
+        "date": "2026-12-09",
+        "url": "https://balkangreenenergynews.com/wind-industry-needs-111000-more-technicians-by-2030/"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "A safety certificate for wind work",
+      "summary": "Many wind employers ask technicians for GWO Basic Safety Training. It covers first aid, lifting, fire, work at height and, for sea work, survival at sea.",
+      "why": "The certificate lasts 24 months, then you need a refresher course. Make sure the training centre puts your record in WINDA, GWO's official database.",
+      "sources": [
+       {
+        "name": "Maersk Training",
+        "date": "",
+        "url": "https://maersktraining.com/industries/renewables-industry/career-guides/gwo-training-explained"
+       },
+       {
+        "name": "Global Wind Organisation",
+        "date": "",
+        "url": "https://online.flippingbook.com/view/984936413/12"
+       }
+      ]
+     },
+     {
+      "tag": "Pay",
+      "title": "What UK electricians earn from January",
+      "summary": "The JIB industrial agreement sets £19.23 an hour for a graded electrician from 4 January 2027. An approved electrician, one grade higher, gets £21.00.",
+      "why": "These rates apply when the employer provides transport. London and own-transport rates are higher. Ask for your grade in writing.",
+      "sources": [
+       {
+        "name": "JIB",
+        "date": "2025-06-27",
+        "url": "https://www.jib.org.uk/wp-content/uploads/2025/06/JIB-Industrial-Determination-062025.pdf"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Certificates",
+      "title": "Germany raises its Blue Card pay level",
+      "summary": "The EU Blue Card lets skilled people from outside the EU work here. In Germany it needs €53,100 a year from January 2027, or €48,108.60 for shortage jobs such as engineering.",
+      "why": "Germany had 14,670 open jobs in energy and electrical engineering in the third quarter. Some engineering jobs also need a licence, so check the official site first.",
+      "sources": [
+       {
+        "name": "Make it in Germany",
+        "date": "",
+        "url": "https://www.make-it-in-germany.com/en/visa-recognition/skilled-immigration-act"
+       },
+       {
+        "name": "Jobbatical",
+        "date": "2026-12-10",
+        "url": "https://www.jobbatical.com/blog/germany-latest-eu-blue-card-salaries-updated"
+       },
+       {
+        "name": "VDI",
+        "date": "2026-10-26",
+        "url": "https://www.vdi.de/news/detail/ingenieurmangel-trotz-rekordarbeitslosigkeit-der-arbeitsmarkt-ist-im-umbruch"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Solar and changing power prices",
+    "title": "act when prices fall below zero",
+    "steps": [
+     "On sunny, windy days with low demand, the market price can fall below zero. Check your contract: do you still get a fixed price for solar power then, or do you have to pay to send it out?",
+     "Example: you send out 3 kW for 2 hours at a price of −€0.05 per kWh. 3 × 2 = 6 kWh, and 6 × 0.05 = €0.30 is lost. If the 6 kWh goes into your car instead, and night power costs €0.25, you save 6 × 0.25 = €1.50.",
+     "Plan for these hours. Run flexible loads first, then charge the battery, and limit what you send out last. Ask the installer to set the limit in the inverter and test it. Follow local rules and the maker's manual."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "europe",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "EU's wider Russian LNG ban begins",

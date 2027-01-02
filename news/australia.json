@@ -2,6 +2,415 @@
  "editions": [
   {
    "place": "australia",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:55:57+03:00",
+   "headline": "Solar panel support falls in Australia",
+   "standfirst": "New solar systems get less federal support from January, and more cuts for home batteries are planned from March.",
+   "lead": {
+    "paras": [
+     "Federal support for new solar panels fell by about 20% on 1 January, Energy Matters reports. The support pays for power that the panels should make in future. It now counts four years, not five.",
+     "Home battery support fell in January too, and the government plans more cuts. From 1 March, the part of a battery between 14 and 28 kWh should earn half as much as before. From 1 April, only the first 25 kWh should count. The regulator said in December that these changes still needed new rules."
+    ],
+    "sources": [
+     {
+      "name": "Energy Matters",
+      "date": "2027-01-01",
+      "url": "https://www.energymatters.com.au/renewable-news/energy-checklist-first-week-2027/"
+     },
+     {
+      "name": "Clean Energy Regulator",
+      "date": "2026-12-11",
+      "url": "https://cer.gov.au/news-and-media/news/2026/december/changes-announced-to-cheaper-home-batteries-program"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Cut in solar panel support, roughly",
+     "value": "20%",
+     "change": "from 1 January",
+     "source": {
+      "name": "Energy Matters",
+      "date": "2027-01-01",
+      "url": "https://www.energymatters.com.au/renewable-news/energy-checklist-first-week-2027/"
+     }
+    },
+    {
+     "label": "Home battery support, per kWh",
+     "value": "A$228",
+     "change": "was A$272; first 14 kWh",
+     "source": {
+      "name": "CHOICE",
+      "date": "",
+      "url": "https://www.choice.com.au/home-improvement/energy-saving/solar/articles/solar-home-battery-rebate"
+     }
+    },
+    {
+     "label": "New rooftop solar, January–September 2026",
+     "value": "2.8 GW",
+     "change": "yearly record is 3.2 GW",
+     "source": {
+      "name": "Energy Matters",
+      "date": "2026-12-10",
+      "url": "https://www.energymatters.com.au/renewable-news/2026-solar-battery-ev-round-up/"
+     }
+    },
+    {
+     "label": "Wholesale power, eastern grid, per MWh",
+     "value": "A$63",
+     "change": "July–September, down 27%",
+     "source": {
+      "name": "AEMO, July-September report",
+      "date": "2026-10-23",
+      "url": "https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q3-2026.pdf?rev=921852e545444c2aa215f847859bc8e0&sc_lang=en"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Batteries lead new power projects",
+    "prefix": "",
+    "suffix": " GW",
+    "note": "New projects in the eastern grid since December 2025, as counted by grid operator AEMO in November 2026.",
+    "source": {
+     "name": "Energy-Storage.news",
+     "date": "2026-11-23",
+     "url": "https://www.energy-storage.news/greater-operational-flexibility-australias-aemo-leans-on-5-3gw-of-new-battery-storage-for-summer/"
+    },
+    "bars": [
+     {
+      "label": "Batteries",
+      "value": 5.3,
+      "highlight": true
+     },
+     {
+      "label": "Solar",
+      "value": 1.1,
+      "highlight": false
+     },
+     {
+      "label": "Wind",
+      "value": 0.7,
+      "highlight": false
+     },
+     {
+      "label": "Gas",
+      "value": 0.7,
+      "highlight": false
+     },
+     {
+      "label": "Solar + battery",
+      "value": 0.5,
+      "highlight": false
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Victoria",
+      "title": "Reports disagree on Victoria's gas rule",
+      "summary": "Energy Matters says new homes in Victoria must be all-electric from 1 January. But RenewEconomy reported in December that the new state government had cancelled the stop on new gas connections.",
+      "why": "Yesterday we said the rule was cancelled, but this is not certain. Energy Matters says it applies until the law is changed. Ask your builder or the state before you choose gas.",
+      "sources": [
+       {
+        "name": "Energy Matters",
+        "date": "2027-01-01",
+        "url": "https://www.energymatters.com.au/renewable-news/energy-checklist-first-week-2027/"
+       },
+       {
+        "name": "RenewEconomy",
+        "date": "2026-12-23",
+        "url": "https://reneweconomy.com.au/its-crazy-former-energy-minister-blasts-coalitions-axing-of-gas-ban-and-plan-to-hinder-renewables/"
+       }
+      ]
+     },
+     {
+      "tag": "Queensland",
+      "title": "Queensland grid firms take websites offline",
+      "summary": "Energex and Ergon Energy Network took several online services offline in December as a precaution. pv magazine reports that the risk of cyber attacks is growing.",
+      "why": "We could not check if the services are back. If a page is down, call the company on the number on your bill.",
+      "sources": [
+       {
+        "name": "pv magazine Australia",
+        "date": "2026-12-22",
+        "url": "https://www.pv-magazine-australia.com/2026/12/22/queensland-power-utilities-go-offline-as-cybersecurity-risks-rise/"
+       }
+      ]
+     },
+     {
+      "tag": "Recycling",
+      "title": "Solar panel recycling plan will restart",
+      "summary": "The government plans to restart its A$24.7 million solar recycling trial early this year. The first attempt stopped after a complaint about how the contract was handled.",
+      "why": "Old panels hold glass, metal and silicon that can be used again. Installers can ask now how to hand in old panels.",
+      "sources": [
+       {
+        "name": "pv magazine Australia",
+        "date": "2026-12-23",
+        "url": "https://www.pv-magazine-australia.com/2026/12/23/government-to-reboot-national-solar-panel-recycling-program/"
+       }
+      ]
+     },
+     {
+      "tag": "Electric cars",
+      "title": "Ampol can buy a car charging network",
+      "summary": "Australia's consumer watchdog has cleared fuel company Ampol to buy Evie Networks. The price is A$225 million.",
+      "why": "Evie runs public chargers for electric cars. The deal shows a petrol seller investing in the switch to electric driving.",
+      "sources": [
+       {
+        "name": "pv magazine Australia",
+        "date": "2026-12-23",
+        "url": "https://www.pv-magazine-australia.com/2026/12/23/ampol-gets-green-light-for-225-million-evie-networks-acquisition/"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Approved",
+      "title": "Large solar and battery project gets approval",
+      "summary": "A planning commission has approved a Metis Energy project in northern New South Wales. It plans 200 MW of solar and a 300 MWh battery.",
+      "why": "Approval is one step, and building has not been reported. The battery can move midday solar power to the evening.",
+      "sources": [
+       {
+        "name": "pv magazine Australia",
+        "date": "2026-12-21",
+        "url": "https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/"
+       }
+      ]
+     },
+     {
+      "tag": "Planned",
+      "title": "Sydney industrial estate plans huge solar roofs",
+      "summary": "CleanPeak Energy was chosen to supply power equipment for a new industrial estate in Western Sydney. The first goal is 40 MW of rooftop solar and a 120 MWh battery.",
+      "why": "Power made and stored on site can be used next door. Projects like this need commercial solar teams, not only home installers.",
+      "sources": [
+       {
+        "name": "pv magazine Australia",
+        "date": "2026-12-23",
+        "url": "https://www.pv-magazine-australia.com/2026/12/23/cleanpeak-partners-with-property-developer-on-rooftop-solar-and-battery-plan/"
+       }
+      ]
+     },
+     {
+      "tag": "Being built",
+      "title": "Kidston water battery gets A$100 million more",
+      "summary": "A government lender approved more money for the Kidston project in Queensland. It will store power by moving water in an old gold mine. It is now expected in the third quarter of 2027.",
+      "why": "It should give up to 250 MW for eight hours. The much larger Snowy 2.0 also costs more than first planned and now aims for late 2029.",
+      "sources": [
+       {
+        "name": "RenewEconomy",
+        "date": "2026-12-21",
+        "url": "https://reneweconomy.com.au/australias-first-pumped-hydro-project-in-decades-gets-government-bailout-to-cover-cost-overruns/"
+       },
+       {
+        "name": "Snowy Hydro",
+        "date": "2026-10-22",
+        "url": "https://www.snowyhydro.com.au/news/snowy-2-0-cost-reassessment-complete/"
+       }
+      ]
+     },
+     {
+      "tag": "Approved",
+      "title": "Western Australia approves wind and battery project",
+      "summary": "The A$2 billion West Arthur project has its main approvals. It plans 500 MW of wind and a battery that can run for eight hours.",
+      "why": "Approved does not mean building has started. Lacour Energy aims to make its money decision in mid-2027, with first power in mid-to-late 2029.",
+      "sources": [
+       {
+        "name": "RenewEconomy",
+        "date": "2026-12-23",
+        "url": "https://reneweconomy.com.au/massive-2-billion-wind-and-battery-project-secures-state-and-federal-approvals-in-less-than-4-months/"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "New South Wales",
+      "title": "State wants new clean power for AI",
+      "summary": "New South Wales will require AI data centres to use power from new renewable projects, TaiyangNews reports.",
+      "why": "This could bring buyers for new wind and solar plants. We have not confirmed the start date or which sizes it covers, so check the state's own text.",
+      "sources": [
+       {
+        "name": "TaiyangNews",
+        "date": "",
+        "url": "https://taiyangnews.info/markets/nsw-mandates-new-renewable-power-ai-data-centers"
+       }
+      ]
+     },
+     {
+      "tag": "Proposed rule",
+      "title": "New power duty proposed for AI centres",
+      "summary": "Australia's energy rule maker is studying a duty for data centres to support their demand with reliable power, storage or flexible use. People can comment until 11 February 2027.",
+      "why": "Data centres on the eastern grid may use about 34 TWh in 2036, up from about 5 TWh now. Sydney and Melbourne have about 80% of national capacity.",
+      "sources": [
+       {
+        "name": "Australian Energy Market Commission",
+        "date": "2026-12-10",
+        "url": "https://www.aemc.gov.au/sites/default/files/2026-12/consultation_paper_-_data_centre_contracting_obligation.pdf"
+       }
+      ]
+     },
+     {
+      "tag": "Grid control",
+      "title": "AI helps grid operators read alarms",
+      "summary": "Grid operator AEMO tested an AI tool with Microsoft for its control rooms. It studies alarms, grid data and market signals together. AEMO is now preparing it for daily use.",
+      "why": "AEMO says the test cut checks from minutes or hours to seconds. This is its own claim. The tool supports human operators and does not replace them.",
+      "sources": [
+       {
+        "name": "AEMO annual report",
+        "date": "",
+        "url": "https://www.aemo.com.au/-/media/files/about_aemo/annual-report/2026/fy26-annual-report.pdf"
+       },
+       {
+        "name": "Energy Matters",
+        "date": "2026-12-09",
+        "url": "https://www.energymatters.com.au/renewable-news/ai-smart-grid-australia/"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Signed",
+      "title": "Remote gold mine plans 86% clean power",
+      "summary": "Zenith Energy has signed to supply solar and batteries for a gold mine in Western Australia. The mine has no grid connection and aims for 86% renewable power.",
+      "why": "It is a goal, not a result. If it works, other remote sites could copy the design and buy less fuel.",
+      "sources": [
+       {
+        "name": "pv magazine Australia",
+        "date": "2026-12-21",
+        "url": "https://www.pv-magazine-australia.com/2026/12/21/miner-targets-86-renewables-with-off-grid-hybrid-energy-system/"
+       }
+      ]
+     },
+     {
+      "tag": "Comments open",
+      "title": "One national code for home energy",
+      "summary": "Australia's Clean Energy Regulator is asking for views on a national technical code. It would cover home and business equipment such as solar, batteries and car chargers.",
+      "why": "Shared rules could make work easier across states. Installers who send comments now can help shape the code.",
+      "sources": [
+       {
+        "name": "Clean Energy Regulator, in pv magazine",
+        "date": "2026-12-23",
+        "url": "https://www.pv-magazine-australia.com/press-releases/consultation-now-open-for-developing-the-national-consumer-energy-resources-technical-code/"
+       }
+      ]
+     },
+     {
+      "tag": "Planned by 2029",
+      "title": "A ten-hour battery for Kalgoorlie",
+      "summary": "Western Australia chose Australian Vanadium as its first choice to build a 50 MW flow battery. This type keeps energy in tanks of liquid.",
+      "why": "Money terms, planning approval and land access are not settled. The company has only built very small batteries so far, so this is a big step.",
+      "sources": [
+       {
+        "name": "RenewEconomy",
+        "date": "2026-12-15",
+        "url": "https://reneweconomy.com.au/vanadium-mining-hopeful-wins-kalgoorlie-flow-battery-tender/"
+       }
+      ]
+     }
+    ],
+    "career": [
+     {
+      "tag": "Skills",
+      "title": "Inspectors find many poor battery installations",
+      "summary": "The Clean Energy Regulator found that 61% of the battery installations it checked at random were below standard, Energy Matters reports.",
+      "why": "Good work can set an installer apart. Take photos, label cables and keep test results, so an inspector can check each job quickly.",
+      "sources": [
+       {
+        "name": "Energy Matters",
+        "date": "2026-12-10",
+        "url": "https://www.energymatters.com.au/renewable-news/2026-solar-battery-ev-round-up/"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Electricians lead the trades for new jobs",
+      "summary": "Australia may add about 16,700 electrician jobs by 2031, more than any other trade. Typical full-time pay is A$2,191 a week.",
+      "why": "The figures use government data, but a training company published them. Data centres, batteries and rooftop solar all need licensed electricians.",
+      "sources": [
+       {
+        "name": "National Courses, in pv magazine",
+        "date": "2026-12-23",
+        "url": "http://www.pv-magazine-australia.com/press-releases/electricians-set-to-add-44-more-jobs-than-any-other-trade-by-2031/"
+       }
+      ]
+     },
+     {
+      "tag": "Pay",
+      "title": "Engineers: check pay and registration",
+      "summary": "Job site SEEK shows average pay of about A$110,000 to A$130,000 a year for electrical engineers. Industrial electricians are close behind.",
+      "why": "Rules differ by state. Queensland requires practising engineers to register, with some exceptions such as supervised work. Engineers Australia explains each state's rules.",
+      "sources": [
+       {
+        "name": "SEEK, electrical engineer",
+        "date": "",
+        "url": "https://au.seek.com/career-advice/role/electrical-engineer/salary"
+       },
+       {
+        "name": "SEEK, industrial electrician",
+        "date": "",
+        "url": "https://au.seek.com/career-advice/role/industrial-electrician/salary"
+       },
+       {
+        "name": "Engineers Australia",
+        "date": "",
+        "url": "https://www.engineersaustralia.org.au/credentials/registration/state-registration"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "Solar installers have a June deadline",
+      "summary": "Everyone accredited by Solar Accreditation Australia must finish two switchboard lessons by 1 June 2027. Only accredited installers can do battery jobs that get government support.",
+      "why": "Missing the date may lead to suspension. The first lesson is open now. Both lessons count towards the 100 training points needed every 12 months.",
+      "sources": [
+       {
+        "name": "Solar Accreditation Australia",
+        "date": "",
+        "url": "https://saaustralia.com.au/about-cpd/"
+       },
+       {
+        "name": "Clean Energy Regulator",
+        "date": "",
+        "url": "https://cer.gov.au/schemes/renewable-energy-target/small-scale-renewable-energy-scheme/small-scale-renewable-energy-systems/solar-batteries"
+       }
+      ]
+     },
+     {
+      "tag": "Training",
+      "title": "Apprentices can still get A$10,000",
+      "summary": "Eligible full-time clean energy apprentices can still receive up to A$10,000. The payment for their employers falls to up to A$4,000 for training that starts from 1 January.",
+      "why": "Most employers with 200 or more workers will no longer qualify. Ask about the payments before you sign, because the job must be on the right list.",
+      "sources": [
+       {
+        "name": "Small Business Connections",
+        "date": "2026-12-17",
+        "url": "https://smallbusinessconnections.com.au/changes-to-australian-apprenticeship-incentives-take-effect-from-january-2027/"
+       },
+       {
+        "name": "National Tribune",
+        "date": "",
+        "url": "https://www.nationaltribune.com.au/backing-apprentices-to-grow-the-skilled-workforce-australia-needs"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Home batteries",
+    "title": "keeping power ready for a blackout",
+    "steps": [
+     "Ask what the battery does when the grid fails. Some systems switch off, some run a few circuits, and some run the whole home. Get the answer in writing, with a list of the circuits that stay on.",
+     "Choose how much energy to hold back. Example: you keep 20% of a 10 kWh battery, so 10 × 0.20 = 2 kWh. A fridge, lights and internet box use about 0.25 kW together. 2 ÷ 0.25 = 8 hours.",
+     "Raise the reserve before a storm and lower it after. Have an accredited installer test the backup once a year. Never open the battery or wire in a generator yourself. Follow local rules and the maker's manual."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "australia",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "Korean investors join Victorian solar project",

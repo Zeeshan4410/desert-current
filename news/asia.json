@@ -2,6 +2,363 @@
  "editions": [
   {
    "place": "asia",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:56:03+03:00",
+   "headline": "Wind power jumps in Uzbekistan",
+   "standfirst": "On one day in December, wind made over five times as much power as a year before.",
+   "lead": {
+    "paras": [
+     "Uzbekistan's wind farms made 40.4 million kWh on 15 December, energy ministry figures show. On the same day in 2025 they made 7.7 million kWh. The news agency Trend works out that wind gave about 13.7% of the day's power.",
+     "Plants that burn fuel still made about 75% of the electricity that day, and their output fell by only 1%. Solar and water power also grew. But one day is not a full year, and wind changes from day to day."
+    ],
+    "sources": [
+     {
+      "name": "Trend, citing the energy ministry",
+      "date": "2026-12-27",
+      "url": "https://www.trend.az/casia/uzbekistan/4261977.html"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Uzbekistan's wind power on 15 December",
+     "value": "40.4 GWh",
+     "change": "7.7 GWh a year before",
+     "source": {
+      "name": "Trend, citing the energy ministry",
+      "date": "2026-12-27",
+      "url": "https://www.trend.az/casia/uzbekistan/4261977.html"
+     }
+    },
+    {
+     "label": "Philippines, Meralco home power, per kWh",
+     "value": "₱15.59",
+     "change": "December, up ₱0.04",
+     "source": {
+      "name": "Power Philippines",
+      "date": "2026-12-11",
+      "url": "https://powerphilippines.com/meralco-december-power-rates-rise-by-php-0-0393-kwh-amidst-accelerated-refunds/"
+     }
+    },
+    {
+     "label": "Gas by ship to Asia, per MMBtu",
+     "value": "$21.80",
+     "change": "up $0.90 in a week",
+     "source": {
+      "name": "The Peninsula",
+      "date": "2026-12-27",
+      "url": "https://thepeninsulaqatar.com/pdf/20261226_1798318549-67.pdf"
+     }
+    },
+    {
+     "label": "Coal, one tonne",
+     "value": "$158.60",
+     "change": "up 47.5% in a year",
+     "source": {
+      "name": "Trading Economics",
+      "date": "2026-12-30",
+      "url": "https://tradingeconomics.com/commodity/coal"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Fuel still makes most Uzbek power",
+    "prefix": "",
+    "suffix": " GWh",
+    "note": "Electricity made on 15 December 2026, main sources only. One GWh is one million kWh.",
+    "source": {
+     "name": "Trend, citing the energy ministry",
+     "date": "2026-12-27",
+     "url": "https://www.trend.az/casia/uzbekistan/4261977.html"
+    },
+    "bars": [
+     {
+      "label": "Burning fuel",
+      "value": 222.4,
+      "highlight": false
+     },
+     {
+      "label": "Wind",
+      "value": 40.4,
+      "highlight": true
+     },
+     {
+      "label": "Water",
+      "value": 19.4,
+      "highlight": false
+     },
+     {
+      "label": "Sun",
+      "value": 11,
+      "highlight": false
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Philippines",
+      "title": "Philippine power refund shrinks in January",
+      "summary": "Homes served by the power company Meralco paid about 15.59 pesos per kWh in December. A refund that held the bill down falls by half in January.",
+      "why": "A smaller refund pushes bills up, but a charge for green energy also falls in January. Meralco blames high fuel prices, above all for imported gas.",
+      "sources": [
+       {
+        "name": "Power Philippines",
+        "date": "2026-12-11",
+        "url": "https://powerphilippines.com/meralco-december-power-rates-rise-by-php-0-0393-kwh-amidst-accelerated-refunds/"
+       }
+      ]
+     },
+     {
+      "tag": "India",
+      "title": "India used more power in December",
+      "summary": "India used 147.20 billion units of electricity in December, 7.4% more than a year before. One unit is one kWh.",
+      "why": "The power ministry expects demand to reach 300 GW in summer 2027. It points to electric cars and new data centres.",
+      "sources": [
+       {
+        "name": "Business Standard, PTI",
+        "date": "2027-01-01",
+        "url": "https://www.business-standard.com/economy/news/india-s-power-consumption-rises-7-4-to-147-20-billion-units-in-december-127010100726_1.html"
+       }
+      ]
+     },
+     {
+      "tag": "Pakistan",
+      "title": "Pakistan expects too few gas ships",
+      "summary": "Pakistan has six ships of liquid gas planned for January, Profit reports. Five are from Qatar and one is from Italy's Eni. Government figures say it needs 11.",
+      "why": "Imported gas made about 14% of Pakistan's electricity in 2026. A late ship can mean more use of other fuels.",
+      "sources": [
+       {
+        "name": "Profit by Pakistan Today",
+        "date": "2026-12-29",
+        "url": "https://profit.pakistantoday.com.pk/2026/12/29/pakistan-to-receive-fourth-qatari-lng-cargo-in-december-six-more-shipments-scheduled-for-january"
+       }
+      ]
+     },
+     {
+      "tag": "China",
+      "title": "China wants much more water storage",
+      "summary": "New guidance from China's energy agency aims for about 160 GW of pumped storage by 2030. At the end of 2025, 65.94 GW was working.",
+      "why": "These plants pump water uphill to store energy for later. They can hold power for hours when wind and sun are weak.",
+      "sources": [
+       {
+        "name": "Jiemian, via Sina",
+        "date": "2027-01-01",
+        "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Uzbekistan",
+      "title": "Uzbek wind farm adds large batteries",
+      "summary": "A 200 MW wind farm in western Uzbekistan has a battery that stores 100 MWh. In November, 25 of its 26 turbines already supplied the grid, and the battery was being tested.",
+      "why": "The Asian Development Bank calls it a first for Central Asia. The developer, Saudi Arabia's ACWA, aimed to finish the battery in November; we could not confirm this.",
+      "sources": [
+       {
+        "name": "Euronews",
+        "date": "2026-11-10",
+        "url": "https://www.euronews.com/2026/11/10/central-asias-first-wind-farm-with-large-scale-batteries-nears-completion-in-uzbekistan"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Bangladesh",
+      "title": "Solar replaces a coal plan at Rampal",
+      "summary": "Bangladesh is asking companies to bid to build a 442 MW solar plant with eight hours of batteries. The land was once kept for a second coal unit. Bids are due on 16 February 2027.",
+      "why": "It would be the country's largest solar plant. The plan is to finish by March 2029, but no builder has been chosen.",
+      "sources": [
+       {
+        "name": "pv magazine",
+        "date": "2026-12-29",
+        "url": "https://now.solar/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project-pv-magazine-global/"
+       }
+      ]
+     },
+     {
+      "tag": "South Korea",
+      "title": "Korea picks its first sea-wind zones",
+      "summary": "South Korea approved two early zones for wind farms at sea, with 2.5 GW planned. The zones are off Jeonbuk and South Chungcheong. This is planning; nothing is being built yet.",
+      "why": "Government studies of wind, seabed and grid links start in 2027. Developers will be chosen later, so survey work comes first.",
+      "sources": [
+       {
+        "name": "offshoreWIND.biz",
+        "date": "2026-12-30",
+        "url": "https://www.offshorewind.biz/2026/12/30/south-korea-greenlights-countrys-first-offshore-wind-preliminary-zones"
+       },
+       {
+        "name": "reNEWS",
+        "date": "2026-12-30",
+        "url": "https://www.renews.biz/offshore-wind/south-korea-unveils-2-5gw-of-offshore-wind-acreage/"
+       }
+      ]
+     },
+     {
+      "tag": "Indonesia",
+      "title": "New rooftop solar plant in Indonesia",
+      "summary": "J&V Energy has finished a 3.77 MW rooftop solar project in Indonesia. It worked with TotalEnergies ENEOS, under a 25-year agreement.",
+      "why": "A plant of this size is small next to large solar farms on land. But it needs no extra land, and a long agreement means long-term repair work.",
+      "sources": [
+       {
+        "name": "The Manila Times",
+        "date": "2026-12-03",
+        "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/pr-newswire/jv-energy-completes-377mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos/2482663"
+       },
+       {
+        "name": "SolarQuarter",
+        "date": "2026-12-03",
+        "url": "https://solarquarter.com/2026/12/03/jv-energy-commissions-3-77-mw-rooftop-solar-project-in-indonesia-under-25-year-agreement/"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Japan",
+      "title": "Japan plans power for AI centres",
+      "summary": "Japan's government expects data centres to need more than 20 GW of extra power by 2035. Its new plan aims to secure about 30 GW of power infrastructure by then.",
+      "why": "Centres that agree to use less power at busy times could get a grid link sooner. That makes on-site batteries more useful.",
+      "sources": [
+       {
+        "name": "DatacenterDynamics",
+        "date": "2026-12-23",
+        "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/"
+       }
+      ]
+     },
+     {
+      "tag": "Malaysia",
+      "title": "New grid station for Johor data centre",
+      "summary": "Malaysia's power company TNB gave MN Holdings a RM77.33 million contract. It will build a 275-kilovolt switching station, which passes grid power to the K2 Sedenak Data Centre in Johor.",
+      "why": "The work should take 540 days from its start. Data centres create work for high-voltage engineers, not only computer staff.",
+      "sources": [
+       {
+        "name": "The Star",
+        "date": "2026-12-28",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/28/mn-holdings-bags-rm773mil-power-supply-contract-from-tnb"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Building planned from 2030",
+      "title": "Korea plans a floating wind test",
+      "summary": "South Korea approved a test wind farm of up to 100 MW that floats at sea. It will compare several kinds of floating base, with turbines of 10 MW or more.",
+      "why": "Floating bases can work where the sea is too deep for fixed towers. Local areas will be invited to offer a site in early 2027.",
+      "sources": [
+       {
+        "name": "reNEWS",
+        "date": "2026-12-30",
+        "url": "https://www.renews.biz/offshore-wind/south-korea-unveils-2-5gw-of-offshore-wind-acreage/"
+       }
+      ]
+     },
+     {
+      "tag": "Factory planned for 2027",
+      "title": "Japan plans solar film for weak roofs",
+      "summary": "Sekisui and the TEPCO power group will promote light, bendable solar film made with a material called perovskite. They will start with metal roofs. Large-scale production is planned for fiscal 2027.",
+      "why": "The film could suit roofs too weak for heavy glass panels. Before you buy, ask for proof of its life in humid weather.",
+      "sources": [
+       {
+        "name": "Perovskite-Info",
+        "date": "2026-12-01",
+        "url": "https://www.perovskite-info.com/sekisui-solar-film-and-tepco-group-sign-pact-roll-out-film-perovskite-solar"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Uzbekistan",
+      "title": "Uzbek wind farm needed hundreds of workers",
+      "summary": "Between 750 and 800 people helped build a new wind farm in western Uzbekistan, its project director told Euronews. More than 400 were local.",
+      "why": "Most building jobs end when a plant opens. Skills in turbine care, batteries and high voltage can lead to longer work.",
+      "sources": [
+       {
+        "name": "Euronews",
+        "date": "2026-11-10",
+        "url": "https://www.euronews.com/2026/11/10/central-asias-first-wind-farm-with-large-scale-batteries-nears-completion-in-uzbekistan"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Singapore",
+      "title": "Singapore: pay and the engineer's licence",
+      "summary": "Electrical engineers in Singapore had a middle monthly pay of S$6,042 in June 2025. To register as a Professional Engineer you need an approved degree, two exams, an interview and four years of experience.",
+      "why": "Check that your degree is on the board's approved list first. Years of experience do not excuse you from the exams.",
+      "sources": [
+       {
+        "name": "Professional Engineers Board",
+        "date": "",
+        "url": "https://www1.peb.gov.sg/peregistration/requirements/"
+       },
+       {
+        "name": "Smart Calculator, ministry wage data",
+        "date": "",
+        "url": "https://www.smartcalculator.sg/salary/electrical-engineer-21511"
+       }
+      ]
+     },
+     {
+      "tag": "Vietnam",
+      "title": "Vietnam must train nuclear plant teams",
+      "summary": "Two planned plants, Ninh Thuan 1 and 2, need about 1,920 and 1,980 staff by 2033 and 2035. Trainers are few. One state institute has about 10 nuclear power experts who can teach.",
+      "why": "Electrical and mechanical students can ask universities now about nuclear courses and study abroad under state programmes.",
+      "sources": [
+       {
+        "name": "VietnamPlus",
+        "date": "2026-10-03",
+        "url": "https://en.vietnamplus.vn/intl-cooperation-helps-address-nuclear-power-workforce-shortages-post352965.vnp"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Japan",
+      "title": "What energy engineers earn in Japan",
+      "summary": "Recruiter Robert Walters lists 7 to 12 million yen a year for engineers who test and start up energy plants. It says jobs are growing in battery storage and data centres.",
+      "why": "These are one recruiter's 2026 figures, so they may not show every employer. It says holders of the second-class chief electrical engineer licence are in demand.",
+      "sources": [
+       {
+        "name": "Robert Walters Japan",
+        "date": "",
+        "url": "https://www.robertwalters.co.jp/content/dam/robert-walters-redesign/country/japan/files/others/RWJ-SS2026-English.pdf"
+       }
+      ]
+     },
+     {
+      "tag": "Malaysia",
+      "title": "Malaysia's extra licence for live equipment",
+      "summary": "The Energy Commission certifies Competent Electrical Engineers. Applicants must be Malaysian, already registered as professional engineers, and have at least five years of experience that includes supervising live equipment.",
+      "why": "Data centre and grid work at 11 kilovolts and above can call for this. The page gives the official fees: RM20 to apply and RM220 for the exam.",
+      "sources": [
+       {
+        "name": "Energy Commission of Malaysia",
+        "date": "",
+        "url": "https://www.st.gov.my/stakeholders/electricity/register-as-competent-person/electrical-engineers"
+       }
+      ]
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Floating and monsoon-climate solar",
+    "title": "plan for weak sun in the rainy months",
+    "steps": [
+     "Get sunlight figures for each month, not only the yearly average. Your weather office or a free solar map can give them. Mark the month with the least sun and the month when you use the most power.",
+     "Example with made-up sun figures: a 100 kW system loses 20% to heat, dirt and wiring. With 5.5 sun hours it makes 100 × 5.5 × 0.8 = 440 kWh a day. With 3.5 sun hours it makes 100 × 3.5 × 0.8 = 280 kWh. So plan for 440 − 280 = 160 kWh less a day.",
+     "Decide early what fills the gap: the grid, another power source or moving work to sunny hours. A battery helps for hours, but not for weeks of cloud. Check seals and cable joints before the rains. Follow local rules and the maker's manual."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "asia",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "Singapore power prices rise from January",

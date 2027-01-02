@@ -2,6 +2,403 @@
  "editions": [
   {
    "place": "gcc",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:55:54+03:00",
+   "headline": "Bahrain sets its January fuel prices",
+   "standfirst": "Drivers in three Gulf states now know their January prices, while buyers of Qatari gas still wait for news.",
+   "lead": {
+    "paras": [
+     "Bahrain's new fuel prices start on 2 January. A litre of 91 petrol costs 0.212 dinars and diesel costs 0.270 dinars, Al-Bilad reports. A state committee sets the prices by a fixed method that follows world markets.",
+     "The UAE lowered its January prices, and Qatar lowered the price of premium petrol. But oil jumped about 7% on the last day of 2026. So drivers should not count on more cuts in February."
+    ],
+    "sources": [
+     {
+      "name": "Al-Bilad (Arabic)",
+      "date": "2027-01-01",
+      "url": "https://www.albiladpress.com/news/2027/6654/bahrain/1039273.html"
+     },
+     {
+      "name": "The National",
+      "date": "2026-12-31",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/31/uae-fuel-prices-to-fall-for-january/"
+     },
+     {
+      "name": "Gulf Times",
+      "date": "2026-12-31",
+      "url": "https://www.gulf-times.com/article/741224/qatar/qatarenergy-announces-fuel-prices-for-2027"
+     },
+     {
+      "name": "Global Oil Shock",
+      "date": "2027-01-01",
+      "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Bahrain 91 petrol, one litre",
+     "value": "BHD 0.212",
+     "change": "from 2 January",
+     "source": {
+      "name": "Al-Bilad (Arabic)",
+      "date": "2027-01-01",
+      "url": "https://www.albiladpress.com/news/2027/6654/bahrain/1039273.html"
+     }
+    },
+    {
+     "label": "Qatar premium petrol, one litre",
+     "value": "QAR 2.00",
+     "change": "January, down QAR 0.05",
+     "source": {
+      "name": "Gulf Times",
+      "date": "2026-12-31",
+      "url": "https://www.gulf-times.com/article/741224/qatar/qatarenergy-announces-fuel-prices-for-2027"
+     }
+    },
+    {
+     "label": "Brent oil, one barrel",
+     "value": "$90.33",
+     "change": "last close of 2026",
+     "source": {
+      "name": "Global Oil Shock",
+      "date": "2027-01-01",
+      "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+     }
+    },
+    {
+     "label": "Abu Dhabi's solar goal for 2035",
+     "value": "35+ GW",
+     "change": "14 GW planned by 2030",
+     "source": {
+      "name": "pv magazine, on Now.Solar",
+      "date": "2026-12-30",
+      "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Gulf solar batteries are getting bigger",
+    "prefix": "",
+    "suffix": " GWh",
+    "note": "The Abu Dhabi battery is planned. The Saudi deals, for four sites, were signed in August. The Red Sea system is running.",
+    "source": {
+     "name": "pv magazine, on Now.Solar",
+     "date": "2026-12-30",
+     "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+    },
+    "bars": [
+     {
+      "label": "Abu Dhabi plan",
+      "value": 19,
+      "highlight": true
+     },
+     {
+      "label": "Saudi deals",
+      "value": 8,
+      "highlight": false
+     },
+     {
+      "label": "Red Sea, running",
+      "value": 1.2,
+      "highlight": false
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Saudi Arabia",
+      "title": "Twenty firms may compete for Saudi solar",
+      "summary": "In December, Saudi Arabia's power buyer accepted 20 developers for the next step on two solar plants. Together the plants are planned at 1.9 GW.",
+      "why": "No winner has been chosen yet. The sites are East Al-Amoah and Tumair, so job seekers can watch which firms make offers there.",
+      "sources": [
+       {
+        "name": "pv magazine, on Now.Solar",
+        "date": "2026-12-30",
+        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+       }
+      ]
+     },
+     {
+      "tag": "Qatar",
+      "title": "Gas buyers wait for word from Qatar",
+      "summary": "India's Petronet says QatarEnergy has told it nothing about gas cargoes from January. Italy's Edison has a notice that deliveries are disrupted until early May.",
+      "why": "Some gas still moves: Pakistan has five Qatari cargoes on its January schedule. Buyers need both working plants and safe ships.",
+      "sources": [
+       {
+        "name": "Business Line, on TradingView",
+        "date": "",
+        "url": "https://www.tradingview.com/news/moodys:849b4e44f31e6:0-no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/"
+       },
+       {
+        "name": "LNG Prime",
+        "date": "2026-12-21",
+        "url": "https://lngprime.com/middle-east/edison-says-qatarenergy-extends-force-majeure-until-early-may-2027/201903/"
+       },
+       {
+        "name": "Profit",
+        "date": "2026-12-29",
+        "url": "https://profit.pakistantoday.com.pk/2026/12/29/pakistan-to-receive-fourth-qatari-lng-cargo-in-december-six-more-shipments-scheduled-for-january"
+       }
+      ]
+     },
+     {
+      "tag": "Gulf oil",
+      "title": "Oil may get cheaper during 2027",
+      "summary": "The research firm Rystad Energy expects Brent oil to ease towards $80 a barrel in 2027. It says a price in the low $70s is possible by the end of the year.",
+      "why": "This is one company's forecast, not a fact. A new attack in the Gulf could change it quickly.",
+      "sources": [
+       {
+        "name": "Rystad Energy",
+        "date": "",
+        "url": "https://www.rystadenergy.com/news/energy-predictions-for-2027"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Saudi Arabia",
+      "title": "Red Sea solar and batteries fully running",
+      "summary": "The Red Sea project in Saudi Arabia reached full business operation in September. It has 358 MW of solar and about 1.2 GWh of batteries.",
+      "why": "It runs on its own separate grid. On such a grid, staff must balance supply and demand at every moment, so battery control skills count.",
+      "sources": [
+       {
+        "name": "pv magazine, on Now.Solar",
+        "date": "2026-12-30",
+        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Oman",
+      "title": "Oman opens wind and solar plants",
+      "summary": "Two wind farms and one solar plant are now running. Together they can send out 327 MW, and Petroleum Development Oman buys the power.",
+      "why": "The buyer produces oil and gas. This shows that fuel companies can also need people who know wind and solar.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-30",
+        "url": "https://www.saudigulfprojects.com/2026/12/riyah-1-riyah-2-north-oman-solar-327-mw-inaugurated-pdo-oqae-totalenergies/"
+       }
+      ]
+     },
+     {
+      "tag": "Kuwait",
+      "title": "Kuwait power and water plant gets funding",
+      "summary": "Lenders agreed to provide $3.66 billion for the next part of Az-Zour North. The gas plant is planned to supply more than 2,700 MW.",
+      "why": "It will also make drinking water from the sea. Full business operation is expected in 2029, so it cannot help next summer.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-10",
+        "url": "https://www.saudigulfprojects.com/2026/12/az-zour-north-phase-2-3-iwpp-financial-close-3-66-billion-acwa-kuwait/"
+       }
+      ]
+     },
+     {
+      "tag": "UAE",
+      "title": "Dubai picks Masdar for solar and batteries",
+      "summary": "Dubai's power authority chose Masdar's offer for the next part of its big solar park. The plan is 3.2 GW of solar and 9.6 GWh of batteries.",
+      "why": "The batteries could deliver full power for about six hours after sunset. Being chosen is a step before building starts.",
+      "sources": [
+       {
+        "name": "TaiyangNews",
+        "date": "2026-12-11",
+        "url": "https://taiyangnews.info/markets/solar-storage-project-secures-record-tariff"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Qatar",
+      "title": "Cloud giant rents Qatar data centre",
+      "summary": "In December, MEEZA signed a data centre lease worth QAR 444 million. The customer is a large global cloud company.",
+      "why": "A signed customer makes it easier to plan power and cooling. It also points to steady work for operating staff.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "",
+        "url": "https://www.saudigulfprojects.com/2026/12/meeza-qar-444-million-122-million-data-centre-lease-global-hyperscaler-qatar/"
+       }
+      ]
+     },
+     {
+      "tag": "UAE",
+      "title": "Abu Dhabi AI site tests first buildings",
+      "summary": "Khazna finished two buildings for the first 200 MW of its AI campus. The equipment is now being tested before use.",
+      "why": "The full campus is planned at 5 GW. Nuclear, solar and gas power are named as sources, but no shares are given.",
+      "sources": [
+       {
+        "name": "DC Market Insights",
+        "date": "2026-12-09",
+        "url": "https://www.dcmarketinsights.com/news/khazna-finishes-buildings-for-first-200-mw-at-uae-us-ai-campus-moves-to-commissioning"
+       }
+      ]
+     },
+     {
+      "tag": "Saudi Arabia",
+      "title": "Movable grid stations for Riyadh AI centres",
+      "summary": "Humain signed contracts for six movable substations and 318 km of cable. Substations change high voltage to a level the site can use.",
+      "why": "They let the centres start before permanent stations are ready. High-voltage and cable skills are central to this work.",
+      "sources": [
+       {
+        "name": "SaudiGulf Projects",
+        "date": "2026-12-18",
+        "url": "https://www.saudigulfprojects.com/2026/12/saudi-energy-pdc-solutions-valley-humain-ai-data-centers-mobile-substations-saudi-arabia/"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Goal for 2035",
+      "title": "Abu Dhabi wants far more solar power",
+      "summary": "In September, Abu Dhabi's power buyer raised its solar goal for 2035 to more than 35 GW. It also outlined up to 15 GW of storage.",
+      "why": "A goal is not a contract. But it tells workers that solar and battery skills should be needed there for many years.",
+      "sources": [
+       {
+        "name": "pv magazine, on Now.Solar",
+        "date": "2026-12-30",
+        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "First shipment 2027",
+      "title": "NEOM hydrogen plant nears first shipment",
+      "summary": "The Saudi plant is about 98% complete, says Acwa. It expects to ship the first ammonia made with clean power in May 2027.",
+      "why": "Hydrogen is hard to ship, so the plant turns it into ammonia. That work needs strict gas safety skills.",
+      "sources": [
+       {
+        "name": "Arab News",
+        "date": "2026-12-15",
+        "url": "https://www.arabnews.com/saudi-arabia/saudi-electricity-procurement-embraces-data-and-ai-3016545"
+       },
+       {
+        "name": "Technical Review Middle East",
+        "date": "2026-08-12",
+        "url": "https://technicalreviewmiddleeast.com/power-a-water/renewables/acwa-power-completes-us-8-5bn-neom-green-hydrogen-facility"
+       }
+      ]
+     },
+     {
+      "tag": "Planned",
+      "title": "Oman plans a solar cell factory",
+      "summary": "A factory for solar cells and panels is planned in Sohar, Oman. Its planned size is 6 GW, pv magazine reported in its review of 2026.",
+      "why": "The plan dates from July, and we found no start date. Factory work needs machine operators and quality staff, not only solar engineers.",
+      "sources": [
+       {
+        "name": "pv magazine, on Now.Solar",
+        "date": "2026-12-30",
+        "url": "https://now.solar/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage-pv-magazine-global/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Saudi Arabia",
+      "title": "Acwa looks for technical staff",
+      "summary": "The Saudi power company Acwa lists a technical hiring campaign for Saudi Arabia on its own job site.",
+      "why": "Apply on the company's site, not through agents who ask for money. We could not see a closing date, so check that it is still open.",
+      "sources": [
+       {
+        "name": "Acwa careers",
+        "date": "",
+        "url": "https://careers.acwapower.com/job/KSA-Technical-Recruitment-Campaign/1368514123/"
+       }
+      ]
+     },
+     {
+      "tag": "Qatar",
+      "title": "Qatar's skilled workers will need licences",
+      "summary": "Ministry of Labour decision No. 63 of 2026 sets licences for technical and skilled jobs. Workers in the covered trades must pass an exam, and a licence lasts five years.",
+      "why": "Employers get six months to follow the rule. Experts named electrical and cooling work as examples. We found no fee amount or full list of trades, so ask the ministry.",
+      "sources": [
+       {
+        "name": "Gulf Times",
+        "date": "2026-12-27",
+        "url": "https://www.gulf-times.com/article/740960/qatar/new-licensing-rules-set-to-improve-quality-and-safety-of-technical-workforce-experts"
+       },
+       {
+        "name": "Al-Sharq",
+        "date": "2026-10-25",
+        "url": "https://al-sharq.com/article/25/10/2026/%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-3-%D8%B4%D8%B1%D9%88%D8%B7-%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%A7%D9%84%D8%AD%D8%B1%D9%81%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D8%B7%D8%B1"
+       }
+      ]
+     },
+     {
+      "tag": "Saudi Arabia",
+      "title": "More engineering jobs reserved for Saudis",
+      "summary": "Saudis must hold 30% of listed engineering jobs in firms with five or more such workers. Their pay must be at least SAR 8,000 a month.",
+      "why": "The rule asks for accreditation from the Saudi Council of Engineers. Check your job title and papers with the council before you accept an offer.",
+      "sources": [
+       {
+        "name": "Saudi Press Agency",
+        "date": "2026-01-04",
+        "url": "https://www.spa.gov.sa/en/w2481165"
+       },
+       {
+        "name": "KPMG",
+        "date": "2026-01-15",
+        "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-012.html"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Oman",
+      "title": "Oman links energy work permits to licences",
+      "summary": "Under a rule set for 1 June, many energy and mining workers need a professional licence. Electricians, welders and maintenance technicians are on the list.",
+      "why": "Without it, a permit for a listed job will not be given or renewed. Ask the employer to confirm the current rule and licence step in writing.",
+      "sources": [
+       {
+        "name": "The Arabian Stories",
+        "date": "2026-05-24",
+        "url": "https://www.thearabianstories.com/2026/05/24/oman-to-enforce-mandatory-professional-licences-for-energy-mining-sector-workers-from-june-1-2026/"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Pay",
+      "title": "Small pay rises expected in 2027",
+      "summary": "Recruiter Cooper Fitch expects average pay to rise 3.1% in Saudi Arabia and 2.8% in the UAE.",
+      "why": "The figures cover many kinds of work, not only energy. In the UAE, engineering and technical jobs are among the hardest to fill.",
+      "sources": [
+       {
+        "name": "EnterpriseAM",
+        "date": "2026-11-27",
+        "url": "https://enterpriseam.com/uae/2026/11/27/hiring-is-likely-to-pick-up-next-year-but-most-are-rebuilding-not-expanding/"
+       },
+       {
+        "name": "Khaleej Times",
+        "date": "2026-11-16",
+        "url": "https://www.khaleejtimes.com/business/uae-employers-plan-28-pay-rises-in-2027-but-hiring-appetite-cools"
+       }
+      ],
+      "background": true
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Solar in hot, dusty places",
+    "title": "keep the inverter cool in summer",
+    "steps": [
+     "Find the heat limit in the inverter's data sheet. Above that temperature, it lowers its own output to protect itself. Note how much power it loses for each extra degree.",
+     "Example: a 100 kW inverter works fully up to 45°C and then loses 2% per degree. At 50°C it loses 5 × 2 = 10%, so it gives 90 kW. In 3 such hours at full sun, 10 × 3 = 30 kWh is lost.",
+     "Put the inverter in the shade with free space around it, and never in a closed box. Clean its air filters often, because dust blocks cooling. Switch off and lock the power first, and follow the maker's manual and local rules."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "gcc",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "Houthi warning covers seven Saudi ports",

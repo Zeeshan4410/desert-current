@@ -2,6 +2,371 @@
  "editions": [
   {
    "place": "india",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:56:14+03:00",
+   "headline": "India's power use rises 7.4% in December",
+   "standfirst": "Businesses and factories used more power, and a cold wave forecast for early January may push demand up again.",
+   "lead": {
+    "paras": [
+     "India used 147.20 billion units of electricity in December, the news agency PTI reports. That is 7.4% more than a year earlier. The highest demand was 253.06 GW, up from 241.20 GW in December 2025.",
+     "Experts say business and industry are behind the growth. Water heaters and room heaters were used less, because the cold came late in the north. The power ministry expects demand to reach 300 GW in summer 2027, partly because of electric cars and data centres."
+    ],
+    "sources": [
+     {
+      "name": "Business Standard, PTI",
+      "date": "2027-01-01",
+      "url": "https://www.business-standard.com/economy/news/india-s-power-consumption-rises-7-4-to-147-20-billion-units-in-december-127010100726_1.html"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Power used in December, billion units",
+     "value": "147.20",
+     "change": "up 7.4% in a year",
+     "source": {
+      "name": "Business Standard, PTI",
+      "date": "2027-01-01",
+      "url": "https://www.business-standard.com/economy/news/india-s-power-consumption-rises-7-4-to-147-20-billion-units-in-december-127010100726_1.html"
+     }
+    },
+    {
+     "label": "Highest power demand in December",
+     "value": "253.06 GW",
+     "change": "was 241.20 GW in 2025",
+     "source": {
+      "name": "Business Standard, PTI",
+      "date": "2027-01-01",
+      "url": "https://www.business-standard.com/economy/news/india-s-power-consumption-rises-7-4-to-147-20-billion-units-in-december-127010100726_1.html"
+     }
+    },
+    {
+     "label": "Power exchange price, one unit (kWh)",
+     "value": "₹4.09",
+     "change": "November, up 33% yearly",
+     "source": {
+      "name": "Saur Energy",
+      "date": "2026-12-04",
+      "url": "https://www.saurenergy.com/solar-energy-news/nov-2026-update-higher-power-demand-pushes-iex-dam-prices-up-33-rtm-up-24-12864494"
+     }
+    },
+    {
+     "label": "Solar power installed",
+     "value": "180.54 GW",
+     "change": "total on 30 November",
+     "source": {
+      "name": "DD News, energy ministry review",
+      "date": "2026-12-25",
+      "url": "https://ddnews.gov.in/en/new-renewable-energy-ministry-year-end-review-2026-india-crosses-300-gw-non-fossil-energy-capacity-milestone-renewable-capacity-reaches-309-70-gw-in-2026/"
+     }
+    }
+   ],
+   "chart": {
+    "title": "Winter demand is close to the record",
+    "prefix": "",
+    "suffix": " GW",
+    "note": "Highest power demand in each month. The record was set in May 2026.",
+    "source": {
+     "name": "Business Standard, PTI",
+     "date": "2027-01-01",
+     "url": "https://www.business-standard.com/economy/news/india-s-power-consumption-rises-7-4-to-147-20-billion-units-in-december-127010100726_1.html"
+    },
+    "bars": [
+     {
+      "label": "Dec 2025",
+      "value": 241.2,
+      "highlight": false
+     },
+     {
+      "label": "May 2026",
+      "value": 270.82,
+      "highlight": false
+     },
+     {
+      "label": "Dec 2026",
+      "value": 253.06,
+      "highlight": true
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Gas imports",
+      "title": "India's gas buyer waits for Qatar",
+      "summary": "Petronet LNG says QatarEnergy has not told it about gas shipments from January 2027. Qatar had said it could not meet its supply duty until 31 December.",
+      "why": "Italy's Edison has been told that its own supply is affected until early May. Gas users in India should have a plan for late deliveries.",
+      "sources": [
+       {
+        "name": "Business Line, on TradingView",
+        "date": "",
+        "url": "https://www.tradingview.com/news/moodys:849b4e44f31e6:0-no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/"
+       },
+       {
+        "name": "LNG Prime",
+        "date": "2026-12-21",
+        "url": "https://lngprime.com/middle-east/edison-says-qatarenergy-extends-force-majeure-until-early-may-2027/201903/"
+       }
+      ]
+     },
+     {
+      "tag": "Batteries, draft rule",
+      "title": "Battery aid may require Indian parts",
+      "summary": "A draft plan for ₹14,500 crore of battery support would ask for at least 40% Indian-made content by cost. Imported cells would still be allowed, Wattscape reports.",
+      "why": "Makers of containers, electrical parts and control software could gain. Wattscape found no official copy, so the details may change.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-31",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     },
+     {
+      "tag": "Grid",
+      "title": "Regulator reopens four battery grid requests",
+      "summary": "The power regulator CERC has cancelled the closing of grid requests from four battery developers. They now have 7 working days to fix small gaps in their papers.",
+      "why": "The grid company must then deal with the requests within a month. Check every paper before you apply, because small gaps can cost much time.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-31",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Grid, planned",
+      "title": "Karnataka grid station will get stronger",
+      "summary": "POWERGRID will add three large transformers at Tumkur-II in Karnataka. The work is planned to take 36 months and should help connect 2.7 GW of renewable power.",
+      "why": "The regulator CERC has accepted the yearly charge for the work. Solar and wind plants are of little use if the grid cannot carry their power.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-31",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     },
+     {
+      "tag": "Running",
+      "title": "NTPC starts more wind power in Gujarat",
+      "summary": "A unit of NTPC Green started selling power from another 15.75 MW of its Vanki wind project on 31 December. The project is in Kutch.",
+      "why": "Large wind farms often open in small steps like this one. Each step needs its own tests, so start-up engineers stay busy for months.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-31",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     },
+     {
+      "tag": "Bids invited",
+      "title": "SECI plans 6 GW solar with storage",
+      "summary": "SECI has invited bids for 6,000 MW of solar with 24,000 MWh of storage. The plants must give power at peak hours.",
+      "why": "That is four hours of storage for each MW. More Indian projects now join solar and batteries, so engineers should learn both.",
+      "sources": [
+       {
+        "name": "SolarQuarter",
+        "date": "2026-12-07",
+        "url": "https://solarquarter.com/2026/12/07/seci-issues-tender-for-6000-mw-24000-mwh-solar-projects-with-assured-peak-power-supply-across-india/"
+       }
+      ]
+     },
+     {
+      "tag": "Running",
+      "title": "New solar plants open in Maharashtra",
+      "summary": "Ceigall India has started solar projects with a total of 23 MW in Maharashtra, SolarQuarter reports.",
+      "why": "Small plants spread across a state still need regular cleaning, checks and repairs. That can mean work closer to home.",
+      "sources": [
+       {
+        "name": "SolarQuarter",
+        "date": "2026-12-15",
+        "url": "https://solarquarter.com/2026/12/15/ceigall-india-commissions-23-mw-solar-projects-in-maharashtra/"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Data centres",
+      "title": "Solar maker puts money into data centres",
+      "summary": "The board of Waaree Energies has approved ₹400 crore more for its green data centre company. Waaree is known for making solar panels.",
+      "why": "It shows that solar firms see data centres as customers and as a business. The report gives no site or size.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-30",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     },
+     {
+      "tag": "Data centres",
+      "title": "Tata Power prepares for data centres",
+      "summary": "Tata Power is building up a list of possible data centre projects in India. One report puts it at 3.8 GW and links it to the AI boom.",
+      "why": "Possible projects are not signed or built projects. These centres need power day and night, so grid links and storage skills count.",
+      "sources": [
+       {
+        "name": "Power Technology",
+        "date": "",
+        "url": "https://www.power-technology.com/news/tata-power-india-data-centre-pipeline/"
+       },
+       {
+        "name": "Convergence Now",
+        "date": "",
+        "url": "https://www.convergence-now.com/artificial-intelligence/tata-power-builds-3-8-gw-data-centre-pipeline-as-indias-ai-boom-drives-power-demand/"
+       }
+      ]
+     },
+     {
+      "tag": "Power demand",
+      "title": "Computer centres may need 26 GW",
+      "summary": "The Power Ministry expects computer centres to add 26.3 GW of demand by 2031-32. Its earlier estimate was 13.56 GW.",
+      "why": "This is a forecast based on projects reported by states. India's grid chief warned that fast changes in this demand could make the grid less stable.",
+      "sources": [
+       {
+        "name": "Energetica India",
+        "date": "2026-07-28",
+        "url": "https://energetica-india.net/news/indias-ai-data-centre-boom-set-to-add-263-gw-load-raising-grid-stability-concerns"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "next": [
+     {
+      "tag": "New support plan",
+      "title": "New support for clean hydrogen",
+      "summary": "The renewable energy ministry MNRE has published a new round of support worth ₹1,206 crore. Hydrogen makers would get ₹50 for each kilogram in the first year, and less in the next two.",
+      "why": "The state company SECI will serve applicants in the order they apply. Plants must start within two years of winning support, or by December 2030.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-31",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     },
+     {
+      "tag": "Model approved",
+      "title": "Adani's 5 MW wind turbine is approved",
+      "summary": "India has put a 5 MW wind turbine from Adani Wind on its official approved list. A test model stands at Mundra, and a German partner helped to design it.",
+      "why": "Adani Wind says it has orders for about 1,000 MW but does not name the buyers. Larger turbines need bigger cranes, wider roads and trained crews.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-31",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     },
+     {
+      "tag": "Approved plan",
+      "title": "Floating solar with batteries included",
+      "summary": "A national scheme will support 5,000 MW of solar panels on water. The plan includes at least two hours of storage.",
+      "why": "The government approved ₹5,070 crore in July. Floating plants save land, but engineers must also plan for anchors, waves and wet cables.",
+      "sources": [
+       {
+        "name": "DD News, energy ministry review",
+        "date": "2026-12-25",
+        "url": "https://ddnews.gov.in/en/new-renewable-energy-ministry-year-end-review-2026-india-crosses-300-gw-non-fossil-energy-capacity-milestone-renewable-capacity-reaches-309-70-gw-in-2026/"
+       }
+      ],
+      "background": true
+     }
+    ],
+    "career": [
+     {
+      "tag": "Jobs",
+      "title": "Gujarat grid plan may bring 3,000 jobs",
+      "summary": "Rajesh Power Services has signed an early agreement with Gujarat for grid work, Wattscape reports. It covers underground cables, covered wires and batteries, with about 3,000 jobs expected.",
+      "why": "Such agreements do not always become projects. But cable joining and testing are useful skills wherever cities move power lines underground.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-29",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Battery cell factories hire slowly",
+      "summary": "Firms in India's battery cell support scheme had created 1,371 direct jobs by 31 October, the heavy industries ministry says. Only Ola's factory is making cells so far.",
+      "why": "Reliance and ACC have not opened their factories yet. Watch their career pages, because new plants usually hire before they start.",
+      "sources": [
+       {
+        "name": "Wattscape",
+        "date": "2026-12-29",
+        "url": "https://wattscape.in/renewable-energy-news-india/2026-12/"
+       }
+      ]
+     },
+     {
+      "tag": "Pay",
+      "title": "Power Grid will hire through GATE",
+      "summary": "Power Grid will choose trainee engineers by their GATE 2027 scores. It estimates a yearly package of ₹11 lakh in training and ₹22.5 lakh afterwards.",
+      "why": "GATE registration has closed. If you registered, watch powergrid.in; applications may open in March or April. Read the three-year service bond first.",
+      "sources": [
+       {
+        "name": "Power Grid, official notice",
+        "date": "2026-09-24",
+        "url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/ET2027_Detailed_Advertisement_For%20Website.pdf"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Training",
+      "title": "Suryamitra trains rooftop solar technicians",
+      "summary": "This 600-hour government course includes a place to stay. It takes people with an ITI certificate or diploma, not degree holders.",
+      "why": "By November about 70,525 people had been trained and 37,351 had found work. Ask your centre about its own job results before you join.",
+      "sources": [
+       {
+        "name": "National Institute of Solar Energy",
+        "date": "",
+        "url": "https://suryamitra.nise.res.in/info/About-Suryamitra.html"
+       },
+       {
+        "name": "DD News, energy ministry review",
+        "date": "2026-12-25",
+        "url": "https://ddnews.gov.in/en/new-renewable-energy-ministry-year-end-review-2026-india-crosses-300-gw-non-fossil-energy-capacity-milestone-renewable-capacity-reaches-309-70-gw-in-2026/"
+       }
+      ]
+     },
+     {
+      "tag": "Certificates",
+      "title": "Check your state's electrical licence rules",
+      "summary": "States run their own licensing boards. In Kerala, a top-grade supervisor needs an electrical degree with one year's experience, or a diploma with three years.",
+      "why": "Kerala's rule book notes that national safety rules require a licensed contractor for installation work. Ask your own state's electrical inspectorate, because its rules may be different.",
+      "sources": [
+       {
+        "name": "Kerala licensing rules, 2020",
+        "date": "",
+        "url": "https://www.dei.kerala.gov.in/storage/downloads/pdfs/uxEaT4OcneUqQ51qF5OWp1S5ziMWhMgBndfjYOKC.pdf"
+       }
+      ],
+      "background": true
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Rooftop solar design",
+    "title": "match the inverter to the panels",
+    "steps": [
+     "Add up the power of all the panels. Then divide it by the inverter's power. Designers often accept a result a little above 1, because panels rarely give their full power on a hot roof.",
+     "Example: 12 panels of 550 W give 12 × 550 = 6,600 W, or 6.6 kW. With a 5.5 kW inverter, 6.6 ÷ 5.5 = 1.2. At 60°C the cells are 35 degrees above the test level of 25°C. If they lose 0.35% per degree, 35 × 0.35 = 12.25%. So 6.6 × 0.8775 = about 5.8 kW, and the inverter cuts only a little.",
+     "Check the inverter's data sheet for its highest panel power, voltage and current. Never go above them. Place it in the shade with fresh air, because a hot inverter lowers its power. Follow the maker's manual and local safety rules."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "india",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "Four firms win big battery auction",

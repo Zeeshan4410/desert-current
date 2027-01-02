@@ -2,6 +2,364 @@
  "editions": [
   {
    "place": "china",
+   "date": "2027-01-02",
+   "updated": "2027-01-02T06:56:03+03:00",
+   "headline": "China wants far more water batteries",
+   "standfirst": "A new national plan aims for about 160 GW by 2030, more than double the total at the end of 2025.",
+   "lead": {
+    "paras": [
+     "China's National Energy Administration published new guidance on pumped storage on 30 December. These plants work like water batteries. They pump water uphill when power is plentiful and make electricity when it flows back down.",
+     "The goal is about 160 GW by 2030. At the end of 2025, China had 65.94 GW working. New plants should normally store at least 6 hours of power, and 8 hours or more where the site allows it. One expert says such plants take 6 to 8 years to build."
+    ],
+    "sources": [
+     {
+      "name": "Jiemian, via Sina",
+      "date": "2027-01-01",
+      "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+     }
+    ]
+   },
+   "numbers": [
+    {
+     "label": "Water battery goal for 2030",
+     "value": "160 GW",
+     "change": "about; 65.94 GW in 2025",
+     "source": {
+      "name": "Jiemian, via Sina",
+      "date": "2027-01-01",
+      "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+     }
+    },
+    {
+     "label": "Coal at Qinhuangdao port, one tonne",
+     "value": "¥1,075",
+     "change": "18 December, up ¥40 weekly",
+     "source": {
+      "name": "Shanghai Metals Market",
+      "date": "2026-12-25",
+      "url": "https://news.metal.com/newscontent/2QH2BIGTFSDIKIZG3SOYRSL7P3L3QVYBFFIF4XQ-smm-analysis-cold-waves-lift-coal-prices-and-power-demand-but-spot-power-prices-diverge-across-china"
+     }
+    },
+    {
+     "label": "Gas arriving by ship, per MMBtu",
+     "value": "$21.20",
+     "change": "down 13.5% in a week",
+     "source": {
+      "name": "Shanghai Metals Market",
+      "date": "2026-12-25",
+      "url": "https://news.metal.com/newscontent/2QH2BIGTFSDIKIZG3SOYRSL7P3L3QVYBFFIF4XQ-smm-analysis-cold-waves-lift-coal-prices-and-power-demand-but-spot-power-prices-diverge-across-china"
+     }
+    },
+    {
+     "label": "Solar panels for big plants, per watt",
+     "value": "¥0.65-0.71",
+     "change": "stable, 17-23 December",
+     "source": {
+      "name": "InfoLink",
+      "date": "2026-12-23",
+      "url": "https://www.infolink-group.com/energy-article/pv-spot-price-20261223"
+     }
+    }
+   ],
+   "chart": {
+    "title": "China plans much more water storage",
+    "prefix": "",
+    "suffix": " GW",
+    "note": "Power of pumped storage plants. The 2025 figure is for plants already running; the 2030 figure is a goal.",
+    "source": {
+     "name": "Jiemian, via Sina",
+     "date": "2027-01-01",
+     "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+    },
+    "bars": [
+     {
+      "label": "End of 2025",
+      "value": 65.94,
+      "highlight": false
+     },
+     {
+      "label": "Goal for 2030",
+      "value": 160,
+      "highlight": true
+     }
+    ]
+   },
+   "sections": {
+    "news": [
+     {
+      "tag": "Batteries",
+      "title": "Hebei starts paying grid batteries",
+      "summary": "From January, Hebei province pays separate grid batteries for the power they keep ready. The base rate is 200 yuan per kW a year.",
+      "why": "Longer storage earns more. Shanghai Metals Market works out about 67 yuan per kW a year for a two-hour battery and 200 for a 6-hour one, before deductions.",
+      "sources": [
+       {
+        "name": "Shanghai Metals Market",
+        "date": "2026-12-25",
+        "url": "https://news.metal.com/newscontent/2QH2BIGTFSDIKIZG3SOYRSL7P3L3QVYBFFIF4XQ-smm-analysis-cold-waves-lift-coal-prices-and-power-demand-but-spot-power-prices-diverge-across-china"
+       }
+      ]
+     },
+     {
+      "tag": "Batteries",
+      "title": "Battery factory plans pass 2025 output",
+      "summary": "From January to July 2026, 100 battery factory expansions were signed, IntelliNews reports. They plan about 2,609 GWh a year. All of 2025's output was 1,756 GWh.",
+      "why": "The industry ministry promises to control capacity in solar and batteries, but has given no limit or deadline. Ask a supplier if its new factory is already running.",
+      "sources": [
+       {
+        "name": "IntelliNews",
+        "date": "2026-12-28",
+        "url": "https://www.intellinews.com/chinas-solar-and-battery-squeeze-starts-on-january-1-before-beijing-has-written-a-single-quota/"
+       }
+      ]
+     },
+     {
+      "tag": "Power grid",
+      "title": "Grid rules now name batteries separately",
+      "summary": "Revised national rules on how power plants work with the grid began on 1 January. Battery operators must report details such as capacity, charging speed and ageing, ESG News reports.",
+      "why": "This is a different rule from the one on fair grid connection. Battery teams will need careful measurements and records from the first day.",
+      "sources": [
+       {
+        "name": "ESG News",
+        "date": "2026-12-23",
+        "url": "https://esgnews.com/china-grid-connection-rules-batteries-ev-chargers/"
+       }
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "tag": "Completed",
+      "title": "State Grid finishes 54 winter projects",
+      "summary": "State Grid says all 54 of its key grid projects for this winter were finished and working by 31 December. They are spread across 18 provincial companies.",
+      "why": "Winter demand set a new winter record on 15 December. The new equipment should carry more clean power and help regions support each other.",
+      "sources": [
+       {
+        "name": "Huxiu, citing State Grid",
+        "date": "2026-12-31",
+        "url": "https://huxiu.com/moment/1309342.html"
+       },
+       {
+        "name": "Shanghai Metals Market",
+        "date": "2026-12-25",
+        "url": "https://news.metal.com/newscontent/2QH2BIGTFSDIKIZG3SOYRSL7P3L3QVYBFFIF4XQ-smm-analysis-cold-waves-lift-coal-prices-and-power-demand-but-spot-power-prices-diverge-across-china"
+       }
+      ]
+     },
+     {
+      "tag": "Connected",
+      "title": "Large grid-supporting wind farm is connected",
+      "summary": "A \"grid-forming\" wind project now has all its turbines connected and making power. The Paper calls it China's largest of this kind.",
+      "why": "Most wind turbines follow the grid's voltage. Grid-forming equipment helps to hold it steady, which matters more as coal plants run less.",
+      "sources": [
+       {
+        "name": "The Paper",
+        "date": "",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34817265"
+       }
+      ]
+     },
+     {
+      "tag": "Under construction",
+      "title": "Guangdong starts a giant water battery",
+      "summary": "Building began on 30 December at Xinfeng in Shaoguan. The 1,200 MW plant will pump water uphill, then make power when it runs down. Full operation is expected in 2031.",
+      "why": "It can run at full power for up to 15 hours, far longer than most batteries. The planned cost is nearly 7.4 billion yuan.",
+      "sources": [
+       {
+        "name": "21jingji",
+        "date": "2026-12-30",
+        "url": "https://m.21jingji.com/article/20261230/herald/75cb2d7b7ce1264ca801cea7a05ecb9a.html"
+       }
+      ]
+     },
+     {
+      "tag": "Under construction",
+      "title": "Hainan reactor building nears tests",
+      "summary": "The outer dome of Changjiang nuclear unit 4 was finished on 1 December. Tests of its systems, first cold and then hot, come next.",
+      "why": "China has 61 reactors running and 36 being built, UN nuclear agency data show. That means steady work for welders, testers and control engineers.",
+      "sources": [
+       {
+        "name": "NucNet",
+        "date": "2026-12-10",
+        "url": "https://www.nucnet.org/news/china-announces-milestones-for-hualong-one-nuclear-plant-projects-12-4-2026"
+       }
+      ]
+     }
+    ],
+    "ai": [
+     {
+      "tag": "Power grid",
+      "title": "Southern grid company shows its AI",
+      "summary": "China Southern Power Grid showed its AI tools for electricity at the 2026 World AI Conference, a company statement says.",
+      "why": "A show is not a test. Ask where an AI tool is already used, and who checked the results.",
+      "sources": [
+       {
+        "name": "PR Newswire Asia",
+        "date": "",
+        "url": "https://www.prnasia.com/story/541504-1.shtml"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Data centres",
+      "title": "Inner Mongolia's AI centres wait for power",
+      "summary": "Research firm SemiAnalysis estimates 34 GW of computer centres are committed in Inner Mongolia. Only about 4 GW has been delivered.",
+      "why": "The region makes plenty of power, but substations near the sites are almost full. Grid connection skills may be needed more than new power plants.",
+      "sources": [
+       {
+        "name": "SemiAnalysis",
+        "date": "2026-12-20",
+        "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias"
+       }
+      ]
+     }
+    ],
+    "next": [
+     {
+      "tag": "Targets for 2030",
+      "title": "Water batteries must become more flexible",
+      "summary": "China's new guidance also sets technical targets for pumped storage by 2030. At least 84% of the energy put in should come back out as electricity.",
+      "why": "Machines should also run steadily at very low power. That helps when wind and sun change quickly through the day.",
+      "sources": [
+       {
+        "name": "Jiemian, via Sina",
+        "date": "2027-01-01",
+        "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+       }
+      ]
+     },
+     {
+      "tag": "Now running",
+      "title": "Giant liquid battery goes online",
+      "summary": "China has put a very large vanadium flow battery into service. Interesting Engineering calls it the world's first at gigawatt-hour size.",
+      "why": "A flow battery keeps its energy in tanks of liquid. Bigger tanks can mean longer hours, but the system needs much more space than lithium.",
+      "sources": [
+       {
+        "name": "Interesting Engineering",
+        "date": "",
+        "url": "https://interestingengineering.com/energy/worlds-largest-vanadium-flow-battery"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Early stage",
+      "title": "Solid-state batteries get a safety standard",
+      "summary": "Work on a national safety standard began in Beijing on 10 December. Solid-state batteries replace the liquid inside with solid material. CATL and BYD joined the meeting.",
+      "why": "Writing it is planned to take 15 months. Until then, makers may use different tests, so compare their safety claims with care.",
+      "sources": [
+       {
+        "name": "BigGo Finance",
+        "date": "2026-12-12",
+        "url": "https://finance.biggo.com/news/ea89dd52-2dd1-4358-8502-608549ffe74c"
+       }
+      ]
+     }
+    ],
+    "career": [
+     {
+      "tag": "Skills",
+      "title": "Water battery plants need years of work",
+      "summary": "China has more than 200 GW of pumped storage approved or being built. An industry expert says one plant takes 6 to 8 years to build.",
+      "why": "Such work uses tunnel, dam, turbine and high-voltage skills. The report gives no job numbers, so check the plant owners' own career pages.",
+      "sources": [
+       {
+        "name": "Jiemian, via Sina",
+        "date": "2027-01-01",
+        "url": "https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4290593.shtml"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Chinese firms look for staff abroad",
+      "summary": "BYD, a Chinese maker of electric cars and batteries, plans to hire 40,000 local staff in Europe, a senior manager says. Solar and battery firm Sungrow lists hiring contacts for five world regions.",
+      "why": "Engineers outside China can look for work with Chinese firms near home. Apply only through the company's own page.",
+      "sources": [
+       {
+        "name": "The Star, citing Bloomberg",
+        "date": "2026-12-30",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/30/europe-expansion-to-test-byd-in-house-playbook"
+       },
+       {
+        "name": "Sungrow careers page",
+        "date": "",
+        "url": "https://www.sungrowpower.com/en/about/career"
+       }
+      ]
+     },
+     {
+      "tag": "Jobs",
+      "title": "Solar cuts staff while CATL hires",
+      "summary": "Five big solar makers had 40,589 fewer workers at the end of 2025 than a year before. Battery maker CATL is offering over 6,000 jobs to 2027 graduates.",
+      "why": "Solar factory skills in quality and automation can also fit battery work. CATL's notice covers people with overseas degrees. Check open roles at Talent.CATL.com.",
+      "sources": [
+       {
+        "name": "Reuters, via The Edge",
+        "date": "2026-10-14",
+        "url": "https://theedgemalaysia.com/node/821829"
+       },
+       {
+        "name": "Tianjin University careers",
+        "date": "",
+        "url": "https://job.tju.edu.cn/recruitment/content/type/2/id/6139.html"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Certificates",
+      "title": "How to become a registered electrical engineer",
+      "summary": "China has two exams: a basic one, then a professional one. With an electrical engineering degree you need 4 or 5 years of design work before the second.",
+      "why": "Foreign engineers may apply if they live or work in a free trade zone. The 2026 exams were on 31 October and 1 November, with sign-up in August. Watch www.pqrc.org.cn for 2027.",
+      "sources": [
+       {
+        "name": "Beijing exam notice",
+        "date": "",
+        "url": "https://rsj.beijing.gov.cn/ywsite/bjpta/zcwj/2026zc/202608/P020260810499193004850.pdf"
+       },
+       {
+        "name": "Hubei exam office",
+        "date": "2026-08-04",
+        "url": "https://rst.hubei.gov.cn/hbrsksw/zyjslks/zyjsry/2026ks/2026kcsjzcgcs/202608/t20260804_5988526.shtml"
+       }
+      ],
+      "background": true
+     },
+     {
+      "tag": "Pay",
+      "title": "Power pay depends on the employer",
+      "summary": "Power, heat, gas and water workers averaged 160,897 yuan in 2025 outside private firms. In private firms the average was 66,451 yuan.",
+      "why": "These are yearly averages for all jobs, not only engineers. State Grid takes graduates through zhaopin.sgcc.com.cn, and its notice says no fee is charged.",
+      "sources": [
+       {
+        "name": "National Bureau of Statistics",
+        "date": "2026-05-15",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+       },
+       {
+        "name": "State Grid notice, via NetEase",
+        "date": "2026-11-18",
+        "url": "https://www.163.com/dy/article/LC1B39J80514S0EB.html"
+       }
+      ],
+      "background": true
+     }
+    ]
+   },
+   "skill": {
+    "topic": "Choosing Chinese solar and battery equipment",
+    "title": "check that battery and inverter match",
+    "steps": [
+     "Ask the inverter maker for its list of approved batteries. Find your exact battery model and software version on it. Then compare the voltage range and the data cable type on both data sheets.",
+     "Check the current. Example: a battery has 16 cells of 3.2 V, so 16 × 3.2 = 51.2 V. At 5 kW the current is 5,000 ÷ 51.2 = about 98 A. If the battery allows 100 A, there is almost no spare room. Two batteries side by side would carry about 49 A each.",
+     "Ask who answers if the two do not work together, and get it in writing. Test charging, discharging and a power cut before you pay the last part. Use a trained electrician, and follow local rules and the maker's manual."
+    ],
+    "paper": null
+   }
+  },
+  {
+   "place": "china",
    "date": "2027-01-01",
    "updated": "2027-01-01T06:50:02+03:00",
    "headline": "China's new grid connection rules begin",
