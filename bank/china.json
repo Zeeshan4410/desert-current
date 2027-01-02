@@ -1,0 +1,570 @@
+{
+ "place": "china",
+ "made": "2027-01-02",
+ "topic": "Running a battery storage plant",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Approved",
+    "title": "Two long power lines to Sichuan approved",
+    "summary": "China's planning agency has approved two very high voltage lines from Xinjiang and Gansu to Sichuan. Together they should carry about 72 billion kWh of clean power a year.",
+    "why": "Building is expected to start in 2027 and finish in 2029. That points to work on towers, lines and converter stations. The planned cost is about 54.3 billion yuan.",
+    "sources": [
+     {
+      "name": "Science and Technology Daily",
+      "date": "2026-12-10",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/10/content_627413.html"
+     }
+    ]
+   },
+   {
+    "tag": "Connected",
+    "title": "Far offshore wind farm reaches full power",
+    "summary": "All 500 MW of China Huadian's Sanshandao 6 wind farm, off Yangjiang in Guangdong, is now connected. Its farthest turbine stands 89 km from shore.",
+    "why": "State media call it the farthest from shore in China so far. It shares a sea substation and cables with nearby wind farms, which means less equipment to build and look after.",
+    "sources": [
+     {
+      "name": "Science and Technology Daily",
+      "date": "2026-12-10",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/10/content_627925.html"
+     }
+    ]
+   },
+   {
+    "tag": "Connected",
+    "title": "Solar and wind join a hydro river",
+    "summary": "The 1,170 MW Zhalashan solar plant is running at full power by the Yalong River in Sichuan. At the Maoniushan wind farm, part of the same river project, the first 64 turbines are turning.",
+    "why": "Dams can hold back water when sun and wind are strong, then release it later. Teams that understand all three kinds of plant will be useful here.",
+    "sources": [
+     {
+      "name": "Interesting Engineering",
+      "date": "2026-12-28",
+      "url": "https://interestingengineering.com/energy/chinas-water-battery-powers-million-homes"
+     }
+    ]
+   },
+   {
+    "tag": "Being tested",
+    "title": "Yunnan connects its big liquid battery",
+    "summary": "The 100 MW Baohua battery plant in Huaping joined the grid on 28 November. It stores energy in tanks of vanadium liquid and can run for 4 hours at full power.",
+    "why": "It is designed to help restart a local grid after a blackout. Tests were still to follow, and the owner aimed for normal operation by the end of 2026.",
+    "sources": [
+     {
+      "name": "Science and Technology Daily",
+      "date": "2026-11-29",
+      "url": "https://www.stdaily.com/web/gdxw/2026-11/29/content_621253.html"
+     },
+     {
+      "name": "Battery Online",
+      "date": "2026-12-20",
+      "url": "https://www.btyol.com/battery/m1x261220583.html"
+     }
+    ]
+   },
+   {
+    "tag": "Under construction",
+    "title": "Coal group builds green ammonia plant",
+    "summary": "China Coal began building a 5.4 billion yuan plant in Ordos, Inner Mongolia, on 17 December. It will make hydrogen with renewable power and turn it into ammonia.",
+    "why": "The first part should make about 150,000 tonnes of ammonia a year. Ammonia is easier to ship than hydrogen, but it is toxic, so safety training matters.",
+    "sources": [
+     {
+      "name": "Hydrogen Insight",
+      "date": "2026-12-22",
+      "url": "https://www.hydrogeninsight.com/production/chinese-coal-giant-begins-construction-of-806m-green-ammonia-project-in-inner-mongolia/2-1-2092285"
+     }
+    ]
+   },
+   {
+    "tag": "Approved",
+    "title": "China approves eight more reactors",
+    "summary": "In July, China's government approved eight nuclear reactors at four sites: in Zhejiang, Guangdong, Liaoning and Shandong. News site The Paper estimates a cost above 170 billion yuan.",
+    "why": "Approval comes before building, and a reactor takes years. Liaoning's Zhuanghe and Shandong's Laiyang are first-phase sites, so many kinds of worker may be needed there.",
+    "sources": [
+     {
+      "name": "The Paper, via Sina",
+      "date": "2026-07-31",
+      "url": "https://finance.sina.com.cn/jjxw/2026-07-31/doc-iniktcvc4386943.shtml"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Announced",
+    "title": "Sinopec launches long hydrogen pipeline project",
+    "summary": "Sinopec has announced the start of a project to make hydrogen in Ulanqab, Inner Mongolia. An 805 km pipeline would carry it through Hebei and Tianjin to Beijing.",
+    "why": "Oil refineries already need hydrogen, so buyers exist from the start. The report gives no cost or finishing date, so treat it as an early project.",
+    "sources": [
+     {
+      "name": "Pipeline & Gas Journal",
+      "date": "2026-11-30",
+      "url": "https://pgjonline.com/news/2026/november/500-mile-hydrogen-pipeline-sinopec-announces-start-of-ulanqab-green-hydrogen-project"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "ai": [
+   {
+    "tag": "Data centres",
+    "title": "New transformer type targets AI computers",
+    "summary": "Chinese maker TBEA says it now mass-produces an electronic transformer for computer centres. It turns 10,000 V grid power directly into the 800 V direct current that new AI computers can use.",
+    "why": "The maker claims at best over 98.5% efficiency. The trial it names is a truck charging station in Sichuan, so ask for results from a working data centre.",
+    "sources": [
+     {
+      "name": "Science and Technology Daily, via Xizang government",
+      "date": "2026-12-07",
+      "url": "https://sti.xizang.gov.cn/xwdt/kjdt/202612/t20261207_572295.html"
+     }
+    ]
+   },
+   {
+    "tag": "Trials",
+    "title": "China picks 93 energy AI trials",
+    "summary": "China's National Energy Administration has chosen 93 projects to test AI in energy. The first on its list helps decide when to repair main equipment in substations.",
+    "why": "Each project must report its progress regularly. Look for measured results before you trust a tool, because being chosen for a trial is not proof that it works.",
+    "sources": [
+     {
+      "name": "National Energy Administration",
+      "date": "2026-11-27",
+      "url": "https://www.nea.gov.cn/20261127/4b0e2def81bd4768a04d7f52203aada4/c.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Heating",
+    "title": "AI helps to heat Beijing's homes",
+    "summary": "Beijing energy group Jingneng is testing AI that forecasts heat demand and plans which plants should run. It aims to offer a repair plan within 5 minutes of a pipe leak.",
+    "why": "These are company targets, not test results. Many plants make heat and power together, so a better heat forecast can also leave more room for wind and solar power.",
+    "sources": [
+     {
+      "name": "Jingneng, via Sina",
+      "date": "2026-12-01",
+      "url": "https://k.sina.cn/article_5952915705_162d248f906703uefu.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Data centres",
+    "title": "Solar plant feeds a computer park directly",
+    "summary": "In Zhongwei, Ningxia, a 500 MW solar plant owned by China Datang sends power straight to a computer park over its own lines. It started in May 2026.",
+    "why": "Computers run all night but solar does not. The plan therefore adds wind power. Ask any \"green\" data centre where its power comes from after sunset.",
+    "sources": [
+     {
+      "name": "TMTPost",
+      "date": "2026-05-04",
+      "url": "https://www.tmtpost.com/7976159.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Data centres",
+    "title": "Data centres may need four times more",
+    "summary": "Research firm Wood Mackenzie expects China's data centres to use 774 TWh of electricity in 2030, nearly four times as much as now. That would be 6% of the country's power.",
+    "why": "It is a forecast, and others differ. Official figures put 2025 use at 170 TWh, or 1.6% of the total. Growth like this needs grid, cooling and storage workers.",
+    "sources": [
+     {
+      "name": "China Daily",
+      "date": "2026-09-03",
+      "url": "https://global.chinadaily.com.cn/a/202609/03/WS6a98c7bfe4b06d4aa055c102.html"
+     },
+     {
+      "name": "National Energy Administration",
+      "date": "2026-07-10",
+      "url": "https://www.nea.gov.cn/20260710/082757047b114b2798fcdeec42673e18/c.html"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "Tests in 2027",
+    "title": "Solid-state batteries head for test cars",
+    "summary": "Six Chinese firms, including BYD and CATL, plan to try all-solid-state batteries in cars in 2027. Shanghai Metals Market says progress in 2026 was slower than expected.",
+    "why": "The cells still cost far more than today's types. Carmaker GAC dropped its 2026 trial goal because battery life and quality were not ready. Do not delay a purchase for them.",
+    "sources": [
+     {
+      "name": "Shanghai Metals Market",
+      "date": "2026-12-28",
+      "url": "https://news.metal.com/newscontent/G5JYO6MYATNSUPISX3SK4HQV3US4Y3CCAROTQ3Y-2026-solid-state-battery-review-progress-below-expectations-2027-targeting-demonstration-vehicle-installation-smm-analysis"
+     },
+     {
+      "name": "CarNewsChina",
+      "date": "2026-12-25",
+      "url": "https://carnewschina.com/2026/12/25/gac-solid-state-battery-drops-2026-target/"
+     }
+    ]
+   },
+   {
+    "tag": "Expected in 2027",
+    "title": "Small reactor expected to start business",
+    "summary": "Linglong One, a small reactor in Hainan, is expected to sell power from 2027, a nuclear meeting in Chengdu heard. It would be the world's first of its type on land.",
+    "why": "Its makers say it needs no human action for 72 hours after an accident. Small reactors could suit islands or factories, but the real cost is not yet proved.",
+    "sources": [
+     {
+      "name": "Sichuan Online",
+      "date": "2026-12-04",
+      "url": "https://sichuan.scol.com.cn/ggxw/202612/83368842.html"
+     },
+     {
+      "name": "China News Service",
+      "date": "2026-10-01",
+      "url": "https://www.chinanews.com.cn/cj/2026/10-01/10706655.shtml"
+     }
+    ]
+   },
+   {
+    "tag": "Early stage",
+    "title": "Test unit will make fuel at sea",
+    "summary": "Work began on 25 December on a test unit that uses wind and solar power to make hydrogen and ammonia. It will be tried on land first, then at sea.",
+    "why": "Wind farms far from shore need long, costly cables. Making fuel on the spot could avoid some of them. No size was given, so this is research, not a market product.",
+    "sources": [
+     {
+      "name": "Shanghai Metals Market",
+      "date": "2026-12-29",
+      "url": "https://news.metal.com/newscontent/47VNXCE6DMHVLHQ6P4IU5B726VGP4CSXIJMS2TY-chinas-first-offshore-wind-solar-hydrogen-ammonia-demo-begins-construction"
+     }
+    ]
+   },
+   {
+    "tag": "Now running",
+    "title": "Floating wind turbine powers an oilfield",
+    "summary": "A 16 MW floating turbine started in August at the Lufeng oilfield, off Guangdong. Nine steel cables hold it in place in water 136 m deep.",
+    "why": "Floating turbines can go where the sea is too deep for fixed towers. One machine is still a trial, so watch its yearly output and repair record.",
+    "sources": [
+     {
+      "name": "Wind Power Headlines, via Sina",
+      "date": "2026-08-21",
+      "url": "https://finance.sina.com.cn/stock/relnews/hk/2026-08-21/doc-inipavkp1610825.shtml"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Long-term research",
+    "title": "Fusion test machine is half assembled",
+    "summary": "More than half of BEST, a fusion test machine in Hefei, has been put together. Building should finish by the end of 2027, with power tests planned around 2030.",
+    "why": "Fusion joins small atoms to release heat. It will not supply homes soon. For now the work is in magnets, vacuum systems and very cold equipment.",
+    "sources": [
+     {
+      "name": "Nuclear Engineering International",
+      "date": "2026-10-06",
+      "url": "https://www.neimagazine.com/news/china-commissions-best-fusion-facility/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "Jobs",
+    "title": "State Grid plans another hiring round",
+    "summary": "State Grid plans a second hiring round for 2027 graduates. Its schedule puts the notice before March 2027 and the exam in March. A third round should follow in May.",
+    "why": "Apply only at zhaopin.sgcc.com.cn. The notice says there is no fee and no official exam coaching. Your degree must be checkable online, so sort out your records early.",
+    "sources": [
+     {
+      "name": "State Grid notice, via NetEase",
+      "date": "2026-11-18",
+      "url": "https://c.m.163.com/news/a/LC1B39J80514S0EB.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "Electrician safety certificate is easier to keep",
+    "summary": "China's new rules for risky jobs, in force since June 2026, cover electricians. Certificates now last 6 years with no check after 3, and electricians no longer need a middle-school certificate.",
+    "why": "You still need safety training, proof of your training hours, and passes in theory and practice. You must be 18 or older. You may take the exam in any province.",
+    "sources": [
+     {
+      "name": "Ministry of Emergency Management",
+      "date": "2025-12-23",
+      "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202512/t20251223_589690.shtml"
+     },
+     {
+      "name": "The rules in full",
+      "date": "2025-12-19",
+      "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Pay",
+    "title": "Higher skill grades lift electricians' pay",
+    "summary": "In the city of Ningbo, a typical electrician with the first skill grade earned 80,202 yuan in 2025. With the top grade, senior technician, it was 172,484 yuan.",
+    "why": "These are middle values from an official survey of one rich coastal city, so compare living costs too. Experience also counts, not only the certificate.",
+    "sources": [
+     {
+      "name": "Ningbo human resources bureau",
+      "date": "",
+      "url": "https://file.m12333.cn/upfile/download/aa25213a-26ee-f779-fab4-bc8f9f3df6b6.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Pay",
+    "title": "What power engineers earn in Ningbo",
+    "summary": "Engineers who work on power supply in Ningbo typically earned 148,536 yuan in 2025, an official survey says. For those in power generation the middle figure was 162,041 yuan.",
+    "why": "The survey covered 3,122 firms of all kinds. Use the middle figure, not the top one, when you discuss a salary, and look for your own city's yearly guide.",
+    "sources": [
+     {
+      "name": "Ningbo human resources bureau",
+      "date": "",
+      "url": "https://file.m12333.cn/upfile/download/aa25213a-26ee-f779-fab4-bc8f9f3df6b6.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Skills",
+    "title": "Learn what stops battery plants",
+    "summary": "Large battery plants in China had 449 unplanned stops from July to September 2026, industry data show. Power converters and batteries each caused about a third of the stops.",
+    "why": "A converter changes battery power into grid power. If you want to work in storage, learn to read converter alarms as well as battery data. The average stop lasted 36 hours.",
+    "sources": [
+     {
+      "name": "China Electricity Council data, via NetEase",
+      "date": "2026-11-12",
+      "url": "https://www.163.com/dy/article/LBIK5OO405568W0A.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "Battery storage needs more service engineers",
+    "summary": "China's storage industry was short of about 78,000 people in 2026, says a Boshi Talent report quoted by recruiter SunTzu.",
+    "why": "One service job it found in Changzhou offered 12,000-20,000 yuan a month. Recruiters gain from such reports, so check live adverts from named employers yourself.",
+    "sources": [
+     {
+      "name": "SunTzu Recruit",
+      "date": "2026-10-27",
+      "url": "https://www.suntzurecruit.com/2026/10/27/chinas-storage-boom-is-running-out-of-people-to-fix-it/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Millions of supported training places planned",
+    "summary": "China aims to support 50 million places on job skills courses in its 2026-2030 plan. It also wants 40 million new skill certificates to be earned.",
+    "why": "The report does not list energy courses or who may join. Ask your local human resources office which electrician or solar courses are supported before you pay a private school.",
+    "sources": [
+     {
+      "name": "People's Daily, via China Daily",
+      "date": "2026-10-11",
+      "url": "https://cn.chinadaily.com.cn/a/202610/11/WS6acae6fee4b09a165c78eadb.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "China has 44% of renewable energy jobs",
+    "summary": "China had about 7.3 million renewable energy jobs in 2024, the agencies IRENA and ILO estimate. That was 44% of the world total.",
+    "why": "The figure is from before the recent cuts at big solar makers. Look at building, repair, wind and grid work too, not only at panel factories.",
+    "sources": [
+     {
+      "name": "IRENA",
+      "date": "2026-01-11",
+      "url": "https://www.irena.org/News/pressreleases/2026/Jan/Renewables-Jobs-See-First-Slowdown-Amid-Global-Deployment-Growth"
+     }
+    ],
+    "background": true
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "describe a battery plant in four numbers",
+   "steps": [
+    "Find four numbers: power in MW, energy in MWh, hours at full power, and how full the battery is now. Power says how fast it works. Energy says how long it can last.",
+    "Example: a plant is 100 MW and 400 MWh, so 400 ÷ 100 = 4 hours. It is 60% full and must keep 10%. It can give 50% of 400, which is 200 MWh. That is 2 hours at full power.",
+    "Write these numbers at the start of each shift and compare them with the grid's plan. If the plan asks for more than the battery holds, tell the control room early."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-04",
+   "title": "measure the energy lost in each cycle",
+   "steps": [
+    "Read the meter where the plant joins the grid. Note the energy taken in and the energy sent out over the same full days. Start and finish with the battery equally full.",
+    "Example: 482 MWh goes in and 400 MWh comes out. 400 ÷ 482 = about 83%. The loss is 82 MWh, or 82,000 kWh. At 0.35 yuan per kWh that costs 28,700 yuan.",
+    "Compare the result month by month, in similar weather. A slow fall can come from ageing cells. A sudden fall more often points to cooling, a converter or a wrong meter."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-05",
+   "title": "find the cell that behaves differently",
+   "steps": [
+    "A large battery has thousands of cells joined together. In a row of cells, the weakest one limits the rest. Look at the voltage of every cell, not only the total.",
+    "Example: five cells read 3.31, 3.32, 3.31, 3.25 and 3.31 V. The sum is 16.50, so the average is 3.30 V. One cell is 0.05 V below it. Mark that cell and watch it.",
+    "Check again near full and near empty, when differences show best. If the same cell is always out of line, report it. Only trained staff should open or change a battery pack."
+   ],
+   "paper": {
+    "finding": "State Grid researchers used working data from a battery plant in Jiangsu, with 7 groups of 238 cells. Their learning program flagged an odd cell that a simple 0.05 V check missed.",
+    "limit": "A tighter simple check found that cell too, and the program cannot say why a cell is different.",
+    "source": {
+     "name": "Energies (free to read)",
+     "date": "2025-12-21",
+     "url": "https://www.mdpi.com/1996-1073/19/1/46"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "keep battery temperatures even",
+   "steps": [
+    "Heat ages batteries, and uneven heat ages some cells faster than others. Look at the hottest and coldest readings in each container, not only the average.",
+    "Example: four sensors read 24, 26, 27 and 31°C. The average is 108 ÷ 4 = 27°C, which looks fine. But the gap is 31 − 24 = 7°C. Compare that gap with the maker's limit.",
+    "If one area stays hot, check for a dirty filter, low cooling liquid, a stopped pump or a loose connection. Switch off and lock out first, as your local rules and the manual say."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-07",
+   "title": "act early on gas and heat alarms",
+   "steps": [
+    "Learn the order of warning signs. A failing battery can release gas before it gets very hot or smokes. Treat a gas alarm as real, even when the temperature looks normal.",
+    "Plan for the wait. Example: an alarm sounds at 14:05 and the fire crew needs 18 minutes, so it arrives at 14:23. Decide now who shuts down, who calls and where people meet.",
+    "Never open the door of a container with a gas or smoke alarm. The gas can explode and is toxic. Move away, keep others back, and follow the site plan and local fire rules."
+   ],
+   "paper": {
+    "finding": "Chinese researchers heated a battery pack in a full-size container until it failed. Sensor readings suggest it released gas about 27 minutes before the heat ran out of control.",
+    "limit": "It was one test with one real pack and a heater, so a real fault may give much less warning.",
+    "source": {
+     "name": "Fire (free to read)",
+     "date": "2025-04-22",
+     "url": "https://www.mdpi.com/2571-6255/8/5/164"
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "title": "check if a charging plan makes money",
+   "steps": [
+    "Get the price for each hour of the next day. Mark the cheapest hours for charging and the dearest for selling. Remember that you must buy more energy than you can sell.",
+    "Example with made-up prices: you want to sell 10,000 kWh and efficiency is 83%. Buy 10,000 ÷ 0.83 = 12,048 kWh at 0.25 yuan, or 3,012 yuan. Sell at 0.70 for 7,000 yuan. That leaves 3,988 yuan.",
+    "Then take away battery wear, staff, grid fees and tax. If little is left, a rest day can be the better choice. Real prices change, so repeat the sum every day."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-09",
+   "title": "record every stop and learn from it",
+   "steps": [
+    "For every stop, write the start time, the alarm code, the part, the cause and the time it ran again. Use the same words each time, so that you can count them later.",
+    "Example: a month has 720 hours and the plant stood still for 36. It was ready for 684 ÷ 720 = 95% of the time. If one converter caused 27 of the 36 hours, that is 75%.",
+    "Fix the biggest cause first and keep its spare parts on site. At each shift change, tell the next team what is still open. Good records also help with warranty claims."
+   ],
+   "paper": null
+  }
+ ],
+ "charts": [
+  {
+   "title": "Skill grades raise electricians' pay",
+   "prefix": "",
+   "suffix": " yuan",
+   "note": "Middle yearly pay of electricians in Ningbo in 2025, by skill grade. Official city survey.",
+   "source": {
+    "name": "Ningbo human resources bureau",
+    "date": "",
+    "url": "https://file.m12333.cn/upfile/download/aa25213a-26ee-f779-fab4-bc8f9f3df6b6.pdf"
+   },
+   "bars": [
+    {
+     "label": "First grade",
+     "value": 80202,
+     "highlight": false
+    },
+    {
+     "label": "Middle grade",
+     "value": 88007,
+     "highlight": false
+    },
+    {
+     "label": "High grade",
+     "value": 102600,
+     "highlight": false
+    },
+    {
+     "label": "Technician",
+     "value": 147813,
+     "highlight": false
+    },
+    {
+     "label": "Senior tech",
+     "value": 172484,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "Why battery plants stopped",
+   "prefix": "",
+   "suffix": "%",
+   "note": "Share of 449 unplanned stops in China, July to September 2026. \"Other\" is our sum.",
+   "source": {
+    "name": "China Electricity Council data, via NetEase",
+    "date": "2026-11-12",
+    "url": "https://www.163.com/dy/article/LBIK5OO405568W0A.html"
+   },
+   "bars": [
+    {
+     "label": "Converters",
+     "value": 33.63,
+     "highlight": true
+    },
+    {
+     "label": "Batteries",
+     "value": 32.07,
+     "highlight": false
+    },
+    {
+     "label": "Other",
+     "value": 34.3,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "title": "Batteries at companies work longest",
+   "prefix": "",
+   "suffix": " hours",
+   "note": "Average use per day, July to September 2026, by where the battery stands.",
+   "source": {
+    "name": "China Electricity Council data, via NetEase",
+    "date": "2026-11-12",
+    "url": "https://www.163.com/dy/article/LBIK5OO405568W0A.html"
+   },
+   "bars": [
+    {
+     "label": "Firms' own sites",
+     "value": 3.96,
+     "highlight": true
+    },
+    {
+     "label": "With coal or gas",
+     "value": 3.52,
+     "highlight": false
+    },
+    {
+     "label": "Stand-alone",
+     "value": 3.44,
+     "highlight": false
+    },
+    {
+     "label": "With sun or wind",
+     "value": 2.65,
+     "highlight": false
+    }
+   ]
+  }
+ ]
+}
