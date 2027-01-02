@@ -1,0 +1,548 @@
+{
+ "place": "pakistan",
+ "made": "2027-01-02",
+ "topic": "Finding wasted energy in factories",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Approved, not built",
+    "title": "Karachi factory plans wind, solar and batteries",
+    "summary": "Nepra has allowed Reon One to build a 4.5 MW wind and solar plant at Port Qasim. It will supply Tri-Pack Films directly, with a 5.22 MWh battery as backup.",
+    "why": "Wind can blow after sunset, so the two sources help each other. The firm still needs a supply licence; the plant is expected to start in May 2027.",
+    "sources": [
+     {
+      "name": "Nepra, decision on Reon One",
+      "date": "2026-12-08",
+      "url": "https://nepra.org.pk/licensing/Licences/Generation/Concurrence/Reon/GCA-18%20REON%20ONE%20GENERATION%20CONCURRENCE%2008-12-2026%2023074-82.pdf"
+     }
+    ]
+   },
+   {
+    "tag": "Farm solar, finished",
+    "title": "Balochistan's farm wells now use solar",
+    "summary": "All 27,437 farm tubewells in a Balochistan programme now run on solar, ProPakistani reports from an energy ministry review. They have been cut off from the national grid. The programme cost Rs55 billion.",
+    "why": "These pumps will need care for years, so local technicians have work. Solar pumping is cheap to run, so farmers must also watch the water level in the ground.",
+    "sources": [
+     {
+      "name": "ProPakistani",
+      "date": "2026-12-20",
+      "url": "https://propakistani.pk/2026/12/20/27000-tubewells-in-balochistan-shifted-to-solar/"
+     }
+    ]
+   },
+   {
+    "tag": "Wind and solar, planned",
+    "title": "Price set for 269 MW Dhabeji plant",
+    "summary": "In July, Nepra approved a price of about Rs8.92 per unit for a wind and solar plant in Thatta district. K-Electric would buy the power for 25 years.",
+    "why": "Building may take up to 18 months after the bank money is ready. We could not confirm that work has started.",
+    "sources": [
+     {
+      "name": "Nepra, decision on Aerem Energy",
+      "date": "2026-07-17",
+      "url": "https://nepra.org.pk/tariff/Tariff/TRF-623%20Decision%20Aerem%20Energy%2017-07-2026%2012993-13103.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Power line, being built",
+    "title": "Power line for Dasu dam runs late",
+    "summary": "Grid company NGC says the line from Dasu to Mansehra is 14 to 16 months late. It blames its contractor; the report does not give the contractor's reply.",
+    "why": "Dawn reported in June that Dasu's first power was expected in December 2027. A plant without a finished line cannot send its power to cities.",
+    "sources": [
+     {
+      "name": "Bloom Pakistan",
+      "date": "2026-11-26",
+      "url": "https://bloompakistan.com/ngc-blames-chinese-contractor-for-16-month-delay-in-dasu-transmission-project/"
+     },
+     {
+      "name": "Dawn",
+      "date": "2026-06-07",
+      "url": "https://www.dawn.com/news/2005789"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Coal to fertiliser, planned",
+    "title": "Thar coal may be made into fertiliser",
+    "summary": "Fauji Fertiliser Company plans a $1.12 billion plant in Tharparkar that turns coal into urea. It could make 717,000 tonnes a year, Business Recorder reports.",
+    "why": "The money is not yet final, and production is expected only in January 2031. Urea is usually made from gas, which Pakistan is short of.",
+    "sources": [
+     {
+      "name": "Business Recorder",
+      "date": "2026-12-21",
+      "url": "https://www.brecorder.com/news/40454573/cpec-jcc-meeting-major-coal-related-projects-to-be-announced-today"
+     }
+    ]
+   },
+   {
+    "tag": "Plan to 2035",
+    "title": "Clean power leads Pakistan's ten-year plan",
+    "summary": "Nepra has approved a power plan that adds 16,406 MW by 2035. About 93% is renewable: rooftop solar, water and wind. The rest is nuclear.",
+    "why": "About half of the new power is solar that customers buy themselves. That means work for local installers and for engineers who keep the grid steady.",
+    "sources": [
+     {
+      "name": "The Nation",
+      "date": "2026-11-18",
+      "url": "https://www.nation.com.pk/18-Nov-2026/pakistan-plans-15-206-mw-renewable-energy-additions-2035"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Solar, being built",
+    "title": "Solar power for Gilgit-Baltistan's homes",
+    "summary": "The federal government will pay for a 100 MW solar project in Gilgit-Baltistan, the prime minister said in June. Homes are to get 82 MW, and government buildings the rest.",
+    "why": "He asked for independent checks at every stage. Work on government buildings was due by December; we could not confirm that it is finished.",
+    "sources": [
+     {
+      "name": "The Express Tribune",
+      "date": "2026-06-17",
+      "url": "https://tribune.com.pk/story/2613608/centre-to-fund-100mw-g-b-solar-project-pm-1"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Grid, finished",
+    "title": "NGC reports nine finished grid projects",
+    "summary": "The national grid company said in May that it finished nine projects in six months. They include a 500 kV station in Lahore and larger transformers in four places.",
+    "why": "Bigger transformers help power reach cities in the summer peak. Grid stations also need protection, testing and maintenance engineers.",
+    "sources": [
+     {
+      "name": "Islamabad Post",
+      "date": "2026-05-04",
+      "url": "https://islamabadpost.com.pk/ngc-completes-nine-major-transmission-projects-over-the-last-six-months/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "ai": [
+   {
+    "tag": "Smart grid",
+    "title": "Power cuts may target single transformers",
+    "summary": "Power companies plan cuts by transformer, not by whole line, from June 2027, TechX reports. Lahore's LESCO has asked Nepra to allow spending for devices on 39,066 transformers.",
+    "why": "People who pay their bills would suffer less for a neighbour's theft. This is automation, not AI, but it gives the data that AI needs.",
+    "sources": [
+     {
+      "name": "ProPakistani",
+      "date": "2026-12-12",
+      "url": "https://propakistani.pk/2026/12/12/nepra-raises-red-flags-over-billions-in-lesco-and-fesco-electricity-investments/"
+     },
+     {
+      "name": "TechX Pakistan",
+      "date": "2026-10-20",
+      "url": "https://techx.pk/pakistan-apms-loadshedding-management-system/"
+     }
+    ]
+   },
+   {
+    "tag": "Research",
+    "title": "AI looks for power theft in Multan",
+    "summary": "Researchers trained AI on three years of data from 10,000 MEPCO customers. In tests, it was right in about 95.4% of cases.",
+    "why": "It was tested on old data, not live meters. A wrong answer can hurt an honest customer, so a person should check each case.",
+    "sources": [
+     {
+      "name": "Energies (free to read)",
+      "date": "2025-09-18",
+      "url": "https://www.mdpi.com/1996-1073/18/18/4957"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Data centres",
+    "title": "Islamabad's Sky47 AI centre is open",
+    "summary": "The prime minister opened the Sky47 data centre in Islamabad in July. It has 8.5 MW of capacity. A second site of 5 MW was planned at Port Qasim in Karachi.",
+    "why": "Such a centre must run day and night. It needs people who know backup power, cooling and fire safety, not only computers.",
+    "sources": [
+     {
+      "name": "Dawn",
+      "date": "2026-07-24",
+      "url": "https://www.dawn.com/news/2018057"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Data centres",
+    "title": "Karachi data centre has own power plant",
+    "summary": "Work began in June on a data centre linked to Gul Ahmed Energy. The group's 136 MW plant in Korangi is to supply it. Reports differ on the centre's size.",
+    "why": "A private plant avoids grid cuts, but the owner must manage fuel, spare parts and repairs. That is steady work for plant engineers.",
+    "sources": [
+     {
+      "name": "Data Center Dynamics",
+      "date": "2026-06-11",
+      "url": "https://www.datacenterdynamics.com/en/news/pakistans-quantum-global-data-center-announces-data-center-in-karachi/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "Test planned",
+    "title": "Grid battery test planned at Jhimpir",
+    "summary": "Grid company NGC has finished its plan for a test battery at Jhimpir, in Sindh's wind area. It would store 20 MWh and cost about $15.7 million.",
+    "why": "A battery can smooth sudden changes in wind power. No start date is given, so follow NGC's notices if you work with batteries.",
+    "sources": [
+     {
+      "name": "The Nation",
+      "date": "2026-11-18",
+      "url": "https://www.nation.com.pk/18-Nov-2026/pakistan-plans-15-206-mw-renewable-energy-additions-2035"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Planned",
+    "title": "Solar panels may float on Keenjhar Lake",
+    "summary": "Official papers describe a 500 MW floating solar plant on Keenjhar Lake in Sindh. K-Electric would buy the power. The cost is put at about $244 million.",
+    "why": "Panels on water use no farm land, but they need strong anchors and safe cables. In May the firms were still choosing a builder.",
+    "sources": [
+     {
+      "name": "The Express Tribune",
+      "date": "2026-05-07",
+      "url": "https://tribune.com.pk/story/2606726/500mw-floating-solar-project-planned"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Policy proposed",
+    "title": "Pakistan wants to make lithium batteries",
+    "summary": "A plant for electric bike batteries is being set up in Korangi, Karachi. A national battery policy was still only a proposal in August, a researcher wrote in Dawn.",
+    "why": "She says more than 80% of cells, packs and key materials are imported. We could not confirm that the Korangi plant has started production.",
+    "sources": [
+     {
+      "name": "Dawn, opinion article",
+      "date": "2026-08-17",
+      "url": "https://www.dawn.com/news/amp/2023254"
+     },
+     {
+      "name": "Profit",
+      "date": "2026-04-12",
+      "url": "https://profit.pakistantoday.com.pk/2026/04/12/pakistans-first-lithium-ion-battery-plant-set-to-begin-production-as-new-industrial-policy-nears-approval"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Early stage",
+    "title": "NUST tests materials for sodium batteries",
+    "summary": "A team at NUST in Islamabad added a little antimony to a sodium battery material. After 100 charges it held about twice as much power as the plain material.",
+    "why": "These are coin-size test cells, far from a product. Sodium is found in common salt, so it could one day cut the need for lithium.",
+    "sources": [
+     {
+      "name": "NUST slides, on the Faraday Institution site",
+      "date": "",
+      "url": "https://www.faraday.ac.uk/wp-content/uploads/2026/04/Ghulam-Ali-PPT.pdf"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "Training",
+    "title": "Free six-month course for factory electricians",
+    "summary": "NAVTTC lists a free Industrial Electrician course. It is for Pakistani citizens aged 18 to 40, and the page says 80% of it is practical work.",
+    "why": "It includes finding faults, the skill factories need most when a machine stops. The page shows no start date, so register your interest there.",
+    "sources": [
+     {
+      "name": "NAVTTC",
+      "date": "",
+      "url": "https://navttc.gov.pk/courses/industrial-electrician/"
+     }
+    ]
+   },
+   {
+    "tag": "Jobs",
+    "title": "Trainee engineers get Rs50,000 a month",
+    "summary": "The Pakistan Engineering Council places new graduates with companies for five months, then adds a month of skills training. In March it chose 1,700 people from 5,300 applicants.",
+    "why": "That round is closed, and names were drawn by computer. Keep your council registration ready, so you can apply when a new round opens.",
+    "sources": [
+     {
+      "name": "ProPakistani",
+      "date": "2026-09-04",
+      "url": "https://propakistani.pk/2026/09/04/pec-launches-skill-development-training-for-graduate-engineers/"
+     },
+     {
+      "name": "The Nation",
+      "date": "2026-03-28",
+      "url": "https://www.nation.com.pk/28-Mar-2026/pec-selects-1-700-graduates-training-program-rs50-000-stipend"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Pay",
+    "title": "What Peshawar's power company pays engineers",
+    "summary": "PESCO offered junior engineers Rs148,371 a month in May, Daily Pakistan reports. The job is a one-year contract that can be extended for good work.",
+    "why": "There is no pension, and you must sign a bond to stay two years. Compare the whole contract, not only the monthly pay.",
+    "sources": [
+     {
+      "name": "Daily Pakistan",
+      "date": "2026-05-08",
+      "url": "https://en.dailypakistan.com.pk/08-May-2026/pakistani-electric-company-opens-engineering-jobs-with-rs1-5lac-salary"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "What Wapda asks from new engineers",
+    "summary": "Wapda advertised 141 permanent jobs in November, most of them for engineers. Civil engineers had 67 places. Electrical, mechanical and electronics engineers were also wanted.",
+    "why": "The 15-day window should now be closed. Engineers needed council registration and had to pass a written test, so prepare both before the next advert.",
+    "sources": [
+     {
+      "name": "ProPakistani",
+      "date": "2026-11-08",
+      "url": "https://propakistani.pk/2026/11/08/wapda-announces-141-regular-jobs-for-engineers/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "Energy auditor certificate is not ready yet",
+    "summary": "Pakistan's energy saving agency NEECA is preparing a national certificate for energy managers and auditors. Its page says the scheme does not exist yet.",
+    "why": "Be careful if a seller calls a course the official national certificate. Ask NEECA first. The page has no date, so the plan may have moved on.",
+    "sources": [
+     {
+      "name": "NEECA",
+      "date": "",
+      "url": "https://neeca.gov.pk/Detail/NGY4MTE1NzUtMzlhMC00N2IzLWIxN2MtMDgzMmRkM2UzNjgx"
+     }
+    ]
+   },
+   {
+    "tag": "Certificates",
+    "title": "Where Sindh's electricians take their exams",
+    "summary": "Sindh's Electric Inspectorate holds exams for wiremen and electrical supervisors. It also gives licences to electrical contractors.",
+    "why": "A government certificate shows customers that your skills were tested. The fees on the page are old, so ask the office for the present fee and form.",
+    "sources": [
+     {
+      "name": "Sindh Energy Department",
+      "date": "",
+      "url": "https://sindhenergy.gov.pk/electric-inspectorate/"
+     }
+    ]
+   },
+   {
+    "tag": "Jobs",
+    "title": "Few engineers among Pakistan's workers abroad",
+    "summary": "From January to October 2026, 476,238 Pakistanis registered for work abroad. Only 4,318 were engineers, while most were labourers, official figures show.",
+    "why": "The number of fitters grew slightly, already above all of 2025. A tested trade with a certificate can set you apart from general labour.",
+    "sources": [
+     {
+      "name": "The Express Tribune",
+      "date": "2026-11-21",
+      "url": "https://tribune.com.pk/story/2641494/763526-seek-overseas-jobs-in-2025"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "One-year free course in factory automation",
+    "summary": "NAVTTC also lists a free course in industrial automation. It lasts 12 months and leads to a level 4 national certificate.",
+    "why": "Automation skills help in factories, power plants and water pumping. Ask which centre near you teaches it and what machines students use.",
+    "sources": [
+     {
+      "name": "NAVTTC",
+      "date": "",
+      "url": "https://navttc.gov.pk/courses/industrial-automation/"
+     }
+    ]
+   },
+   {
+    "tag": "Training",
+    "title": "Six weeks of training at Thar mine",
+    "summary": "Shanghai Electric and the Pakistan Engineering Council offered new engineers six weeks at Thar Coal Block 1. Travel, meals, a room and a stipend were included.",
+    "why": "Applications closed on 31 December, and no job is promised afterwards. Women were encouraged to apply, so watch the council's page for similar offers.",
+    "sources": [
+     {
+      "name": "ProPakistani",
+      "date": "2026-12-19",
+      "url": "https://propakistani.pk/2026/12/19/pec-announces-training-program-for-fresh-engineering-graduates/"
+     }
+    ]
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "compare units used with goods made",
+   "steps": [
+    "Collect the last 12 power bills. Beside each month, write how much the factory made, for example in tonnes.",
+    "Example: one month uses 90,000 units for 300 tonnes, so 300 units per tonne. The next uses 88,000 for 275 tonnes, so 320. Fewer units were used, but each tonne took about 7% more.",
+    "Look first at the months with the worst result. Ask what changed: a new machine, hot weather, many stops or machines left running with no work."
+   ],
+   "paper": {
+    "finding": "A 2021 study checked the energy use of a spinning unit of Nishat's textile business. It looked at motors, air compressors and lights. It proposed steps to save about 4.75% of the yearly electricity.",
+    "limit": "It covers one unit, and the summary does not say whether the saving was later measured.",
+    "source": {
+     "name": "Zenodo (free to read)",
+     "date": "2021-12-31",
+     "url": "https://zenodo.org/records/5816285"
+    }
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "title": "choose which old motor to replace",
+   "steps": [
+    "List the motors that run most hours each year. A small motor that never stops can waste more than a big one used once a week.",
+    "Example: a job needs 12 kW from the motor. At 88% efficiency it takes 12 ÷ 0.88 = 13.6 kW. At 93% it takes 12.9 kW. Saving 0.7 kW for 6,000 hours gives about 4,200 units a year.",
+    "Before you rewind a burnt motor, ask the price of a new efficient one too. Compare the price with the yearly saving, and check that size and speed match."
+   ],
+   "paper": {
+    "finding": "A 2025 World Bank note looked at energy saving in Pakistan's industry. It estimates that replacing 300,000 motors could save about 3.3 TWh a year. Some new motors could pay for themselves in about 1.4 to 1.6 years.",
+    "limit": "These are estimates, not measured savings, and your hours and power price may differ.",
+    "source": {
+     "name": "World Bank (free to read)",
+     "date": "",
+     "url": "https://documents1.worldbank.org/curated/en/099071425022531718/pdf/P507230-2df500e8-b745-44f8-b3ec-0be5216ba86a.pdf"
+    }
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "title": "raise a low power factor",
+   "steps": [
+    "Find the power factor on the bill or the main meter. It shows how well the supply current is used. Close to 1 is good.",
+    "Example: a factory uses 200 kW. At 0.75 it needs 200 ÷ 0.75 = 267 kVA from the transformer. At 0.95 it needs 211 kVA. That frees about 56 kVA for other machines.",
+    "Capacitors can raise the number, but too many cause new problems. Let a qualified engineer choose the size. Capacitors stay charged after switch-off, so follow the manual and local safety rules."
+   ],
+   "paper": {
+    "finding": "A 2025 study used connected smart meters in the area of the power company GEPCO. At one large factory, the average power factor rose from 67.5% to 93.6%.",
+    "limit": "This result comes from one site, so other factories may gain less.",
+    "source": {
+     "name": "PLOS One (free to read)",
+     "date": "2025-12-18",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714248/"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "slow down a fan to save power",
+   "steps": [
+    "Look for big fans and pumps whose flow is held back by a half-closed valve or plate. The motor is working hard against a closed door.",
+    "Example: in theory, a fan at 80% speed needs 0.8 × 0.8 × 0.8 = 0.51 of its full power. A 10 kW fan then takes about 5.1 kW. Over 4,000 hours that saves up to 19,600 units.",
+    "A speed controller does this, but real savings are smaller. Check the lowest safe air flow first. Never cut air that removes dust, fumes or heat from workers."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-07",
+   "title": "measure leaks in compressed air",
+   "steps": [
+    "Do this test when no machine is using air, with the plant manager's permission. Let the compressor fill the pipes, then time how long it works and how long it rests.",
+    "Example: it works for 2 minutes and rests for 6. Leaks use 2 ÷ (2 + 6) = 25% of its air. For a 37 kW compressor, that is about 9 kW lost all the time it is on.",
+    "Use soapy water to find small leaks at joints, and mark each one with a label. Release the pressure before any repair. Never point compressed air at a person."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-08",
+   "title": "use hot waste water twice",
+   "steps": [
+    "Follow the hot water in the plant. Note where it leaves, how warm it is and how many litres flow each day. Beware of burns.",
+    "Example: 10,000 litres a day leave 40°C warmer than the fresh water. The heat is 10,000 × 4.2 × 40 ÷ 3,600 = 467 kWh. A heat exchanger that catches half saves about 233 kWh of heat a day.",
+    "Use the saved heat to warm fresh water before the boiler. Dirty water can block the exchanger, so plan filters and cleaning. Leave work on boilers to licensed people."
+   ],
+   "paper": {
+    "finding": "A 2022 study followed five textile factories in Lahore, Faisalabad and Karachi. They made simple changes to use less water, chemicals and energy. Together they saved about 1.3 million cubic metres of water and 1.44 million kWh.",
+    "limit": "Only five factories agreed to take part, so they may be more eager to save than most.",
+    "source": {
+     "name": "Frontiers in Environmental Science (free to read)",
+     "date": "2022-09-16",
+     "url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2022.1002319/full"
+    }
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "title": "turn your findings into a plan",
+   "steps": [
+    "Write each idea on one line: what to do, its cost, the units saved each month and who is responsible. Keep safety work apart; it does not need to pay for itself.",
+    "Example with made-up prices: fixing leaks costs Rs50,000 and saves Rs25,000 a month, so 2 months. A motor costs Rs300,000 and saves Rs15,000 a month, so 20 months. Do the leaks first.",
+    "Measure again one month after each change, with the same kind of work. A saving you have measured is the best reason for the owner to pay for the next step."
+   ],
+   "paper": null
+  }
+ ],
+ "charts": [
+  {
+   "title": "Rooftop solar leads Pakistan's plan to 2035",
+   "prefix": "",
+   "suffix": " MW",
+   "note": "Planned new power, 16,406 MW in all. Customer solar means panels under net metering. This is a plan, not power already built.",
+   "source": {
+    "name": "The Nation",
+    "date": "2026-11-18",
+    "url": "https://www.nation.com.pk/18-Nov-2026/pakistan-plans-15-206-mw-renewable-energy-additions-2035"
+   },
+   "bars": [
+    {
+     "label": "Customer solar",
+     "value": 8120,
+     "highlight": true
+    },
+    {
+     "label": "Water power",
+     "value": 4505,
+     "highlight": false
+    },
+    {
+     "label": "Wind",
+     "value": 2581,
+     "highlight": false
+    },
+    {
+     "label": "Nuclear",
+     "value": 1200,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "title": "Where Pakistani workers went in 2026",
+   "prefix": "",
+   "suffix": " people",
+   "note": "Workers registered for jobs abroad, January to October 2026. Total for all countries: 476,238.",
+   "source": {
+    "name": "The Express Tribune",
+    "date": "2026-11-21",
+    "url": "https://tribune.com.pk/story/2641494/763526-seek-overseas-jobs-in-2025"
+   },
+   "bars": [
+    {
+     "label": "Saudi Arabia",
+     "value": 294297,
+     "highlight": true
+    },
+    {
+     "label": "UAE",
+     "value": 53018,
+     "highlight": false
+    },
+    {
+     "label": "Qatar",
+     "value": 35934,
+     "highlight": false
+    },
+    {
+     "label": "Bahrain",
+     "value": 22387,
+     "highlight": false
+    }
+   ]
+  }
+ ]
+}
