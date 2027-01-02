@@ -1,0 +1,587 @@
+{
+ "place": "world",
+ "made": "2027-01-02",
+ "topic": "Solar plant checks and fault finding",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Argentina",
+    "title": "Argentina approves a huge gas export project",
+    "summary": "YPF, Eni and XRG decided in November to go ahead with Argentina LNG. Two floating plants would cool gas into liquid for ships, 12 million tonnes a year in all. The first is due in 2030.",
+    "why": "The long-term loans are not signed yet; that is expected in 2027. A smaller floating project in the same area hopes to start in late 2027.",
+    "sources": [
+     {
+      "name": "Shale24",
+      "date": "2026-12-30",
+      "url": "https://www.shale24.com/en/oil-and-gas/argentine-lng-closes-2026-with-two-projects-under-way-and-enters-the-year-of-the-hilli-episeyo-n2428"
+     },
+     {
+      "name": "Quartz",
+      "date": "",
+      "url": "https://qz.com/ypf-eni-xrg-argentina-lng-final-investment-decision-113026"
+     }
+    ]
+   },
+   {
+    "tag": "Egypt",
+    "title": "Loan approved for Egypt's day-and-night solar",
+    "summary": "The African Development Bank approved up to $100 million for Egypt's Energy Valley project. It plans 1.7 GW of solar with large batteries at three sites.",
+    "why": "The bank expects about 5,000 building jobs but only 100 permanent ones. The project still needs other loans to cover its full cost.",
+    "sources": [
+     {
+      "name": "African Development Bank",
+      "date": "2026-12-16",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/egypt-african-development-bank-approves-us100-99457"
+     }
+    ]
+   },
+   {
+    "tag": "Kenya",
+    "title": "Kenya's old steam plant returns stronger",
+    "summary": "KenGen has restarted Olkaria I, a plant that uses underground heat. New turbines and generators raised it from 45 MW to 63 MW.",
+    "why": "The plant dates from 1981. Renewing an old plant can add power at a site that already has its wells and grid lines.",
+    "sources": [
+     {
+      "name": "ThinkGeoEnergy",
+      "date": "2026-12-21",
+      "url": "https://www.thinkgeoenergy.com/kengen-puts-rehabilitated-olkaria-i-geothermal-power-plan-in-kenya-online/"
+     }
+    ]
+   },
+   {
+    "tag": "Brazil",
+    "title": "Brazil picks its first big grid batteries",
+    "summary": "Brazil gave 15-year contracts to 69 battery projects in its first national battery auction. Companies plan to invest about 14.9 billion reais.",
+    "why": "The batteries are not built yet. Bahia and Minas Gerais won just over half of the power, so look there first for work.",
+    "sources": [
+     {
+      "name": "ESS News",
+      "date": "2026-12-03",
+      "url": "https://www.ess-news.com/2026/12/03/brazils-first-battery-capacity-auction-awards-2-17-gw-at-53-58-discount/"
+     }
+    ]
+   },
+   {
+    "tag": "Philippines",
+    "title": "Giant Philippine solar plant starts selling power",
+    "summary": "MTerra Solar began commercial supply of 600 MW in August. Its first phase also has batteries that can store 3,300 MWh.",
+    "why": "A second phase is planned about a year after the first. These are the company's own figures.",
+    "sources": [
+     {
+      "name": "PES, company press release",
+      "date": "2026-09-03",
+      "url": "https://pes.eu.com/press-releases/mterra-solar-phase-1-begins-commercial-operations"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "UK",
+    "title": "Scottish sea wind farm sends first power",
+    "summary": "Inch Cape, off Scotland's east coast, has sent its first power. It will have 72 turbines and 1.1 GW when finished, planned for late 2027.",
+    "why": "First power came 24 months after the money was agreed. Most turbines must still be installed and tested, so sea crews stay busy.",
+    "sources": [
+     {
+      "name": "gCaptain",
+      "date": "2026-12-30",
+      "url": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power"
+     }
+    ]
+   },
+   {
+    "tag": "Italy and Tunisia",
+    "title": "Italy-Tunisia power cable work can begin",
+    "summary": "Italy's Terna and Tunisia's STEG told cable maker Prysmian in June to start its €460 million contract. The sea link, called ELMED, is designed for 600 MW.",
+    "why": "Power could flow in either direction, so each country can help the other. Making and laying the cable will take years.",
+    "sources": [
+     {
+      "name": "Baird Maritime",
+      "date": "2026-06-22",
+      "url": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/prysmian-receives-notice-to-proceed-for-italy-tunisia-subsea-power-link"
+     },
+     {
+      "name": "MEES",
+      "date": "2025-10-10",
+      "url": "https://www.mees.com/2025/10/10/power-water/532mn-contract-awarded-for-600mw-tunisia-italy-power-link/190435c0-a5e0-11f0-aea4-f3dd5b08883b"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "China",
+    "title": "Another Chinese reactor joins the grid",
+    "summary": "The second reactor at China's San'ao nuclear plant was connected to the grid on 13 December. It is being tested, and normal operation is expected in 2027.",
+    "why": "Building started at the end of 2021, so it took about five years to reach the grid. Six reactors are planned at this site.",
+    "sources": [
+     {
+      "name": "World Nuclear News",
+      "date": "2026-12-14",
+      "url": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "tag": "Power grid",
+    "title": "Grid operators report gains from AI",
+    "summary": "The IEA lists results reported by grid operators. In the UK, AI sun forecasts save an estimated £30 million a year. In California, some outage paperwork now takes minutes, not hours.",
+    "why": "AI that controls the grid live is still mostly in tests. Operators need to trust it and be able to check its choices.",
+    "sources": [
+     {
+      "name": "IEA",
+      "date": "",
+      "url": "https://www.iea.org/reports/modernising-grids-in-the-age-of-electricity/ai-enhanced-solutions"
+     }
+    ]
+   },
+   {
+    "tag": "Power for AI",
+    "title": "AI sites under construction grow tenfold",
+    "summary": "The IEA expects data centres to use twice as much power by 2030. Large AI sites being built have reached 17 GW, ten times more than two years earlier.",
+    "why": "Power lines take longer to build than solar or wind plants. So the grid connection often decides where a data centre can go.",
+    "sources": [
+     {
+      "name": "Stock Analysis, on the IEA outlook",
+      "date": "2026-11-19",
+      "url": "https://stockanalysis.com/news/iea-world-energy-outlook-2026-data-centers/"
+     },
+     {
+      "name": "TechRadar",
+      "date": "2026-11-24",
+      "url": "https://www.techradar.com/pro/power-demands-at-ai-data-centers-set-to-double-by-2030-adding-the-equivalent-of-another-great-britain-to-the-grid-as-an-extra-usd4-trillion-in-spending-kicks-in"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "UK",
+    "title": "AI computers can cut power on request",
+    "summary": "A London test used software to slow less urgent AI work when the grid needed help. It cut power use by up to 40%. In one test, 30% went in about half a minute.",
+    "why": "It was a small test: one group of 96 chips and practice signals, not real grid trouble. Still, flexible centres may get connected sooner.",
+    "sources": [
+     {
+      "name": "National Grid",
+      "date": "2026-03-02",
+      "url": "https://www.nationalgrid.com/uk-first-trial-ai-grid-technology-successfully-demonstrates-ability-data-centres-adjust-power-needs"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Malaysia",
+    "title": "Google and Malaysia's TNB explore clean power",
+    "summary": "Power company TNB and Google signed a first agreement to study clean power at all hours in Malaysia. TNB also plans to use Google's AI to watch its network.",
+    "why": "This is a plan to explore, with no plant or results yet. Solar alone stops at night, so storage or other sources will matter.",
+    "sources": [
+     {
+      "name": "TaiyangNews",
+      "date": "2026-12-02",
+      "url": "https://taiyangnews.info/markets/asia-pacific-solar-pv-news-snippets-december-2-2026"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Research",
+    "title": "Small AI model finds solar panel faults",
+    "summary": "Researchers in China built a small AI model that reads heat pictures of solar panels taken by drones. It named the right type of fault in about 92.5% of test pictures.",
+    "why": "It was weaker with dirt and shade, and it did not learn every fault. A trained person should still check the panels it marks.",
+    "sources": [
+     {
+      "name": "Frontiers in Energy Research",
+      "date": "2026-04-29",
+      "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2026.1742642/pdf"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "First units in 2027",
+    "title": "New electronic transformers near the market",
+    "summary": "Tesla, Heron Power and others plan first deliveries of electronic transformers in 2027. They link batteries, solar or data centres to higher-voltage lines. Tesla's unit is rated at 7.4 MW.",
+    "why": "Makers measure efficiency in different ways, so their claims are hard to compare. One Chinese data centre already uses a unit from Envision.",
+    "sources": [
+     {
+      "name": "Energy-Storage.news",
+      "date": "2026-12-16",
+      "url": "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/"
+     }
+    ]
+   },
+   {
+    "tag": "Power planned in 2027",
+    "title": "Underground heat without using water",
+    "summary": "In Utah, US, Rodatherm now moves a cooling fluid through closed pipes up to about 2,700 metres deep. It aims to make the first power by the end of March 2027.",
+    "why": "A closed loop could suit dry places with hot rock. The company has not yet shown how much power the system makes.",
+    "sources": [
+     {
+      "name": "ThinkGeoEnergy",
+      "date": "2026-12-18",
+      "url": "https://www.thinkgeoenergy.com/rodatherm-reports-startup-of-underground-waterless-geothermal-system-in-utah/"
+     }
+    ]
+   },
+   {
+    "tag": "Shipments in 2027",
+    "title": "US factory begins making two-layer panels",
+    "summary": "Heliene and Caelux have started commercial production in Minnesota. Their panels put a perovskite layer on glass above normal silicon. The makers report at least 27% efficiency.",
+    "why": "More power from the same space can cut land and frame costs. Ask for independent test results and warranty terms before buying.",
+    "sources": [
+     {
+      "name": "IndexBox, citing pv magazine",
+      "date": "2026-11-13",
+      "url": "https://www.indexbox.io/blog/heliene-and-caelux-launch-commercial-production-of-perovskitesilicon-tandem-solar-modules-in-minnesota/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Starting now",
+    "title": "Spanish refinery makes its own green hydrogen",
+    "summary": "bp and Iberdrola have started a 25 MW plant at bp's Castellón refinery. It uses wind and solar power to make about 2,800 tonnes of hydrogen a year.",
+    "why": "Refineries already use a lot of hydrogen made from gas. Replacing some of it is easier than finding new users.",
+    "sources": [
+     {
+      "name": "Hydrocarbon Processing",
+      "date": "2026-11-30",
+      "url": "https://www.hydrocarbonprocessing.com/news/2026/11/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Early 2030s",
+    "title": "Canada studies a nuclear plant that moves",
+    "summary": "Prodigy proposes a movable nuclear plant at Belledune, New Brunswick. It would use two small 22 MW reactors and could supply about 40,000 homes.",
+    "why": "This is a proposal, not a building site. The main agreement is still being discussed, and new reactor types often take longer than planned.",
+    "sources": [
+     {
+      "name": "World Nuclear News",
+      "date": "2026-10-06",
+      "url": "https://www.world-nuclear-news.org/articles/bwxts-banr-microreactor-selected-for-canadian-project"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "Training",
+    "title": "Free UN course on cleaner factories",
+    "summary": "The UN's industry agency, UNIDO, plans to open a free online course in January 2027. It teaches how factories can cut their carbon emissions. You study at your own speed.",
+    "why": "It offers a certificate and needs no special background. Use only UNIDO or UN CC:Learn pages to sign up, and never pay a fee.",
+    "sources": [
+     {
+      "name": "UNIDO",
+      "date": "2026-09-24",
+      "url": "https://decarbonization.unido.org/news/lights-camera-decarbonization/"
+     },
+     {
+      "name": "International Climate Initiative",
+      "date": "",
+      "url": "https://www.international-climate-initiative.com/en/events/event/building-capacity-for-industrial-decarbonisation-with-a-free-online-course-1/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Europe",
+    "title": "Most European countries lack electricians",
+    "summary": "A European Labour Authority report says 21 of 28 countries are short of building electricians. Welders are missing in 22.",
+    "why": "A shortage does not give you the right to work there. Check visa rules and whether your certificate is accepted before you apply.",
+    "sources": [
+     {
+      "name": "European Labour Authority",
+      "date": "",
+      "url": "https://www.ela.europa.eu/sites/default/files/2026-06/labour-shortages-report-ela-2025.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "UK",
+    "title": "Agreed pay rises for UK electricians",
+    "summary": "From 4 January 2027, the agreed rate for an electrician outside London is £19.23 an hour. For the higher approved grade it is £21.00.",
+    "why": "This is set by the industry's Joint Industry Board and covers only member companies. Workers who use their own transport get a higher rate.",
+    "sources": [
+     {
+      "name": "Joint Industry Board",
+      "date": "2025-06-27",
+      "url": "https://www.jib.org.uk/wp-content/uploads/2025/06/JIB-Industrial-Determination-062025.pdf"
+     },
+     {
+      "name": "Total Skills",
+      "date": "",
+      "url": "https://www.totalskills.co.uk/guides/jib-rates-2026"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "US",
+    "title": "What US solar and wind technicians earn",
+    "summary": "Wind technicians in the US earned a middle pay of $64,120 a year in May 2025. For solar installers it was $53,140, says the US Labor Department.",
+    "why": "It expects 30% more wind and 37% more solar jobs by 2035. Both fields are small, so that means thousands of jobs, not millions.",
+    "sources": [
+     {
+      "name": "US Labor Department, wind",
+      "date": "2026-08-27",
+      "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm"
+     },
+     {
+      "name": "US Labor Department, solar",
+      "date": "2026-08-27",
+      "url": "https://www.bls.gov/ooh/construction-and-extraction/solar-photovoltaic-installers.htm"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Learn solar design from a Dutch university",
+    "summary": "Delft University of Technology has a free online course on designing solar systems. It takes 11 weeks at about 10 to 11 hours a week, and you can start anytime.",
+    "why": "It suits people with a science or engineering degree, or two earlier courses in the series. Only the certificate costs money: $250.",
+    "sources": [
+     {
+      "name": "TU Delft",
+      "date": "",
+      "url": "https://online-learning.tudelft.nl/courses/solar-energy-pv-systems/"
+     }
+    ]
+   },
+   {
+    "tag": "Pay",
+    "title": "Start-up managers are among top earners",
+    "summary": "Recruiter Airswift lists $237,254 a year for managers who test and start nuclear plants in North America. Wind farm project managers in Australia and nearby countries get $212,434.",
+    "why": "These are senior jobs in high-cost regions, from one company's 2026 survey. Experience in testing and handover is useful in every kind of plant.",
+    "sources": [
+     {
+      "name": "Airswift",
+      "date": "2026-07-13",
+      "url": "https://www.airswift.com/blog/what-energy-jobs-pay"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Zambia",
+    "title": "Zambia trains solar technicians for vaccine fridges",
+    "summary": "Zambia has certified 126 technicians to repair solar fridges that keep vaccines cold. The hands-on training took about three months, with help from UNICEF.",
+    "why": "Health centres need people who understand both solar power and cooling. That mix is a useful skill in hot places with weak grids.",
+    "sources": [
+     {
+      "name": "Gavi",
+      "date": "2026-07-02",
+      "url": "https://www.gavi.org/vaccineswork/zambia-new-cadre-solar-technicians-keep-rural-vaccine-fridges-running"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Skills",
+    "title": "Renewable energy workers use AI more",
+    "summary": "In a survey by recruiter Airswift, 60% of renewable energy workers said they use AI. In oil and gas it was 45%.",
+    "why": "Practise with one real task, such as sorting fault reports. Check the results yourself, and never share company data without permission.",
+    "sources": [
+     {
+      "name": "Airswift",
+      "date": "2026-02-04",
+      "url": "https://www.airswift.com/blog/geti-workforce-trends"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "Renewable energy jobs grow more slowly",
+    "summary": "Renewable energy had 16.6 million jobs worldwide in 2024, says IRENA. That was only 2.3% more than a year earlier, although building reached a record.",
+    "why": "About 44% of these jobs are in China. Elsewhere, installing, running and repairing plants may offer more chances than factory work.",
+    "sources": [
+     {
+      "name": "IRENA",
+      "date": "2026-01-11",
+      "url": "https://www.irena.org/News/pressreleases/2026/Jan/Renewables-Jobs-See-First-Slowdown-Amid-Global-Deployment-Growth"
+     },
+     {
+      "name": "SolarQuarter",
+      "date": "2026-01-12",
+      "url": "https://solarquarter.com/2026/01/12/irena-reports-uneven-global-job-growth-as-renewable-energy-employment-reaches-16-6-million-in-2024-despite-peak-capacity-additions/"
+     }
+    ],
+    "background": true
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "compare real output with expected output",
+   "steps": [
+    "Collect three figures for the same month: the plant size in kW, the energy on the meter in kWh, and the sunlight on the panels in kWh per square metre.",
+    "Example: a 50 kW plant gets 150 kWh of sunlight per square metre. Perfect output is 50 × 150 = 7,500 kWh. The meter shows 5,850 kWh. 5,850 ÷ 7,500 = 78%. This share is called the performance ratio.",
+    "Repeat this every month and compare with the same month last year. Hot months are normally lower. A sudden drop is a reason to look for dirt, shade or a fault."
+   ],
+   "paper": {
+    "finding": "A study of 142 small solar systems in Rondônia, Brazil, found an average performance ratio of about 77.5%. Weather and equipment data explained very little of the difference between systems.",
+    "limit": "The authors think human factors such as installation and care matter most, but they did not measure them.",
+    "source": {
+     "name": "arXiv, early version of a study (free to read)",
+     "date": "",
+     "url": "https://arxiv.org/pdf/2511.16834"
+    }
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "title": "find the weak row of panels",
+   "steps": [
+    "Panels joined one after another form a string. Many inverters show the current of each string or group. Look at them around noon on a clear day, when the sun is steady.",
+    "Example: seven equal strings give 9.0 A and one gives 7.2 A. The gap is 9.0 − 7.2 = 1.8 A. Then 1.8 ÷ 9.0 = 20% less. That string needs a closer look.",
+    "Compare only strings with the same panels, number and direction. Look first for shade, dirt and broken glass. Leave plugs and fuses to a qualified electrician: pulling a plug under load can start an electric arc."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-05",
+   "title": "look for new shade",
+   "steps": [
+    "Visit the plant in the morning, at noon and in the afternoon. Note shade from trees, new buildings, water tanks, cables and weeds. Take a photo each time from the same place.",
+    "Measure before and after you clear the shade, in similar sunlight. Example: output was 4.0 kW and is now 4.6 kW. The gain is 0.6 kW, and 0.6 ÷ 4.0 = 15%.",
+    "Plan plant cutting for the growing season. Keep tools away from cables and glass. If the shade cannot be removed, ask a designer about regrouping the panels."
+   ],
+   "paper": {
+    "finding": "A 2026 study watched a 26.73 kW rooftop system in Bucharest, Romania. After plants that shaded some panels were cleared, output of that part rose by about 28% in similar weather.",
+    "limit": "This was one rooftop over 77 days, so other sites may gain much less.",
+    "source": {
+     "name": "Journal of Sensor and Actuator Networks (free to read)",
+     "date": "2026-10-22",
+     "url": "https://www.mdpi.com/2224-2708/15/6/85"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "read a heat picture",
+   "steps": [
+    "A heat camera shows panels or joints that are hotter than their neighbours. Work in strong, steady sun while the plant is running. Avoid taking the picture at a flat angle, because glass reflects the sky.",
+    "Compare, do not trust one number alone. Example: one cell shows 68°C and the cells around it 52°C. 68 − 52 = 16°C hotter. Note the time, sunlight and wind beside the picture.",
+    "First check for bird dirt or shade, then clean and take the picture again. If the hot spot stays, tell a qualified person. Hot plugs are urgent because they can start a fire. Drones need local permission."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-07",
+   "title": "check voltage and allow for heat",
+   "steps": [
+    "Panel voltage falls when cells get hot. Find two figures on the data sheet: the open-circuit voltage at 25°C and the voltage loss per degree. Use the cell temperature, not the air temperature.",
+    "Example: 16 panels of 50 V give 16 × 50 = 800 V. Cells are at 65°C, which is 40 degrees above 25. At 0.3% per degree the loss is 40 × 0.3 = 12%. Expect 800 × 0.88 = 704 V.",
+    "If the reading is about one panel lower, a panel or part of it may be bypassed. This voltage can kill, even with the inverter off. Only qualified people with the right meter and gloves should measure it."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-08",
+   "title": "understand insulation tests",
+   "steps": [
+    "Insulation keeps electricity inside the cables. Damaged cables, water in plugs or cracked panels let some leak to earth. A common sign is an inverter that reports an insulation fault on wet mornings.",
+    "The test result is in megohms, and higher is better. Example: a string had 800 megohms last year and has 200 now. 200 ÷ 800 = 25% of the old value. It may still pass, but the fall needs an explanation.",
+    "The tester uses high voltage, so only trained people should do this, with the equipment isolated. Use the limits in your local rules and the maker's manual. Write down the weather, because damp lowers the result."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-09",
+   "title": "track ageing and use the warranty",
+   "steps": [
+    "Keep one file for the plant: panel serial numbers, first test results, photos, repairs and yearly tests. Without the first results, it is hard to prove that panels aged too fast.",
+    "Example: a 400 W panel gives 344 W after 10 years. The loss is 56 W, and 56 ÷ 400 = 14%, or 1.4% a year. If the maker promised 0.6% a year, you expected a loss of only 6%.",
+    "Read the warranty before you claim. Check who pays for testing, transport and labour. Field meters have errors, so the maker may ask for a laboratory test."
+   ],
+   "paper": {
+    "finding": "French researchers followed three small solar systems in southern France for about 15 years. One type lost about 2.56% of its power a year, while its maker had promised 0.6% to 0.8%. Another lost 0.86%.",
+    "limit": "These were three old systems at one site, so the result does not describe modern panels in general.",
+    "source": {
+     "name": "EPJ Photovoltaics (free to read)",
+     "date": "2026-03-17",
+     "url": "https://www.epj-pv.org/articles/epjpv/full_html/2026/01/pv20250071/pv20250071.html"
+    }
+   }
+  }
+ ],
+ "charts": [
+  {
+   "title": "Solar leads renewable energy jobs",
+   "prefix": "",
+   "suffix": " million",
+   "note": "Jobs worldwide in 2024. Smaller technologies are not shown.",
+   "source": {
+    "name": "IRENA",
+    "date": "2026-01-11",
+    "url": "https://www.irena.org/News/pressreleases/2026/Jan/Renewables-Jobs-See-First-Slowdown-Amid-Global-Deployment-Growth"
+   },
+   "bars": [
+    {
+     "label": "Solar panels",
+     "value": 7.3,
+     "highlight": true
+    },
+    {
+     "label": "Liquid biofuels",
+     "value": 2.6,
+     "highlight": false
+    },
+    {
+     "label": "Hydropower",
+     "value": 2.3,
+     "highlight": false
+    },
+    {
+     "label": "Wind",
+     "value": 1.9,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "title": "Where renewable energy jobs are",
+   "prefix": "",
+   "suffix": " million",
+   "note": "Renewable energy jobs in 2024, all technologies. Figures are rounded.",
+   "source": {
+    "name": "IRENA",
+    "date": "2026-01-11",
+    "url": "https://www.irena.org/News/pressreleases/2026/Jan/Renewables-Jobs-See-First-Slowdown-Amid-Global-Deployment-Growth"
+   },
+   "bars": [
+    {
+     "label": "China",
+     "value": 7.3,
+     "highlight": true
+    },
+    {
+     "label": "EU",
+     "value": 1.8,
+     "highlight": false
+    },
+    {
+     "label": "Brazil",
+     "value": 1.4,
+     "highlight": false
+    },
+    {
+     "label": "India",
+     "value": 1.3,
+     "highlight": false
+    },
+    {
+     "label": "US",
+     "value": 1.1,
+     "highlight": false
+    }
+   ]
+  }
+ ]
+}
