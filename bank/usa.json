@@ -1,0 +1,568 @@
+{
+ "place": "usa",
+ "made": "2027-01-02",
+ "topic": "Running a grid battery well",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Now running",
+    "title": "Arizona solar farm and battery start work",
+    "summary": "Recurrent Energy says two linked projects in Maricopa County, Arizona, are now running. They have 150 MW of solar panels and 600 MWh of batteries. Arizona Public Service buys the power under long contracts.",
+    "why": "Arizona needs much power after sunset, when homes are still hot. Batteries let solar power serve those hours.",
+    "sources": [
+     {
+      "name": "Solar Builder",
+      "date": "2026-12-28",
+      "url": "https://solarbuildermag.com/projects/longroad-energy-closes-2026-with-california-site-completion-projects-weekly/"
+     }
+    ]
+   },
+   {
+    "tag": "Being built",
+    "title": "New York sea wind farm sends power",
+    "summary": "Sunrise Wind produced its first power on December 10. By mid-December, 38 of its 84 turbines were standing. Its owner Ørsted expects full operation in the second half of this year.",
+    "why": "More turbines, the sea substation and the main power link still need work. Sea wind farms also need repair crews for decades.",
+    "sources": [
+     {
+      "name": "The Maritime Executive",
+      "date": "2026-12-14",
+      "url": "https://maritime-executive.com/article/another-us-offshore-wind-farm-reaches-first-power"
+     }
+    ]
+   },
+   {
+    "tag": "Being restarted",
+    "title": "Closed Michigan nuclear plant moves towards restart",
+    "summary": "Holtec has loaded all 204 fuel assemblies at Palisades, a plant that closed in 2022. Tests and federal checks must come before it makes power. In December the company gave no precise restart date.",
+    "why": "It would be the first US plant to return after such a closure. Opponents question its steam equipment, and earlier target dates have passed.",
+    "sources": [
+     {
+      "name": "The National",
+      "date": "2026-12-07",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/07/palisades-power-plant-restart-update-holtec/"
+     },
+     {
+      "name": "NucNet",
+      "date": "2026-12-01",
+      "url": "https://smr.nucnet.org/news/holtec-completes-fuel-loading-as-work-gathers-pace-on-palisades-restart-12-2-2026"
+     }
+    ]
+   },
+   {
+    "tag": "Now running",
+    "title": "Colorado cooperative gets solar and storage",
+    "summary": "The Sundance Energy Center in Elbert County, Colorado, is running. It joins 75 MW of solar with a 200 MWh battery. Local member-owned power company CORE buys its electricity.",
+    "why": "Building it supported about 225 jobs. Fifty apprentices also trained on site, so large solar projects can be a way into the trade.",
+    "sources": [
+     {
+      "name": "EnergyTech",
+      "date": "2026-12-07",
+      "url": "https://www.energytech.com/energy-storage/news/55423525/colorado-solar-plus-storage-project-begins-commercial-operation"
+     }
+    ]
+   },
+   {
+    "tag": "Money agreed",
+    "title": "Big Illinois solar farm secures its money",
+    "summary": "Earthrise Energy has agreed $750 million of finance for its Shelby solar project in Illinois. The planned size is 360 MW. One further tax-based financing step is still expected.",
+    "why": "Agreed finance often comes shortly before the main building work. Installers in central Illinois can follow the developer's notices.",
+    "sources": [
+     {
+      "name": "Solar Builder",
+      "date": "2026-12-28",
+      "url": "https://solarbuildermag.com/projects/longroad-energy-closes-2026-with-california-site-completion-projects-weekly/"
+     }
+    ]
+   },
+   {
+    "tag": "Being built",
+    "title": "Oregon-Idaho power line passes halfway",
+    "summary": "Idaho Power's parent company says the Boardman to Hemingway line is about 60% complete. About 780 towers were standing in late October. The company expects it to enter service in late 2027.",
+    "why": "The line is about 300 miles long. Only around 100 miles of wire were up in October, so much work for line crews remained.",
+    "sources": [
+     {
+      "name": "The Motley Fool, IDACORP call transcript",
+      "date": "2026-10-30",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/idacorp-ida-q3-2026-earnings-call-transcript/"
+     },
+     {
+      "name": "WECC",
+      "date": "",
+      "url": "https://feature.wecc.org/soti2026/state-of-the-interconnection-2026/transmission/index.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Approved",
+    "title": "New Jersey will pay home battery owners",
+    "summary": "New Jersey has approved programmes that pay homes whose batteries and devices help the grid at busy hours. The goal is to cut peak demand by 3% at each regulated power company.",
+    "why": "Power companies have until October 1, 2027, to start. Homeowners should compare the payment rules before buying, because pay depends on power actually delivered.",
+    "sources": [
+     {
+      "name": "New Jersey Monitor",
+      "date": "2026-11-12",
+      "url": "https://newjerseymonitor.com/2026/11/12/nj-virtual-power-plant-battery-storage/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Opening in 2027",
+    "title": "Oklahoma gets a solar cell factory",
+    "summary": "Nextnova held an opening ceremony for its solar cell factory in Oklahoma City in November. Full production of up to 2 GW a year is planned for March 2027.",
+    "why": "The company expects to create 300 jobs. Cells are the power-making part of a panel, and the US still makes far fewer cells than panels.",
+    "sources": [
+     {
+      "name": "PV Tech",
+      "date": "2026-11-17",
+      "url": "https://www.pv-tech.org/nextnova-inaugurates-2gw-solar-cell-manufacturing-facility-commercial-operation-march-2027/"
+     },
+     {
+      "name": "PV Tech, 2026 review",
+      "date": "2026-12-23",
+      "url": "https://www.pv-tech.org/2026-review-us-pv-manufacturing-rapid-evolution/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "ai": [
+   {
+    "tag": "Power for AI",
+    "title": "Google and Meta look underground for power",
+    "summary": "Google is linked to a 400 MW project in Utah that makes power from deep underground heat. Meta has a 150 MW agreement with another company, Sage. Most of this power is not built yet.",
+    "why": "This power can run day and night. But Fortune reports that it is still unclear if the newest methods can make money on a large scale.",
+    "sources": [
+     {
+      "name": "Fortune, via Yahoo Finance",
+      "date": "2026-12-05",
+      "url": "https://finance.yahoo.com/energy/articles/viability-next-gen-geothermal-grid-080300375.html"
+     }
+    ]
+   },
+   {
+    "tag": "Grid connection",
+    "title": "AI checks papers for new power plants",
+    "summary": "PJM, the largest US grid operator, used an AI tool from Google-backed Tapestry on new connection requests. Tapestry says it checked land documents for 220 GW of projects in under a day.",
+    "why": "This covers only the first paper check, not the engineering study. PJM's own engineers still decide, so clear land documents remain important.",
+    "sources": [
+     {
+      "name": "Data Center Dynamics",
+      "date": "2026-11-11",
+      "url": "https://www.datacenterdynamics.com/en/news/google-backed-tapestry-completes-deployment-of-hyperq-ai-platform-for-pjms-cycle-1-interconnection-review/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Grid planning",
+    "title": "National lab trains AI on grid behaviour",
+    "summary": "Pacific Northwest National Laboratory and partners are building AI that copies slow, detailed grid models but runs faster. Texas grid operator ERCOT and Xcel Energy are partners.",
+    "why": "The team has six months to show that it works. No results were reported when the award was announced in November.",
+    "sources": [
+     {
+      "name": "PNNL, via HPCwire",
+      "date": "2026-11-05",
+      "url": "https://www.hpcwire.com/off-the-wire/pnnl-2-genesis-awards-support-ai-powered-grid-planning/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Fire safety",
+    "title": "AI weather stations warn of fire risk",
+    "summary": "California power company PG&E uses about 1,600 weather stations with AI to forecast fire risk. About 600 infrared cameras also look for the first signs of wildfire.",
+    "why": "Power lines can start fires in dry, windy weather. E&E News reports that state regulators are often slow to accept spending on such tools.",
+    "sources": [
+     {
+      "name": "E&E News",
+      "date": "2026-05-18",
+      "url": "https://www.eenews.net/articles/ai-could-make-power-grid-more-efficient-if-utilities-can-persuade-regulators/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Guide",
+    "title": "Free report explains AI for power networks",
+    "summary": "Idaho National Laboratory has a free report on AI in power networks. It covers uses, benefits and what could go wrong. It warns that small power companies have less room to experiment.",
+    "why": "Before buying an AI tool, ask what happens when it is wrong and who checks its answer. The report also notes few rules for AI in this field.",
+    "sources": [
+     {
+      "name": "Idaho National Laboratory",
+      "date": "",
+      "url": "https://inl.gov/content/uploads/2026/02/Adoption-of-AI-in-the-Utility-TD-Sector.pdf"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "Starting now",
+    "title": "Eaton starts selling electronic transformers",
+    "summary": "Eaton is now selling a transformer that uses electronics as well as coils. The first version works at 15 kV and has passed a US safety certification. Customer pilots are under way.",
+    "why": "Such units can feed batteries, car chargers and data centres with fewer separate boxes. Eaton's news gives no efficiency figure, so ask for test results.",
+    "sources": [
+     {
+      "name": "Eaton",
+      "date": "2026-12-16",
+      "url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-ul-certified-solid-state-transformer-launch.html"
+     }
+    ]
+   },
+   {
+    "tag": "One-year test",
+    "title": "School buses will send power back",
+    "summary": "A bus company in Modesto, California, has finished a charging hub that also lets buses feed the grid. It has 37 two-way charging points and starts with 12 electric buses.",
+    "why": "School buses stand still for many hours, so their batteries are free to help. The 12-month test will show if the income is worth it.",
+    "sources": [
+     {
+      "name": "School Transportation News",
+      "date": "2026-12-08",
+      "url": "https://stnonline.com/special-reports/california-operator-to-test-grid-benefits-with-v2g-electric-school-bus-hub/"
+     }
+    ]
+   },
+   {
+    "tag": "First power in 2027",
+    "title": "Nevada site will try new underground heat",
+    "summary": "Sage Geosystems is starting to build with Ormat at Blue Mountain in Nevada. The aim is to make power from heat deep underground with newer methods. The site should begin operating in 2027.",
+    "why": "Lost water is a main problem. The company says losses at its Texas pilot fell from 8.8% to below 5%, and its goal is below 2%.",
+    "sources": [
+     {
+      "name": "Fortune, via Yahoo Finance",
+      "date": "2026-12-05",
+      "url": "https://finance.yahoo.com/energy/articles/viability-next-gen-geothermal-grid-080300375.html"
+     }
+    ]
+   },
+   {
+    "tag": "Tested in 2026",
+    "title": "University transformer runs on a real line",
+    "summary": "A transformer from North Carolina State University ran on a live power line at a test site in Massachusetts. It handled up to 1 MW, enough for about 600 homes.",
+    "why": "This is a prototype, not a product. But it gives power companies independent test data, and waits for large ordinary transformers can last years.",
+    "sources": [
+     {
+      "name": "NC State University",
+      "date": "2026-11-19",
+      "url": "https://news.ncsu.edu/2026/11/a-new-era-for-the-energy-grid/"
+     },
+     {
+      "name": "MIT Technology Review",
+      "date": "2026-10-27",
+      "url": "https://www.technologyreview.com/2026/10/27/1147684/solid-state-transformers/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Early stage",
+    "title": "Tiny reactor will test new uses",
+    "summary": "The Energy Department is developing MARVEL, a very small test reactor at Idaho National Laboratory. It should make about 10 kW of electricity. Five groups were chosen to propose tests, including Amazon's cloud business.",
+    "why": "That is only enough power for a few homes. Its value is in learning how very small reactors behave. No operating date is given.",
+    "sources": [
+     {
+      "name": "US Energy Department",
+      "date": "2025-06-16",
+      "url": "https://www.energy.gov/ne/marvel-microreactor-project"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "Pay",
+    "title": "Power-line workers earn above $95,000",
+    "summary": "Half of US power-line workers earned more than $95,320 in May 2025, official figures show. Their jobs are forecast to grow 10% from 2025 to 2035, much faster than average.",
+    "why": "You usually need a high school diploma, not a degree. Apprenticeships can take up to three years, and a commercial driving licence often helps.",
+    "sources": [
+     {
+      "name": "US Bureau of Labor Statistics",
+      "date": "2026-11-30",
+      "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "A certificate for battery installers",
+    "summary": "NABCEP offers a certificate for people who lead battery installations. You need 58 hours of advanced battery training and the OSHA 30 safety course. The exam is in English and Spanish.",
+    "why": "You must also show recent project work where you made decisions. Keep records of each job now: size, date and your role.",
+    "sources": [
+     {
+      "name": "NABCEP",
+      "date": "2026-05-04",
+      "url": "https://www.nabcep.org/certifications/energy-storage-installation-professional-esip"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Free online lessons on safe rooftop solar",
+    "summary": "The non-profit group IREC has free online courses on checking rooftop solar plans and installations. Many lessons last 10 to 35 minutes. They cover grounding, cables, fire safety and fast shutdown.",
+    "why": "They were made for building inspectors. Installers can use them to learn what an inspector looks for before the visit.",
+    "sources": [
+     {
+      "name": "IREC Clean Energy Training",
+      "date": "",
+      "url": "https://cleanenergytraining.org/code-official-training"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "Energy employers struggle to find workers",
+    "summary": "About 70% of power-generation employers told a government survey that hiring was difficult in 2025. The US energy sector had about 8.4 million jobs that year.",
+    "why": "The report says electrical skills are especially short. But solar and wind jobs fell slightly in 2025, so skills that fit several industries are safer.",
+    "sources": [
+     {
+      "name": "US Energy Department",
+      "date": "",
+      "url": "https://www.energy.gov/documents/2026-useer-national-report"
+     },
+     {
+      "name": "Energy Central",
+      "date": "2026-09-07",
+      "url": "https://www.energycentral.com/workforce/post/news-we-dug-through-the-doe-s-annual-energy-workforce-report-so-that-lE0Fs5AStbRHj8T"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Pay",
+    "title": "Same repair skills, very different pay",
+    "summary": "Workers who repair electrical equipment earn a middle wage of $105,740 a year at power companies. In repair shops, the middle figure is $55,540. Both official figures are for May 2025.",
+    "why": "The jobs are not identical, and utility work can need more training. Still, motor and relay repair skills may open a better-paid door.",
+    "sources": [
+     {
+      "name": "US Bureau of Labor Statistics",
+      "date": "2026-09-14",
+      "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/electrical-and-electronics-installers-and-repairers.htm?external_link=true"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "The certificate for grid control rooms",
+    "summary": "People who run the high-voltage grid can take an exam from NERC, the grid reliability body. There are four types, including one for transmission operators. The certificate must be renewed every three years.",
+    "why": "Register and pay with NERC first, then book a test centre. Places fill up near the end of the year, so book early.",
+    "sources": [
+     {
+      "name": "Pearson VUE",
+      "date": "2026-11-05",
+      "url": "https://www.pearsonvue.com/us/en/nerc.html"
+     },
+     {
+      "name": "O*NET OnLine",
+      "date": "",
+      "url": "https://www.onetonline.org/link/certinfo/5723-B"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "Wind technician jobs may grow 30%",
+    "summary": "Official forecasts show wind technician jobs growing 30% from 2025 to 2035. The middle wage was $64,120 a year in May 2025.",
+    "why": "It is a small trade, with about 1,500 openings a year. Most people start with a technical school certificate, then train at the employer.",
+    "sources": [
+     {
+      "name": "US Bureau of Labor Statistics",
+      "date": "2026-08-27",
+      "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Georgia Power pays beginners to train",
+    "summary": "Georgia Power's six-week course for new line workers pays $21 an hour and costs nothing. No experience is needed. Applications are closed for now, and the next start date is not set.",
+    "why": "Finishing the course helps your apprenticeship application but does not promise a job. Check the page often, and get your school documents ready.",
+    "sources": [
+     {
+      "name": "Georgia Power",
+      "date": "",
+      "url": "https://www.georgiapower.com/about/company/careers/lineworker-entry.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Meta's free electrical course has limits",
+    "summary": "Meta trains new electrical workers in Louisiana for five weeks. The company pays for travel and housing and promises a job. Quartz reports that the job ends when building on that site ends.",
+    "why": "Five weeks cannot replace years of apprenticeship. Before you join, ask if the hours count towards an electrician's licence in your state.",
+    "sources": [
+     {
+      "name": "Quartz",
+      "date": "2026-07-15",
+      "url": "https://qz.com/meta-google-blackrock-electrician-training-business-model-071026"
+     }
+    ],
+    "background": true
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "read a battery's two sizes",
+   "steps": [
+    "Find two numbers on the project sheet. MW is power: how fast the battery can give energy. MWh is energy: how much it can hold.",
+    "Divide energy by power to get the hours. Example: 200 MWh ÷ 50 MW = 4 hours at full power. At half power, 200 ÷ 25 = 8 hours.",
+    "Ask where the numbers were measured. Energy inside the cells is higher than energy at the grid meter, because cables, electronics and cooling use some of it."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-04",
+   "title": "measure the energy a battery loses",
+   "steps": [
+    "Choose a period that starts and ends at the same charge level. Read the energy in and the energy out at the same grid meter.",
+    "Divide out by in. Example: 220 MWh goes in and 187 MWh comes out. 187 ÷ 220 = 0.85, or 85%. The loss is 220 − 187 = 33 MWh.",
+    "Track the result every month. A slow fall can come from ageing. A sudden fall can mean a cooling fault, a faulty power unit or a wrong meter."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-05",
+   "title": "choose safe charge limits",
+   "steps": [
+    "Read the maker's lowest and highest allowed charge level. The warranty usually depends on staying inside these limits.",
+    "Work out the usable energy. Example: a 200 MWh battery runs between 10% and 90%. 90 − 10 = 80%, and 200 × 0.80 = 160 MWh.",
+    "Compare income with wear. A wider range sells more energy each day but can age the cells faster. Do not leave the battery full for long without a reason."
+   ],
+   "paper": {
+    "finding": "Pacific Northwest National Laboratory tested lithium battery cells and a module for about four years. Both lost about 12% of their capacity after about 3,000 cycles. Cells used at a lower charge level with smaller swings aged less.",
+    "limit": "These are conference slides from a laboratory at 25 °C, so batteries outdoors may age differently.",
+    "source": {
+     "name": "PNNL, at a Sandia forum",
+     "date": "",
+     "url": "https://www.sandia.gov/app/uploads/sites/163/2026/06/204_FINAL_2026ESSRF_CHOI_DAIWON.pdf"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "plan one day of charging",
+   "steps": [
+    "Start from the evening. Write down when power is most needed and how much energy you must deliver. Then look for the cheapest hours before that, often around midday.",
+    "Add the losses. Example: you must deliver 170 MWh and the battery returns 85%. 170 ÷ 0.85 = 200 MWh to buy. At 50 MW, charging takes 200 ÷ 50 = 4 hours.",
+    "Leave some spare time and energy. Clouds, heat limits or a grid order can change the plan. Agree in advance who may change it and how to record this."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-07",
+   "title": "count cycles for the warranty",
+   "steps": [
+    "One full cycle means the battery has given out its whole rated energy once. Two half discharges also make one full cycle. Check how your warranty defines it.",
+    "Example: a 200 MWh battery gives 120 MWh in the evening and 60 MWh in the morning. 120 + 60 = 180, and 180 ÷ 200 = 0.9 cycles that day.",
+    "Add up the cycles each month and compare them with the yearly warranty limit. If you are ahead of the limit, save the next cycles for the hours with the best price."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-08",
+   "title": "notice early warning signs",
+   "steps": [
+    "Look at the differences between cells, not only the average. One cell that is hotter or has a different voltage than its neighbours deserves a check.",
+    "Example: most cells rest at 3.31 V and one is at 3.24 V. 3.31 − 3.24 = 0.07 V, or 70 mV. Compare this with the maker's limit and with last week's gap.",
+    "If there is smoke, gas, a strange smell or fast heating, do not open the container. Keep people away, follow the site emergency plan and call the fire service. Follow local rules and the maker's manual."
+   ],
+   "paper": {
+    "finding": "US research group EPRI studied 150 battery failures worldwide. Failures for each GWh installed fell 98% from 2018 to 2025. There were 24 recorded cases in 2025, and 93% of all cases had no injuries or deaths.",
+    "limit": "Some failures are never reported, so the real number may be higher.",
+    "source": {
+     "name": "EPRI, copy at Wisconsin Public Radio",
+     "date": "",
+     "url": "https://www.wpr.org/wp-content/uploads/2026/10/3002034920_Risk-Factors-and-Failure-Statistics-of-Lithium-Ion-BESS.pdf"
+    }
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "title": "test the real capacity each year",
+   "steps": [
+    "Agree the test method with the maker first. Use the same power, temperature range and charge limits every year, or the results cannot be compared.",
+    "Divide the measured energy by the first-year figure. Example: 184 MWh ÷ 200 MWh = 0.92, or 92%. The loss is 8%. Over 4 years, 8 ÷ 4 = 2% a year.",
+    "Compare the result with the warranty curve. If it is lower, save the raw data and contact the maker in writing. Also update your evening plan to the new capacity."
+   ],
+   "paper": {
+    "finding": "The University of Kentucky and power company PPL studied a 2 MWh grid battery that started in 2017. By the end of 2025 it had lost about 13% of its capacity.",
+    "limit": "This is one small, early battery, so newer and larger ones may age differently.",
+    "source": {
+     "name": "University of Kentucky, IEEE Access",
+     "date": "2026-05-14",
+     "url": "https://sparklab.engr.uky.edu/sites/spark/files/2026-07/UK%20SPARK%20PPL%20Utility%20Scale%20BESS%20Field%20Experience%20Technology%20Review%20IEEE%20Access%202026.pdf"
+    }
+   }
+  }
+ ],
+ "charts": [
+  {
+   "title": "Where power-line workers earn most",
+   "prefix": "$",
+   "suffix": "",
+   "note": "Middle yearly pay by type of employer, May 2025.",
+   "source": {
+    "name": "US Bureau of Labor Statistics",
+    "date": "2026-11-30",
+    "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm"
+   },
+   "bars": [
+    {
+     "label": "Federal agencies",
+     "value": 111900,
+     "highlight": false
+    },
+    {
+     "label": "Power companies",
+     "value": 103060,
+     "highlight": true
+    },
+    {
+     "label": "Local government",
+     "value": 90060,
+     "highlight": false
+    },
+    {
+     "label": "Line builders",
+     "value": 76060,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "title": "Batteries give more evening power",
+   "prefix": "",
+   "suffix": " MW",
+   "note": "Battery output between 6 and 7 pm, its highest hour, in the power market run from California. The market also covers parts of other western states.",
+   "source": {
+    "name": "California ISO market monitor",
+    "date": "2026-10-28",
+    "url": "https://www.caiso.com/documents/2025-special-report-on-battery-storage-oct-28-2026.pdf"
+   },
+   "bars": [
+    {
+     "label": "2024",
+     "value": 5700,
+     "highlight": false
+    },
+    {
+     "label": "2025",
+     "value": 9100,
+     "highlight": true
+    }
+   ]
+  }
+ ]
+}
