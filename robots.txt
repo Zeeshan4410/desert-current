@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zeeshan4410.github.io/desert-current/sitemap.xml
