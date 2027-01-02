@@ -1,0 +1,593 @@
+{
+ "place": "europe",
+ "made": "2027-01-02",
+ "topic": "Heat pumps that use less power",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Germany",
+    "title": "Second power tunnel under Elbe approved",
+    "summary": "Germany's grid regulator has approved a second cable tunnel under the river Elbe. It is about 5 km long and will carry 2 GW of power. Grid company Amprion will build it.",
+    "why": "Amprion expects five to six years of building. That means long work for tunnel, cable and high-voltage crews. The nearby SuedLink tunnel is mostly complete.",
+    "sources": [
+     {
+      "name": "Bundesnetzagentur",
+      "date": "2026-12-17",
+      "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261215_V48.html"
+     }
+    ]
+   },
+   {
+    "tag": "Türkiye",
+    "title": "Türkiye's grid batteries have a breakthrough year",
+    "summary": "Türkiye put 1.5 GW of grid batteries into service in 2026, says the storage association EDSİS. Most were built with solar plants. It expects total storage of 5 GWh by the end of 2027.",
+    "why": "The 2027 figure is a forecast from the industry's own group. Permits for wind with batteries take about a year longer than for solar, so solar teams are busy first.",
+    "sources": [
+     {
+      "name": "Balkan Green Energy News",
+      "date": "2026-12-25",
+      "url": "https://balkangreenenergynews.com/investments-in-battery-storage-in-turkey-seen-reaching-usd-3-5-billion-in-2027/"
+     }
+    ]
+   },
+   {
+    "tag": "Ukraine",
+    "title": "Ukraine may set a renewables record",
+    "summary": "Ukraine was expected to add about 2 GW of solar and up to 600 MW of wind in 2026. The forecast is from the research firm Rystad Energy. Official figures are due in February.",
+    "why": "A September wind auction drew bids for more power than was on offer. War risk, weak grids and limited insurance still slow the work.",
+    "sources": [
+     {
+      "name": "Mezha, on a report by The Guardian",
+      "date": "2026-12-29",
+      "url": "https://mezha.net/es/news/mezha-e2d4eb3fb8f5a7013e3056ee_ucrania-se-encamina-a-registrar-su/"
+     }
+    ]
+   },
+   {
+    "tag": "Poland",
+    "title": "Poland's first sea wind farm takes shape",
+    "summary": "All 76 turbines now stand at Baltic Power, Poland's first wind farm at sea. Over a third were already making power in October. Its full size is about 1.2 GW.",
+    "why": "The owners, Orlen and Northland Power, aimed for full operation in 2026. We found no notice yet that this was reached. Testing and repair teams are needed next.",
+    "sources": [
+     {
+      "name": "Offshore Wind",
+      "date": "2026-10-07",
+      "url": "https://offshorewind.biz/2026/10/07/all-turbines-installed-at-polands-first-offshore-wind-farm"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "France",
+    "title": "France opens its largest battery site",
+    "summary": "TagEnergy has opened a battery site near Reims that can supply 240 MW for two hours. It has been running since May. The company calls it the largest in France.",
+    "why": "The title may not last. Grid operator RTE says about 180 battery projects already have a right to connect, though not all will be built.",
+    "sources": [
+     {
+      "name": "Connaissance des Énergies, AFP",
+      "date": "2026-10-01",
+      "url": "https://www.connaissancedesenergies.org/afp/le-plus-grand-site-de-stockage-delectricite-par-batteries-en-france-inaugure-pres-de-reims-261001"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Spain",
+    "title": "Spain supports seven water storage projects",
+    "summary": "Spain awarded €165 million to seven pumped hydro projects in July. Together they are planned at 2,071 MW. These plants pump water uphill and release it later to make power.",
+    "why": "Aid is only an early step; the plants are not built. Water storage can run much longer than most batteries, and needs civil, mechanical and electrical engineers.",
+    "sources": [
+     {
+      "name": "Energías Renovables",
+      "date": "2026-12-30",
+      "url": "https://www.energias-renovables.com/almacenamiento/la-vuelta-de-tuerca-que-falta-20261229"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Norway",
+    "title": "Norway builds a pump for dry years",
+    "summary": "Statkraft is building a new pump at Blåsjø, a very large lake used to store water for power. It costs about 300 million kroner and should run by December 2027.",
+    "why": "The pump lifts water about 60 metres, so more of it can be saved for winter. Small upgrades like this use dams and lines that already exist.",
+    "sources": [
+     {
+      "name": "Statkraft",
+      "date": "2026-06-15",
+      "url": "https://www.statkraft.com/newsroom/news-and-stories/2026/statkraft-to-pump-more-water-into-blasjo-reservoir/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Italy",
+    "title": "Record-deep cable joins Sicily and Sardinia",
+    "summary": "Nexans has finished laying the sea cable between Sicily and Sardinia for grid company Terna. At its deepest point it lies 2,150 metres down. It is part of the Tyrrhenian Link.",
+    "why": "Laid does not mean running: converter stations on land must also be finished and tested. The full link is planned to carry 1,000 MW.",
+    "sources": [
+     {
+      "name": "Nexans",
+      "date": "2026-01-07",
+      "url": "https://www.nexans.com/?p=29055"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "ai": [
+   {
+    "tag": "EU",
+    "title": "Slow power links cost Europe AI investment",
+    "summary": "A European Commission report says data centres use about 3% of Europe's electricity. This could reach 9–12% if the EU meets its AI goals. Grid links can take years.",
+    "why": "A planned EU law would limit permit decisions to 12 months in chosen areas. That does not fix the wait for the grid, so grid planners stay in demand.",
+    "sources": [
+     {
+      "name": "S&P Global",
+      "date": "2026-11-30",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/113026-slow-time-to-power-costs-europe-billions-in-ai-data-center-investment-ec"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Switzerland",
+    "title": "AI helps balance the Swiss grid",
+    "summary": "Swiss grid operator Swissgrid uses its own AI tool to keep supply and demand equal. It picks the cheapest reserve power on offer and switches it on automatically.",
+    "why": "Staff hardly used it at first, and people still check its results. Swissgrid gives no savings figure, so judge the gain with care.",
+    "sources": [
+     {
+      "name": "Swissgrid",
+      "date": "2026-02-18",
+      "url": "https://www.swissgrid.ch/en/home/newsroom/blog/2026/artificial-intelligence-in-grid-operations.html"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Ireland",
+    "title": "Irish data centres must bring own power",
+    "summary": "Data centres used 23% of Ireland's metered electricity in 2025. New ones must now provide power plants or storage to match their demand. They must also cover 80% of yearly use with new Irish renewables.",
+    "why": "The renewables rule is phased in over six years. Other countries with crowded grids may study it. It links data-centre jobs with batteries, gas engines and wind.",
+    "sources": [
+     {
+      "name": "CRU, Irish energy regulator",
+      "date": "2025-12-12",
+      "url": "https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/"
+     },
+     {
+      "name": "Data Center Dynamics",
+      "date": "2026-07-15",
+      "url": "https://www.datacenterdynamics.com/en/news/data-centers-in-ireland-consumed-23-of-national-electricity-in-2025-report/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Finland",
+    "title": "AI centre will help heat Helsinki",
+    "summary": "OnZero and the energy company Helen have agreed to send heat from a new AI data centre into Helsinki's heating network. They say it could warm 70,000 flats. Operation is planned to begin in 2027.",
+    "why": "Computers turn almost all their power into heat. Reusing it works best where a city already has hot-water pipes. These are the companies' own figures.",
+    "sources": [
+     {
+      "name": "Data Center Dynamics",
+      "date": "2026-09-01",
+      "url": "https://www.datacenterdynamics.com/en/news/onzero-partners-with-helen-to-connect-helsinki-ai-data-center-to-district-heating-network/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Europe",
+    "title": "Europe builds free AI for power grids",
+    "summary": "A group of 48 European organisations is building open AI models for power grids, called AI.Grids. They will use real data from grid operators. The first product is planned for early 2027.",
+    "why": "Open source means anyone can read and test the code. Students can learn from such tools without paying for costly grid software.",
+    "sources": [
+     {
+      "name": "Fraunhofer ICT Group",
+      "date": "2026-06-30",
+      "url": "https://www.iuk.fraunhofer.de/en/news-web/2026/aigGrids-europes-open-initiative-for-ai-in-the-electricity-sector.html"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "Planned for 2027",
+    "title": "Finland stores heat in hot sand",
+    "summary": "Polar Night Energy and Lahti Energia plan a large sand store in Vääksy, Finland. It should hold 250 MWh of heat and give up to 2 MW to the town's heating network.",
+    "why": "Cheap power heats the sand, which stays hot for days. Completion was planned for summer 2027; we found no newer progress report.",
+    "sources": [
+     {
+      "name": "Energy-Storage.news",
+      "date": "2025-11-26",
+      "url": "https://www.energy-storage.news/250mwh-sand-battery-to-start-construction-in-finland-for-both-heating-and-ancillary-services/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "From 2027",
+    "title": "Salt-based grid batteries head for Europe",
+    "summary": "China's CATL and the Dutch firm Alfen plan to install 5 GWh of sodium batteries in Europe, starting in 2027. Sodium is found in common salt and is easier to get than lithium.",
+    "why": "It is a first agreement, not a list of fixed projects. Sodium batteries do not behave exactly like lithium ones, so the maker's training will matter.",
+    "sources": [
+     {
+      "name": "CnEVPost",
+      "date": "2026-07-16",
+      "url": "https://cnevpost.com/2026/07/16/catl-sodium-battery-storage-europe-alfen-deal/"
+     },
+     {
+      "name": "Alfen",
+      "date": "2026-07-16",
+      "url": "https://alfen.com/en/news/alfen-and-catl-reach-5-gwh-sodium-ion-battery-storage-partnership-in-europe"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Starting now",
+    "title": "German batteries learn to steady the grid",
+    "summary": "SMA says its battery inverter is the first certified to steady Germany's grid the way heavy spinning generators do. Grid companies there now pay for this service in contracts of 2 to 10 years.",
+    "why": "When old power plants close, the grid loses their steady spin. Engineers call this grid-forming control. It is a useful term to learn for battery jobs.",
+    "sources": [
+     {
+      "name": "Energy-Storage.news",
+      "date": "2026-09-29",
+      "url": "https://www.energy-storage.news/sma-battery-inverter-first-to-win-grid-forming-certification-for-german-inertia-market/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "First plant running",
+    "title": "Closed pipes bring up deep heat",
+    "summary": "Eavor's plant at Geretsried, Germany, sent its first power to the grid in December 2025. Water moves through closed underground loops, so no hot spring is needed. The design is for 8 MW of power.",
+    "why": "An earlier project at this site failed because the rock held too little water. We found no independent output figures yet, and it relied on large public aid.",
+    "sources": [
+     {
+      "name": "POWER magazine",
+      "date": "2026-01-08",
+      "url": "https://www.powermag.com/eavors-first-of-its-kind-closed-loop-geothermal-project-produces-grid-power-in-germany/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Tested at sea",
+    "title": "Drone checks wind blades while turning",
+    "summary": "A self-flying drone has inspected sea wind turbines in Denmark without stopping them. The Danish start-up Quali Drone did the test at RWE's Rødsand 2 wind farm. The project uses AI to look for damage.",
+    "why": "Turbines are normally stopped for this check, which loses power sales. The sea test showed only surface damage. Technicians will still do the repairs.",
+    "sources": [
+     {
+      "name": "RWE",
+      "date": "2026-01-15",
+      "url": "https://dk.rwe.com/en/press-and-news/2026-01-15-first-autonomous-inspection-of-operational-offshore-wind-turbines-demonstrated/"
+     },
+     {
+      "name": "RWE",
+      "date": "2023-10-13",
+      "url": "https://www.rwe.com/en/press/rwe-offshore-wind-gmbh/2023-10-13-aquada-go-new-drone-technology-use-artificial-intelligence/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "France",
+    "title": "Enedis seeks about 1,400 apprentices",
+    "summary": "French grid company Enedis wants about 1,400 apprentices for 2027. The first technical places open on 11 January. Levels run from trade certificate to master's degree.",
+    "why": "Apprentices work and study at the same time. Apply through the Enedis careers page. An online job fair runs from 1 to 5 February.",
+    "sources": [
+     {
+      "name": "France Travail",
+      "date": "2026-12-07",
+      "url": "https://www.francetravail.fr/actualites/a-laffiche/2026/alternance-2027-enedis.html"
+     }
+    ]
+   },
+   {
+    "tag": "France",
+    "title": "New French label for battery installers",
+    "summary": "France has a new QualiPV qualification for companies that fit batteries of up to 100 kWh. It covers batteries with or without solar panels.",
+    "why": "It is not an RGE label, which is a separate French quality mark. Installers should check which one a customer or aid scheme asks for.",
+    "sources": [
+     {
+      "name": "CAPEB, French builders' association",
+      "date": "2026-12-17",
+      "url": "https://www.capeb.fr/actualites/qualipv-module-batterie-nouvelle-qualification-dediee-au-stockage-delectricite"
+     }
+    ]
+   },
+   {
+    "tag": "Pay in Germany",
+    "title": "Berlin electricians' agreed pay rises",
+    "summary": "The union rate for electrical trades in Berlin and Brandenburg is now €20.10 an hour for the main pay group. That is €3,497.40 a month before tax.",
+    "why": "It applies to firms bound by the agreement; others may pay differently. Ask which pay group a job offer uses. The next rise comes in January 2028.",
+    "sources": [
+     {
+      "name": "IG Metall",
+      "date": "2026-08-25",
+      "url": "https://www.igmetall.de/tarif/tarifrunden/handwerk/tarifergebnis-elektrohandwerk-berlin-brandenburg-2026"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Germany",
+    "title": "Work in Germany before full recognition",
+    "summary": "Skilled workers from outside the EU can start a job in Germany while their training is being recognised. It is called a recognition partnership. They need German at level A2 and a job contract.",
+    "why": "You also need a state-recognised qualification of at least two years, or a degree. The permit is for one year and can reach three. Check the rules with the German embassy.",
+    "sources": [
+     {
+      "name": "Make it in Germany, federal government",
+      "date": "",
+      "url": "https://www.make-it-in-germany.com/de/unternehmen/einreise/beschaeftigung-anerkennungspartnerschaft"
+     }
+    ]
+   },
+   {
+    "tag": "Norway",
+    "title": "How foreign electricians qualify in Norway",
+    "summary": "Electricians trained outside Europe need approval from Norway's safety agency, DSB. They must show their training and at least one year of work in the trade. The fee is 3,200 kroner.",
+    "why": "DSB answers within four months once all papers are in. Get employer letters and approved translations first, because missing papers stop the clock.",
+    "sources": [
+     {
+      "name": "DSB, approval from outside the EU/EEA",
+      "date": "",
+      "url": "https://dsb.no/lover/elektriske-anlegg-og-elektrisk-utstyr/artikler/work-as-electrician-or-electro-professional-in-norway/electro-profassionals-abroad/approval-outside-eueea"
+     },
+     {
+      "name": "DSB, fees and times",
+      "date": "",
+      "url": "https://dsb.no/en/Electrical-safety/kvalifikasjoner-foretak-og-virksomhet/Apply-for-approval-as-electrical-professionals-in-Norway"
+     }
+    ]
+   },
+   {
+    "tag": "UK",
+    "title": "England helps pay for heat pump training",
+    "summary": "The UK government offers up to £500 off heat pump courses held in England. It is for heating engineers who work alone, in firms of up to 250 people, or have no job.",
+    "why": "You or your firm must already belong to an approved heating scheme, such as Gas Safe. Ask the training centre to take the discount off when you book.",
+    "sources": [
+     {
+      "name": "GOV.UK",
+      "date": "2026-09-08",
+      "url": "https://www.gov.uk/government/publications/heat-training-grant-for-heat-pumps"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Italy",
+    "title": "Italy's grid company plans 1,400 hires",
+    "summary": "Terna plans 1,400 new hires by 2028, the jobs site TiConsiglio reports. It looks for electrical and civil engineers, grid technicians and cyber security staff.",
+    "why": "Young people with a technical school diploma can also apply and train at the company. Check open jobs only on Terna's own site.",
+    "sources": [
+     {
+      "name": "TiConsiglio",
+      "date": "2026-08-03",
+      "url": "https://www.ticonsiglio.com/terna-assunzioni-maxi-piano-crescita/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Free European course on ground heat pumps",
+    "summary": "The EU-funded project GEOBOOST offers a free online course on heat pumps that take warmth from the ground. The Technical University of Munich links to it. It is taught in separate modules.",
+    "why": "TU Delft has a six-week online course on low-carbon heating too. It asks only for school maths and physics. Check certificate prices before you enrol.",
+    "sources": [
+     {
+      "name": "Technical University of Munich",
+      "date": "2025-09-15",
+      "url": "https://www.cee.ed.tum.de/hydro/news/article/geoboost-mooc-free-online-course-on-geothermal-heat-pump-ght-technologies/"
+     },
+     {
+      "name": "TU Delft",
+      "date": "",
+      "url": "https://online-learning.tudelft.nl/courses/decarbonization-of-heat-an-introduction-to-sustainable-heating-and-cooling-systems"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "UK",
+    "title": "British grid companies are growing fast",
+    "summary": "Scottish Power's network business plans to grow from about 1,200 to 2,600 people over the next few years. Its head calls it the fastest hiring since the 1950s.",
+    "why": "National Grid and UK Power Networks also planned to add staff. High-voltage skills are scarce, so experience with substations and cables is valuable.",
+    "sources": [
+     {
+      "name": "Electrical Review",
+      "date": "2026-01-06",
+      "url": "https://www.electricalreview.co.uk/posts/power-grid-hiring-ramps-up-as-networks-race-to-deliver-uk-energy-transition"
+     }
+    ],
+    "background": true
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "find out how much heat a home needs",
+   "steps": [
+    "A heat pump should fit the home's heat need, not the size of the old boiler. Collect the yearly gas use in kWh from the last two or three bills.",
+    "Example: a home burns 15,000 kWh of gas and the boiler is 90% efficient. Heat = 15,000 × 0.90 = 13,500 kWh. If local design tables give 2,000 full-load hours, 13,500 ÷ 2,000 = 6.75 kW.",
+    "This is only a first check. A proper design works out the heat loss of each room on the coldest local day. Ask the installer to show you that sheet."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-04",
+   "title": "read a heat pump's yearly score",
+   "steps": [
+    "The yearly score is heat delivered ÷ electricity used. Installers call it the seasonal performance factor. You need two meters or a display that shows both figures.",
+    "Example: the meters show 12,250 kWh of heat and 3,500 kWh of electricity for the year. 12,250 ÷ 3,500 = 3.5. Each unit of power gave 3.5 units of heat.",
+    "Write the figure down every month. Winter is normally lower than autumn. When you compare two systems, check that both count pumps and any backup heater."
+   ],
+   "paper": {
+    "finding": "Germany's Fraunhofer ISE measured 77 heat pumps in homes for one to three families. Air models averaged 3.4 and ground models 4.3. The age of the building did not explain the differences.",
+    "limit": "Only 16 of them were ground models, and the institute says the winters were fairly mild.",
+    "source": {
+     "name": "Fraunhofer ISE",
+     "date": "2025-11-03",
+     "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2025/fraunhofer-ise-research-project-completed-heat-pumps-provide-climate-friendly-heating-in-existing-buildings.html"
+    }
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "title": "lower the water temperature step by step",
+   "steps": [
+    "The cooler the heating water, the less power the pump needs. Find the heating curve in the control menu. It sets the water temperature for each outdoor temperature.",
+    "Example: a pump uses 3,500 kWh a year. You lower the curve by 4 degrees and save about 2.5% for each. 4 × 2.5 = 10%, and 3,500 × 0.10 = 350 kWh. At €0.30 that is €105 a year.",
+    "Go down one degree, wait two cold days, then check the coldest room. Stop when it is no longer warm enough. Do not lower hot tap water below the safe level in local health rules."
+   ],
+   "paper": {
+    "finding": "A study used sensor data from 1,023 heat pumps in ten Central European countries. Lowering the heating curve by 1 degree would cut energy use by about 2.6% on average. About 10% of the pumps were too large.",
+    "limit": "All the pumps came from one maker, so other brands may give different results.",
+    "source": {
+     "name": "Nature Communications, free copy at University of Bamberg",
+     "date": "",
+     "url": "https://fis.uni-bamberg.de/bitstreams/2f0170ed-652f-455e-abb8-733ae7cd1f58/download"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "check if the radiators are large enough",
+   "steps": [
+    "Radiators give less heat when the water is cooler. Makers list the output for water 50 degrees warmer than the room. With a heat pump the gap is often only about 20 degrees.",
+    "Example: a radiator is rated 1,500 W at a 50-degree gap. At 20 degrees it gives about 30% of that: 1,500 × 0.30 = 450 W. If the room needs 600 W, 600 − 450 = 150 W is missing.",
+    "Start with the worst room. Seal draughts, then fit a deeper radiator or a small fan unit there. Changing one or two radiators can let the whole system run cooler."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-07",
+   "title": "stop a pump starting too often",
+   "steps": [
+    "A heat pump works best in long, calm runs. Many short runs waste power and wear the compressor. Look in the menu for the number of starts and the running hours.",
+    "Example: in one day the pump ran 6 hours with 24 starts. 6 × 60 = 360 minutes, and 360 ÷ 24 = 15 minutes a run. That is short. After changes it ran 9 hours with 6 starts: 540 ÷ 6 = 90 minutes.",
+    "Open the room valves more, so enough water can move. Lower the heating curve before you turn rooms off. If short runs go on in cold weather, ask the installer about pump size or a water tank."
+   ],
+   "paper": {
+    "finding": "Swiss researchers read smart-meter data from 503 homes with heat pumps. Of 243 pumps checked in detail, about 17% ran in an unusual way. Air models stood out more than twice as often as ground models.",
+    "limit": "The data came every 15 minutes, so the study could not see shorter runs.",
+    "source": {
+     "name": "Applied Energy, free copy at University of Bamberg",
+     "date": "2023-08-18",
+     "url": "https://www.Uni-Bamberg.de/fileadmin/eesys/Publications/1-s2.0-S030626192301098X-main.pdf"
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "title": "keep the outdoor unit free in winter",
+   "steps": [
+    "Frost on the outdoor unit is normal in cold, damp air. The pump melts it by itself for a few minutes. A cloud of steam at that time is not smoke.",
+    "Example: a pump gives 6 kW but stops heating for 6 minutes each hour. 60 − 6 = 54 minutes, and 54 ÷ 60 = 0.90. Average heat is at most 6 × 0.90 = 5.4 kW. Allow for this when you choose the size.",
+    "Clear leaves and snow, and keep the space the manual asks for. Check that melt water drains and does not freeze on a path. Never chip ice with a tool. Thick ice that stays needs a technician."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-09",
+   "title": "compare the yearly cost with gas",
+   "steps": [
+    "Use the same heat need for both systems. Take the full price per kWh from your own bills, with taxes and grid fees. Add yearly service costs for each.",
+    "Example: a home needs 12,600 kWh of heat. Gas at 90%: 12,600 ÷ 0.90 = 14,000 kWh × €0.11 = €1,540. Heat pump at 3.5: 12,600 ÷ 3.5 = 3,600 kWh × €0.30 = €1,080. It saves €460 a year.",
+    "Repeat the sum with a weaker score, such as 2.8, and with dearer power. If it still works, the plan is safer. Only certified people may open the cooling circuit, so include their visits in the cost."
+   ],
+   "paper": null
+  }
+ ],
+ "charts": [
+  {
+   "title": "Data centres take more of Ireland's power",
+   "prefix": "",
+   "suffix": "%",
+   "note": "Share of national electricity demand. The 2034 figure is a forecast by grid operator EirGrid.",
+   "source": {
+    "name": "CRU, Irish energy regulator",
+    "date": "2025-12-12",
+    "url": "https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/"
+   },
+   "bars": [
+    {
+     "label": "2015",
+     "value": 5,
+     "highlight": false
+    },
+    {
+     "label": "2024",
+     "value": 22,
+     "highlight": false
+    },
+    {
+     "label": "2034 forecast",
+     "value": 31,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "What German electrical apprentices earn",
+   "prefix": "€",
+   "suffix": "",
+   "note": "Agreed monthly pay before tax from January 2027, in Hesse and Rhineland-Palatinate. For firms bound by the agreement.",
+   "source": {
+    "name": "IG Metall",
+    "date": "2026-11-20",
+    "url": "https://www.igmetall.de/tarif/tarifrunden/handwerk/tarifergebnis-elektrohandwerk-hessen-rheinland-pfalz-2026"
+   },
+   "bars": [
+    {
+     "label": "First year",
+     "value": 980,
+     "highlight": false
+    },
+    {
+     "label": "Second year",
+     "value": 1060,
+     "highlight": false
+    },
+    {
+     "label": "Third year",
+     "value": 1205,
+     "highlight": false
+    },
+    {
+     "label": "Fourth year",
+     "value": 1270,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "Ground heat pumps did better in homes",
+   "prefix": "",
+   "suffix": "",
+   "note": "Units of heat for each unit of electricity, yearly average. Measured on 77 heat pumps in German homes.",
+   "source": {
+    "name": "Fraunhofer ISE",
+    "date": "2025-11-03",
+    "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2025/fraunhofer-ise-research-project-completed-heat-pumps-provide-climate-friendly-heating-in-existing-buildings.html"
+   },
+   "bars": [
+    {
+     "label": "Heat from ground",
+     "value": 4.3,
+     "highlight": true
+    },
+    {
+     "label": "Heat from air",
+     "value": 3.4,
+     "highlight": false
+    }
+   ]
+  }
+ ]
+}
