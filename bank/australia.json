@@ -1,0 +1,586 @@
+{
+ "place": "australia",
+ "made": "2027-01-02",
+ "topic": "Checking rooftop solar for faults",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Support agreed",
+    "title": "New South Wales backs ten wind farms",
+    "summary": "The state agreed long-term income support for ten wind projects in December. Together they plan nearly 5.8 GW. Six solar projects were also chosen, RenewEconomy reports.",
+    "why": "Only one of the ten wind farms is being built so far. The projects must finish by 2032, so more building work could follow.",
+    "sources": [
+     {
+      "name": "RenewEconomy",
+      "date": "2026-12-10",
+      "url": "https://reneweconomy.com.au/nsw-secures-record-5-8-gw-of-new-wind-capacity-in-race-to-replace-coal-but-pays-a-higher-price/"
+     }
+    ]
+   },
+   {
+    "tag": "Running",
+    "title": "New England battery is fully running",
+    "summary": "ACEN's battery near Uralla in New South Wales has passed its last grid check. It can give 200 MW and store 400 MWh. It stands beside a large solar farm.",
+    "why": "At full power it can run for about two hours. Grid tests are a skilled job of their own, and every large battery needs them.",
+    "sources": [
+     {
+      "name": "ESS News",
+      "date": "2026-12-04",
+      "url": "https://www.ess-news.com/2026/12/04/acens-200-mw-battery-hits-full-operation-in-australia/"
+     }
+    ]
+   },
+   {
+    "tag": "Completed",
+    "title": "Western Australian wind farm gets 30 turbines",
+    "summary": "The second stage of the Warradarge wind farm is complete. Its total size is now 283 MW. The owner says the work finished early and on budget.",
+    "why": "More than 120 people worked on the building stage. Turbines also need service workers for many years after that.",
+    "sources": [
+     {
+      "name": "ESD News",
+      "date": "2026-12-17",
+      "url": "https://esdnews.com.au/second-stage-of-warradarge-wind-farm-reaches-completion/"
+     }
+    ]
+   },
+   {
+    "tag": "Being built",
+    "title": "Tasmania's second power link moves ahead",
+    "summary": "Crews are preparing a work site in South Gippsland, Victoria, for Marinus Link. This cable will join Tasmania and the mainland. Its route in Victoria is 90 km, all underground.",
+    "why": "Digging trenches and drilling come next. People with skills in cable laying, drilling and site safety can follow the named contractors.",
+    "sources": [
+     {
+      "name": "Marinus Link",
+      "date": "2026-12-15",
+      "url": "https://www.marinuslink.com.au/2026/12/mardan-in-motion-as-new-site-compound-takes-shape/"
+     }
+    ]
+   },
+   {
+    "tag": "Chosen",
+    "title": "Australia backs 17 solar and wind projects",
+    "summary": "The national government chose 17 projects for income support. Together they plan 5.4 GW of solar and wind. Ten are in Queensland, and seven join solar with batteries.",
+    "why": "The government pays part of the gap when income falls too low. When income is very high, projects pay some back. Being chosen does not mean being built.",
+    "sources": [
+     {
+      "name": "ESS News",
+      "date": "2026-12-02",
+      "url": "https://www.ess-news.com/2026/12/02/australia-awards-6-5-gwh-of-storage-in-cis-tender/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Being built",
+    "title": "HumeLink West is halfway with its towers",
+    "summary": "More than 180 of over 360 steel towers stood by November on the western part of this power line. It runs from Wagga Wagga to Maragle in New South Wales.",
+    "why": "Drones and helicopters help to pull the wires. Two new substations are also being built, which means work for electrical fitters.",
+    "sources": [
+     {
+      "name": "Transgrid, November 2026 update",
+      "date": "",
+      "url": "https://www.transgrid.com.au/media/h2nh0mvp/humelink-west-construction-update-november-2026.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Being built",
+    "title": "First wires up in new energy zone",
+    "summary": "Workers have hung the first wires in the Central-West Orana zone in New South Wales. By September, 64 towers were standing. The line should carry power from 2028.",
+    "why": "The state expects more than 1,800 direct jobs at the busiest time. Almost 1,000 long-term jobs should follow.",
+    "sources": [
+     {
+      "name": "EnergyCo, New South Wales",
+      "date": "2026-09-24",
+      "url": "https://www.energyco.nsw.gov.au/news/renewable-power-27-million-nsw-homes-track-first-transmission-lines-strung-central-west"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Being built",
+    "title": "Snowy water battery now costs far more",
+    "summary": "Snowy Hydro now expects its huge water battery to cost A$22.2 billion. The 2023 plan said A$12 billion. The company aims to finish it in late 2029.",
+    "why": "Design was only 44% done at the 2023 cost check and is now 96% done. Costs set before the design is ready can change a lot.",
+    "sources": [
+     {
+      "name": "ESD News",
+      "date": "2026-10-23",
+      "url": "https://esdnews.com.au/snowy-2-0-cost-reassessment-balloons-to-22-2-billion/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "ai": [
+   {
+    "tag": "Data centres",
+    "title": "Data centres may need much more power",
+    "summary": "Grid operator AEMO expects data centres on the eastern grid to use about 34 TWh a year by 2036. They use about 5 TWh now.",
+    "why": "Their share of power use would rise from about 3% to about 13%. That means more work on substations, cooling and backup power.",
+    "sources": [
+     {
+      "name": "AEMO, 2026 supply outlook",
+      "date": "",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2026/2026-electricity-statement-of-opportunities.pdf?rev=4f2e73fbd906456288198fdbc24b335a&amp=&sc_lang=en&amp=&hash=8BC15B81DC0725EA49821C9D301AAB9E"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Data centres",
+    "title": "Many planned data centres fall behind",
+    "summary": "AEMO looked at 225 known data centre projects for its August report. Since 2025, more than 40% of projects had dropped out or moved backwards.",
+    "why": "A long list of plans is not the same as real demand. Before you choose an employer, check if its project has land, a grid connection and money.",
+    "sources": [
+     {
+      "name": "AEMO, 2026 supply outlook",
+      "date": "",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2026/2026-electricity-statement-of-opportunities.pdf?rev=4f2e73fbd906456288198fdbc24b335a&amp=&sc_lang=en&amp=&hash=8BC15B81DC0725EA49821C9D301AAB9E"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Solar farms",
+    "title": "Robots look for faults at solar farms",
+    "summary": "The national science agency CSIRO is testing robots at solar farms. They use laser sensors and normal and heat cameras to find faults. One trial was at a Queensland site being built.",
+    "why": "Robots can spare workers long walks in the heat. CSIRO has not published test figures on that page, so the real savings are not clear yet.",
+    "sources": [
+     {
+      "name": "CSIRO",
+      "date": "2026-03-25",
+      "url": "https://www.csiro.au/en/news/all/news/2026/march/robot-solar-farm"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Power lines",
+    "title": "AI checks photos of country power lines",
+    "summary": "Essential Energy uses drones and helicopters to photograph its lines in New South Wales. AI then reviews the photos. The aim is to lower the risk of bushfires.",
+    "why": "The company gave no figures on results. Drone flying, photo checking and line repair skills work well together here.",
+    "sources": [
+     {
+      "name": "ESD News",
+      "date": "2025-12-01",
+      "url": "https://esdnews.com.au/essential-energy-boosts-fire-mitigation-with-modelling-and-ai/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Clean power",
+    "title": "Amazon signs nine clean power deals",
+    "summary": "Amazon has signed nine deals in Australia that add 430 MW of renewable power, news agency AAP reported in April. Amazon is also investing A$20 billion in the country.",
+    "why": "Long deals like these can help new solar and wind farms find money. The power still has to reach the centres through the grid.",
+    "sources": [
+     {
+      "name": "AAP, on the Australian Museum site",
+      "date": "2026-04-30",
+      "url": "https://australian.museum/aap/australias-data-centre-dilemma-energy-boom-or-bust/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "Tests until 2031",
+    "title": "New solar panels face outdoor tests",
+    "summary": "UNSW is leading field tests of commercial perovskite panels, including types that add a silicon layer. The project began in August and should end in November 2031.",
+    "why": "Perovskite is a newer solar material. The open question is how long it lasts outdoors, so years of field data matter more than one laboratory record.",
+    "sources": [
+     {
+      "name": "ARENA",
+      "date": "2026-08-28",
+      "url": "https://arena.gov.au/projects/field-testing-of-commercial-perovskite-tandem-modules/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Late planning",
+    "title": "Broken Hill plans compressed air storage",
+    "summary": "Hydrostor plans a 200 MW plant at Broken Hill that stores energy as compressed air. It is designed to run for eight hours or more.",
+    "why": "The company says the plant could last more than 50 years. Its website calls the project late-stage development and gives no opening date.",
+    "sources": [
+     {
+      "name": "Hydrostor",
+      "date": "",
+      "url": "https://hydrostor.ca/project/silver-city-energy-storage-center/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Planned for 2029",
+    "title": "Cleaner iron plant now planned for 2029",
+    "summary": "Steel and mining companies plan a test plant at Kwinana, Western Australia. Its start moved from 2028 to 2029, S&P Global reported in April.",
+    "why": "It would use gas first and cleaner hydrogen later. A final decision was due by the end of 2026, and we found no report of it.",
+    "sources": [
+     {
+      "name": "S&P Global",
+      "date": "2026-04-30",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/043026-bluescope-delays-australian-low-carbon-iron-pilot-plant-to-2029"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Offers until August",
+    "title": "First sea wind auction is open",
+    "summary": "Victoria asked companies in August for offers to build its first 2 GW of wind power at sea. Offers close in August 2027, and contracts were planned for 2028.",
+    "why": "The state has elected a new government since then. We found no newer report on the auction, so check its status before you plan around it.",
+    "sources": [
+     {
+      "name": "ABC News",
+      "date": "2026-08-31",
+      "url": "https://www.abc.net.au/news/2026-08-31/offshore-wind-explainer-renewable-energy-australia/106745850"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Early sales",
+    "title": "Sodium batteries are coming to homes",
+    "summary": "Companies are bringing sodium batteries for homes to Australia, a UNSW battery scientist told a trade magazine in November. Some firms are also looking at making parts locally.",
+    "why": "He says they can be cheaper, depending on material prices. Long life still has to be proven, so read the warranty closely.",
+    "sources": [
+     {
+      "name": "Battery Technology",
+      "date": "2026-11-06",
+      "url": "https://www.batterytechonline.com/materials/sodium-ion-batteries-gain-ground-in-australia-s-energy-storage-market"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "Pay",
+    "title": "Adult apprentices can earn good money",
+    "summary": "Essential Energy lists A$1,558.99 a week for apprentices aged 18 and over. Younger apprentices get A$783.61. The rates are from July 2026 and before tax.",
+    "why": "The company runs power lines across regional New South Wales. Training takes four years. Its page does not say when applications open, so check it often.",
+    "sources": [
+     {
+      "name": "Essential Energy",
+      "date": "",
+      "url": "https://www.essentialenergy.com.au/careers/apprenticeships"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "Australia needs thousands more electrical workers",
+    "summary": "Powering Skills Organisation expects a shortage of 72,000 electricians, technicians and related workers by 2030. Another of its reports, described by the electricians' union, speaks of 30,000 more energy workers.",
+    "why": "The two figures may count different jobs. Training places are also hard to get: one Queensland network had about 7,500 applications for around 125 apprenticeships.",
+    "sources": [
+     {
+      "name": "Electrical Trades Union",
+      "date": "2026-10-02",
+      "url": "https://www.etunational.asn.au/2026/10/02/powering-skills-organisation-report/"
+     },
+     {
+      "name": "Powering Skills Organisation",
+      "date": "2026-09-14",
+      "url": "https://poweringskills.com.au/7news-features-powering-skills-organisations-data-centre-workforce-forecast/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Training",
+    "title": "Free battery courses for energy workers",
+    "summary": "TAFE Queensland offers free short online courses on batteries, open to apprentices and trade assistants too. It also ran a free four-day course for licensed electricians in 2026.",
+    "why": "The online courses take a few hours each. Check which ones are open now, because the course page was last updated in December 2025.",
+    "sources": [
+     {
+      "name": "TAFE Queensland",
+      "date": "2026-07-21",
+      "url": "https://tafeqld.edu.au/news-and-events/news/2026/free-battery-training-powers-up-sustainable-energy-skills"
+     },
+     {
+      "name": "TAFE Queensland, course page",
+      "date": "2025-12-02",
+      "url": "https://tafeqld.edu.au/CEB-pilot"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Skills",
+    "title": "One solar system in four falls short",
+    "summary": "The Clean Energy Regulator checked 3,129 solar systems chosen at random. About 24% were below standard or unsafe. Cables, earthing and plugs on the panel side were common problems.",
+    "why": "Most of these systems were still safe to use, and under 1% were unsafe. Careful cable work and earthing make an installer stand out.",
+    "sources": [
+     {
+      "name": "Clean Energy Regulator",
+      "date": "2026-11-13",
+      "url": "https://cer.gov.au/schemes/renewable-energy-target/small-scale-renewable-energy-scheme/small-scale-renewable-energy-systems/small-scale-renewable-energy-system-inspections/2025-26-sres-inspection-report-highlights"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "Queensland engineers need a state registration",
+    "summary": "Queensland law says engineers who provide professional services there must register, known as RPEQ. They need a recognised degree and at least five years of relevant work.",
+    "why": "You can work without it under the direct supervision of a registered engineer. Applying costs A$74.05 and a full year costs A$273.10. The separate skills check costs extra.",
+    "sources": [
+     {
+      "name": "Board of Professional Engineers of Queensland",
+      "date": "2026-06-03",
+      "url": "https://bpeq.qld.gov.au/for-engineers/become-a-rpeq"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Certificates",
+    "title": "Victoria also registers electrical engineers",
+    "summary": "Victoria requires registration in five fields: electrical, mechanical, civil, structural and fire safety engineering. It also covers engineers in other states who do work for Victoria.",
+    "why": "Working without it is an offence. People under the direct supervision of a registered engineer do not need it, which helps new graduates.",
+    "sources": [
+     {
+      "name": "Consumer Affairs Victoria",
+      "date": "2025-02-14",
+      "url": "https://www.consumer.vic.gov.au/licensing-and-registration/professional-engineers/who-needs-to-be-registered"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Pay",
+    "title": "Skilled work visas need higher pay",
+    "summary": "Since July 2026, jobs for the Core Skills work visa must pay about A$79,400 to A$79,500 a year. Two advisory firms give slightly different figures.",
+    "why": "This is the lowest level allowed. The pay must also match what local workers get. Check the exact figure on the Home Affairs website before you sign.",
+    "sources": [
+     {
+      "name": "Vialto Partners",
+      "date": "2026-07-02",
+      "url": "https://vialtopartners.com/regional-alerts/australia-immigration-increases-to-income-thresholds-and-government-fees-from-1-july-2026"
+     },
+     {
+      "name": "Baker McKenzie",
+      "date": "2026-03-02",
+      "url": "https://www.bakermckenzie.com/en/insights/australia-skilled-visa-income-threshold-indexation-2026-27"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Pay",
+    "title": "Know the lowest legal pay for electricians",
+    "summary": "In Western Australia, a state pay rule sets at least A$1,174.80 a week for an electrical installer. Licence holders can get A$33.50 more a week.",
+    "why": "It covers small employers such as sole traders and partnerships. Companies follow national rules instead. Many jobs pay more, so use this only as a floor.",
+    "sources": [
+     {
+      "name": "Western Australia government, July 2026 pay rates",
+      "date": "",
+      "url": "https://www.wa.gov.au/system/files/2026-08/electrical_contracting_industry_award_0726.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Skills",
+    "title": "Registered engineers must keep learning",
+    "summary": "Queensland's engineering board asks for 150 hours of learning over three years. At least 75% must be technical. Its updated policy began in July 2026.",
+    "why": "Most engineers follow the rules of the body that assessed them, so ask yours first. Write down each course as you finish it.",
+    "sources": [
+     {
+      "name": "Board of Professional Engineers of Queensland",
+      "date": "2026-08-11",
+      "url": "https://bpeq.qld.gov.au/about-us/news-and-events/news/2026/Update-to-RPEQ-CPD-requirements"
+     }
+    ],
+    "background": true
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "compare your solar system fairly",
+   "steps": [
+    "Write down one clear day's energy in kWh from the app or inverter. Also write the size of the system in kW, which is on the quote or the panel list.",
+    "Divide energy by size. Example: 26.4 kWh ÷ 6.6 kW = 4.0. A neighbour gets 25 kWh ÷ 5 kW = 5.0. Yours is 1.0 lower, and 1.0 ÷ 5.0 = 20% less.",
+    "Compare only roofs that face the same way, on the same day. If the gap stays for several clear days, look for a cause in the next lessons."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-04",
+   "title": "tell normal ageing from a fault",
+   "steps": [
+    "Find the output of the same month in the first year and in the latest year. Use the same month because sunshine changes with the season.",
+    "Work out the normal loss. Example: 0.9% a year for 8 years is 0.9 × 8 = 7.2%. A month that gave 900 kWh when new should give about 900 × 0.928 = 835 kWh.",
+    "Weather also changes output from year to year. If the result is far below your estimate for two or three months, ask an accredited installer to check."
+   ],
+   "paper": {
+    "finding": "UNSW researchers studied data from nearly 11,000 solar systems around the world. Output typically fell by about 0.9% a year. At least one system in five lost power 1.5 times as fast or faster.",
+    "limit": "We read the university's news article, not the full paper, and the data is not only from Australia.",
+    "source": {
+     "name": "UNSW Sydney",
+     "date": "2026-01-06",
+     "url": "https://www.unsw.edu.au/newsroom/news/2026/01/research-targets-long-tail-solar-panel-issue"
+    }
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "title": "see if the grid stops your inverter",
+   "steps": [
+    "Look at the power curve for a clear day. A smooth hill is normal. Sudden drops to zero around midday can mean that the grid voltage is too high.",
+    "Estimate the loss. Example: a system makes 4 kW and stops for half an hour, three times in a day. 4 × 0.5 × 3 = 6 kWh lost that day.",
+    "Save the error messages with date and time. Ask the installer to check the cable and settings first. If these are right, send the records to the grid company."
+   ],
+   "paper": {
+    "finding": "A study used real data from more than 1,300 solar systems in South Australia. Losses from inverters switching off were low overall. But some sites lost 46% to 95% of their output on a day.",
+    "limit": "We read only the summary, and the study is from 2021, so newer inverters and rules may give other results.",
+    "source": {
+     "name": "Renewable Energy journal, RePEc page",
+     "date": "",
+     "url": "https://ideas.repec.org/a/eee/renene/v173y2021icp972-986.html"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "spot warning signs from the ground",
+   "steps": [
+    "Stay off the roof. From the ground, look for hanging cables, broken pipes around cables, cracked glass, loose rails and brown marks near plugs or switches.",
+    "Know the odds. Example: in 3,129 official checks, 0.93% of systems were unsafe. 3,129 × 0.0093 = about 29 systems. It is rare, but it is serious.",
+    "If you see damage, do not touch it. Panels make power in daylight even when the inverter is off. Follow the shutdown steps in the manual and call a licensed electrician."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-07",
+   "title": "find a weak row with voltage",
+   "steps": [
+    "This test is for licensed workers only, because the direct current can kill. Isolate the system, use meters rated for the voltage, and follow local rules and the maker's manual.",
+    "Work out the expected voltage. Example: 10 panels at 41 V each give 410 V. You measure 369 V. The gap is 41 V, the same as one whole panel.",
+    "Panel voltage falls when panels get hot, so correct for temperature with the data sheet. Then compare with a second row of the same type measured at the same time."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-08",
+   "title": "use a heat camera on panels",
+   "steps": [
+    "Work on a clear, sunny day while the system is making good power. Faults show as warmer spots only when current is flowing. Drone flights need the right permission.",
+    "Compare each panel with its neighbours, not with one fixed number. Example: most panels are at 48 °C and one cell is at 68 °C. 68 − 48 = 20 °C hotter, so mark it.",
+    "Check for simple causes first: bird droppings, leaves, shade or reflected sun. Take a normal photo of the same spot. Then report the panel's row, position, time and temperatures."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-09",
+   "title": "decide if a repair is worth paying for",
+   "steps": [
+    "Separate safety from money. An unsafe fault must be made safe at once, whatever it costs. Only faults that just lower output need this sum.",
+    "Example with made-up figures: a fault loses 2 kWh a day. 2 × 365 = 730 kWh a year. At A$0.30 per kWh that is A$219. A repair for A$438 pays back in two years.",
+    "Use the lower export price if you would have sold that energy. Check the panel, inverter and workmanship warranties before you pay, and ask for a written report."
+   ],
+   "paper": {
+    "finding": "UNSW researchers checked 500 solar sites around Adelaide. Inverter limits linked to grid voltage cost the average site about 13 kWh a year, less than 1% of its output. Some sites lost up to 20%.",
+    "limit": "The data is from about 2020 and leaves out one common inverter setting, so losses may be higher now.",
+    "source": {
+     "name": "UNSW, for RACE for 2030",
+     "date": "2021-08-18",
+     "url": "https://www.racefor2030.com.au/content/uploads/CANVAS-Final-Report-11.11.pdf"
+    }
+   }
+  }
+ ],
+ "charts": [
+  {
+   "title": "Three in four solar systems pass the check",
+   "prefix": "",
+   "suffix": "%",
+   "note": "Results of 3,129 random checks by the Clean Energy Regulator in 2025-26. Shares are rounded by the regulator.",
+   "source": {
+    "name": "Clean Energy Regulator",
+    "date": "2026-11-13",
+    "url": "https://cer.gov.au/schemes/renewable-energy-target/small-scale-renewable-energy-scheme/small-scale-renewable-energy-systems/small-scale-renewable-energy-system-inspections/2025-26-sres-inspection-report-highlights"
+   },
+   "bars": [
+    {
+     "label": "Adequate",
+     "value": 75.97,
+     "highlight": true
+    },
+    {
+     "label": "Below standard",
+     "value": 23.11,
+     "highlight": false
+    },
+    {
+     "label": "Unsafe",
+     "value": 0.93,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "title": "Apprentice pay rises every year",
+   "prefix": "A$",
+   "suffix": "",
+   "note": "Lowest weekly pay in A$ for electrical apprentices under 21 in Western Australia, from July 2026. State rule for small employers; the fourth-year rate is for all ages.",
+   "source": {
+    "name": "Western Australia government, July 2026 pay rates",
+    "date": "",
+    "url": "https://www.wa.gov.au/system/files/2026-08/electrical_contracting_industry_award_0726.pdf"
+   },
+   "bars": [
+    {
+     "label": "First year",
+     "value": 458.2,
+     "highlight": false
+    },
+    {
+     "label": "Second year",
+     "value": 599.1,
+     "highlight": false
+    },
+    {
+     "label": "Third year",
+     "value": 787.1,
+     "highlight": false
+    },
+    {
+     "label": "Fourth year",
+     "value": 928.1,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "Data centres will use far more power",
+   "prefix": "",
+   "suffix": " TWh",
+   "note": "Yearly use on the eastern grid. The second bar is a forecast by grid operator AEMO from August 2026.",
+   "source": {
+    "name": "AEMO, 2026 supply outlook",
+    "date": "",
+    "url": "https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2026/2026-electricity-statement-of-opportunities.pdf?rev=4f2e73fbd906456288198fdbc24b335a&amp=&sc_lang=en&amp=&hash=8BC15B81DC0725EA49821C9D301AAB9E"
+   },
+   "bars": [
+    {
+     "label": "Now",
+     "value": 5,
+     "highlight": false
+    },
+    {
+     "label": "2036 forecast",
+     "value": 34,
+     "highlight": true
+    }
+   ]
+  }
+ ]
+}
