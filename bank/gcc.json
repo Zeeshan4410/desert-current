@@ -1,0 +1,586 @@
+{
+ "place": "gcc",
+ "made": "2027-01-02",
+ "topic": "Grid batteries in hot places",
+ "stories": {
+  "projects": [
+   {
+    "tag": "Oman",
+    "title": "Oman's first big solar-battery plant nears start",
+    "summary": "The Ibri III plant is being built with 500 MW of solar and a 100 MWh battery. MEED reported in January 2026 that business operation was planned for the first quarter of 2027.",
+    "why": "New plants need testing and operating staff at the end of building. We found no later report confirming the start date.",
+    "sources": [
+     {
+      "name": "MEED",
+      "date": "2026-01-16",
+      "url": "https://guest.meed.com/oman-ibri-3-solar-ipp-reaches-financial-close/"
+     },
+     {
+      "name": "TaiyangNews, on Now.Solar",
+      "date": "2026-12-05",
+      "url": "https://now.solar/2026/12/05/oman-plans-nearly-16-gw-solar-wind-capacity-by-2032-taiyangnews/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "UAE",
+    "title": "Money agreed for Abu Dhabi gas plant",
+    "summary": "Funding worth AED 7.76 billion is in place for the Taweelah C power plant. It is planned at 2.6 GW, and early site work has begun.",
+    "why": "China Energy Engineering is the builder, so site jobs may come through it and its local partners. The plant is due to start in 2029.",
+    "sources": [
+     {
+      "name": "SaudiGulf Projects",
+      "date": "2026-11-23",
+      "url": "https://www.saudigulfprojects.com/2026/11/taweelah-c-2-6gw-power-plant-2-1-billion-financial-close-taqa-ewec/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Kuwait",
+    "title": "Kuwait chooses Masdar group for solar plant",
+    "summary": "Masdar and Kuwait's Fouad Alghanim & Sons were chosen in August for a 1.1 GW solar plant at Shagaya. MEED calls it the country's first large solar plant for the grid.",
+    "why": "Being chosen is not yet a signed contract. Kuwait had under 0.1 GW of renewable power in 2025, so local experience is still rare.",
+    "sources": [
+     {
+      "name": "MEED",
+      "date": "2026-08-13",
+      "url": "https://guest.meed.com/kuwait-selects-developer-for-shagaya-zone-one-plant/"
+     },
+     {
+      "name": "The Global Economics",
+      "date": "2026-12-15",
+      "url": "https://www.theglobaleconomics.com/2026/12/15/kuwaits-solar-revolution/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Qatar",
+    "title": "Qatar builds grid links for Dukhan solar",
+    "summary": "Kahramaa signed contracts worth more than QAR 2.2 billion in June. They cover substations, underground cables and overhead lines in the west, to connect the Dukhan solar plant.",
+    "why": "The named firms include Larsen & Toubro, LS Cable and Voltage Engineering. Cable and substation workers can watch their official job pages.",
+    "sources": [
+     {
+      "name": "The Peninsula",
+      "date": "2026-06-24",
+      "url": "https://thepeninsulaqatar.com/article/24/06/2026/kahramaa-signs-qar22bn-contracts-to-expand-electricity-network-in-western-region"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Saudi Arabia",
+    "title": "Four large Saudi battery sites are signed",
+    "summary": "Saudi Arabia's power buyer signed deals in August for four grid battery sites worth over SAR 4.35 billion. Each site is planned to give 500 MW for four hours.",
+    "why": "Two sites are in Makkah region, one in Hail and one in Qassim. One winning group includes Saudi Energy and Acwa. The other is led by France's Engie.",
+    "sources": [
+     {
+      "name": "Argaam",
+      "date": "2026-08-21",
+      "url": "https://www.argaam.com/en/article/articledetail/id/1930946"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Saudi Arabia",
+    "title": "Six Saudi clean power sites await winners",
+    "summary": "Companies gave their price offers in September for four solar and two wind plants. Together they are planned at 5.3 GW. No winners had been named by late November.",
+    "why": "Some results were expected around the end of 2026. Once a winner is named, its builder usually starts planning staff.",
+    "sources": [
+     {
+      "name": "SolarQuarter",
+      "date": "2026-11-24",
+      "url": "https://solarquarter.com/2026/11/24/saudi-arabia-advances-13-gw-renewable-energy-procurement-across-rounds-6-7-and-8/"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Bahrain",
+    "title": "Bahrain builds a 100 MW solar plant",
+    "summary": "Work on the Al Dur solar plant began around the end of 2025. It should have about 135,000 panels. The first target for finishing was the third quarter of 2026.",
+    "why": "We found no report that it has opened, so check its status with the electricity authority. Bahrain wants 20% renewable energy by 2035.",
+    "sources": [
+     {
+      "name": "TS2 Tech, on Now.Solar",
+      "date": "2026-01-01",
+      "url": "https://now.solar/2026/01/01/bahrain-breaks-ground-on-100mw-al-dur-solar-plant-as-it-chases-2035-renewables-target-ts2-tech/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "ai": [
+   {
+    "tag": "Saudi Arabia",
+    "title": "Smart meters warn of grid trouble early",
+    "summary": "Saudi Energy says data from 11.7 million smart meters helps it predict overloads up to three months ahead. An overload means equipment carries more power than it should.",
+    "why": "Crews can then act before summer, not after a power cut. The report does not say how much of the work AI does.",
+    "sources": [
+     {
+      "name": "Arab News",
+      "date": "2026-12-15",
+      "url": "https://www.arabnews.pk/saudi-arabia/saudi-energy-taps-smart-meter-data-to-forecast-grid-overloads-3010046"
+     }
+    ]
+   },
+   {
+    "tag": "UAE",
+    "title": "Six Khazna data centres due in 2027",
+    "summary": "Khazna is building six data centres in the UAE that should open in stages during 2027. It secured loans of up to AED 4.25 billion for its 100 MW Ajman site.",
+    "why": "Each opening needs people who can test power, backup and cooling systems. These skills move easily between power plants and data centres.",
+    "sources": [
+     {
+      "name": "EnterpriseAM",
+      "date": "2026-12-24",
+      "url": "https://enterpriseam.com/infrastructure/2026/12/24/khaznas-berlin-plans-argentina-lngs-eca-talks-and-humains-countdown/"
+     }
+    ]
+   },
+   {
+    "tag": "Saudi Arabia",
+    "title": "Humain plans first AI site opening",
+    "summary": "Saudi company Humain plans to open the first of seven large AI sites in the first quarter of 2027. Its Al-Saad site would start with 250 MW of power.",
+    "why": "The company wants 1 GW there during 2027. That is a target, so look for news that power has really been switched on.",
+    "sources": [
+     {
+      "name": "EnterpriseAM",
+      "date": "2026-12-24",
+      "url": "https://enterpriseam.com/infrastructure/2026/12/24/khaznas-berlin-plans-argentina-lngs-eca-talks-and-humains-countdown/"
+     }
+    ]
+   },
+   {
+    "tag": "Saudi Arabia",
+    "title": "AI should advise, Saudi power official says",
+    "summary": "An official at Saudi Arabia's power buyer said AI should inform decisions, not make them. He leads digital work there and spoke at a Riyadh conference in December.",
+    "why": "Engineers still need to check what the computer suggests. Knowing both power systems and data is a useful mix for a career.",
+    "sources": [
+     {
+      "name": "Arab News",
+      "date": "2026-12-15",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-electricity-procurement-embraces-data-and-ai-3016545"
+     }
+    ]
+   },
+   {
+    "tag": "UAE",
+    "title": "AI helps run a Dubai gas turbine",
+    "summary": "Dubai's power authority launched an AI controller for a gas turbine at Jebel Ali in 2025. It also planned an AI \"virtual engineer\" to watch its network from June 2026.",
+    "why": "The system is meant to warn of failures and explain causes. We did not find a later report on whether it started on time.",
+    "sources": [
+     {
+      "name": "Gulf News",
+      "date": "2026-02-05",
+      "url": "https://gulfnews.com/uae/government/dubais-dewa-to-deploy-worlds-first-ai-virtual-engineer-for-power-network-1.500433341"
+     },
+     {
+      "name": "SolarQuarter",
+      "date": "2026-02-06",
+      "url": "https://solarquarter.com/2026/02/06/dewa-ceo-al-tayer-showcases-uaes-ai-driven-energy-transformation-at-wgs-2026/"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "next": [
+   {
+    "tag": "Due early 2027",
+    "title": "Four more Saudi grid control centres",
+    "summary": "Saudi Energy already runs five of nine planned control centres for its local power networks. The other four are due in the first quarter of 2027.",
+    "why": "One of the new centres is for data and AI. Control-room work needs people who know both switching rules and software.",
+    "sources": [
+     {
+      "name": "Arab News",
+      "date": "2026-12-15",
+      "url": "https://www.arabnews.pk/saudi-arabia/saudi-energy-taps-smart-meter-data-to-forecast-grid-overloads-3010046"
+     }
+    ]
+   },
+   {
+    "tag": "Planned for 2028",
+    "title": "Oman plans solar, wind and batteries together",
+    "summary": "Two projects in Oman, Duqm II and Mahout, would join solar, wind and batteries to give power around the clock. Both are scheduled for the second quarter of 2028.",
+    "why": "Wind can help when the sun is down, so the batteries can be smaller. The dates come from the state power buyer's plan and can move.",
+    "sources": [
+     {
+      "name": "TaiyangNews, on Now.Solar",
+      "date": "2026-12-05",
+      "url": "https://now.solar/2026/12/05/oman-plans-nearly-16-gw-solar-wind-capacity-by-2032-taiyangnews/"
+     }
+    ]
+   },
+   {
+    "tag": "Target 2032",
+    "title": "Oman wants large batteries on its grid",
+    "summary": "Oman aims for more than 3 GW of grid batteries by 2032, Oman Observer reports. The state power buyer expects its first large battery system to start in 2028.",
+    "why": "Few people in the country have run such systems yet. Learning battery safety and control now could put you ahead.",
+    "sources": [
+     {
+      "name": "Oman Observer",
+      "date": "",
+      "url": "https://www.omanobserver.om/article/1201524/business/oman-targets-over-3-gw-of-battery-energy-storage-capacity-by-2032"
+     },
+     {
+      "name": "TaiyangNews, on Now.Solar",
+      "date": "2026-12-05",
+      "url": "https://now.solar/2026/12/05/oman-plans-nearly-16-gw-solar-wind-capacity-by-2032-taiyangnews/"
+     }
+    ]
+   },
+   {
+    "tag": "Small trial",
+    "title": "Turning cement plant gas into rock",
+    "summary": "Omani company 44.01 and Holcim announced a trial at a cement plant in Fujairah, UAE. It is designed to catch 5 tonnes of carbon dioxide a day and store it in rock.",
+    "why": "Underground, the gas reacts with the rock and turns solid. Work was due to begin in 2026, and we could not confirm that it is running.",
+    "sources": [
+     {
+      "name": "Oman Observer",
+      "date": "2025-12-15",
+      "url": "https://www.omanobserver.om/article/1181152/business/economy/omans-4401-launches-regions-first-cement-plant-mineralisation-project"
+     }
+    ],
+    "background": true
+   }
+  ],
+  "career": [
+   {
+    "tag": "Oman",
+    "title": "Oman keeps 130 energy jobs for citizens",
+    "summary": "From January 2027, Oman requires citizens in 130 job titles at oil and gas contractors and service firms. The list includes engineering, maintenance, safety and inspection jobs.",
+    "why": "Times of Oman calls the change phased. Foreign workers should ask their employer in writing if their job title is on the list, and when the rule applies to them.",
+    "sources": [
+     {
+      "name": "Oman Observer",
+      "date": "2026-12-21",
+      "url": "https://www.omanobserver.om/article/1201470/business/energy/oman-mandates-130-energy-jobs-for-citizens"
+     },
+     {
+      "name": "Times of Oman",
+      "date": "",
+      "url": "https://timesofoman.com/article/180656-phased-omanisation-becomes-mandatory-for-130-job-titles-in-oil-and-gas"
+     }
+    ]
+   },
+   {
+    "tag": "UAE",
+    "title": "UAE nuclear internships open in January",
+    "summary": "The UAE's nuclear company takes summer internship applications each January, only through universities. It also lists a 24-month nuclear technology diploma. Both are for UAE nationals.",
+    "why": "Emirati students should speak to their university soon. The diploma asks for school marks of at least 70% and an English test.",
+    "sources": [
+     {
+      "name": "Emirates Nuclear Energy Company, careers page",
+      "date": "",
+      "url": "https://careers.enec.ae/go/Youth-Development-Program/4168422/"
+     }
+    ]
+   },
+   {
+    "tag": "Pay",
+    "title": "What electrical engineers earn in UAE factories",
+    "summary": "A recruiter's 2025 guide puts electrical engineers in UAE manufacturing at AED 9,000 to 14,000 a month. The range includes fixed allowances but not bonuses.",
+    "why": "Compare the whole offer, including housing and transport, with this range. It has no separate table for power companies and is not official data.",
+    "sources": [
+     {
+      "name": "Cooper Fitch, UAE Salary Guide 2025",
+      "date": "",
+      "url": "https://cooperfitch.ae/wp-content/uploads/2024/12/Salary-Guide-UAE-2025-Cooper-Fitch.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Qatar",
+    "title": "Engineers in Qatar must register and test",
+    "summary": "A Qatari ministry guide says engineers must pass a technical test to be registered. A registration lasts three years, and the grade depends on degree and experience.",
+    "why": "The guide shows no date, so the rules may have changed. Check them with the ministry before you pay a training centre.",
+    "sources": [
+     {
+      "name": "Qatar municipality ministry, engineers' guide",
+      "date": "",
+      "url": "https://www.mme.gov.qa/static/cat_doc/pdf/eng_E_2-ver5-en.pdf"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Kuwait",
+    "title": "Kuwait's state institute teaches solar work",
+    "summary": "Kuwait's Higher Institute for Energy lists a course in installing and maintaining solar systems. Its electrical department trains young Kuwaitis as technicians.",
+    "why": "The page names the electricity ministry and Kuwait Oil Company as places to work. It gives no entry rules or dates, so contact the institute.",
+    "sources": [
+     {
+      "name": "PAAET, Kuwait",
+      "date": "",
+      "url": "https://www.paaet.edu.kw/en/higher-institute-for-energy/training-departments/electrical-power-department/"
+     }
+    ]
+   },
+   {
+    "tag": "Saudi Arabia",
+    "title": "Saudi academy ran free battery courses",
+    "summary": "The Energy and Water Academy in Rabigh offered free short courses in December on batteries, solar and wind. They were for engineering graduates with up to five years of experience.",
+    "why": "This round is over, and we saw no date for another. Follow the academy's own site, and never pay for a course advertised as free.",
+    "sources": [
+     {
+      "name": "Gov Career (Arabic)",
+      "date": "2026-11-23",
+      "url": "https://gov-career.com/jobs/47238"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Saudi Arabia",
+    "title": "Saudi firm hired about 400 graduates",
+    "summary": "Alfanar hired about 400 Saudi engineering graduates in 2026, says the head of its engineering services arm. The company builds power equipment and projects.",
+    "why": "Equipment makers and builders hire too, not only power companies. New graduates can add them to their search.",
+    "sources": [
+     {
+      "name": "Arab News",
+      "date": "2026-12-15",
+      "url": "https://www.arabnews.pk/saudi-arabia/saudi-energy-taps-smart-meter-data-to-forecast-grid-overloads-3010046"
+     }
+    ]
+   },
+   {
+    "tag": "UAE",
+    "title": "Technical staff are among hardest to find",
+    "summary": "In a survey by recruiter Cooper Fitch, 15% of employers named technical and engineering jobs as the hardest to fill. Only sales jobs scored higher, at 20%.",
+    "why": "That can help you when you discuss pay. But fewer firms plan to add staff than last year, so keep your current job until an offer is signed.",
+    "sources": [
+     {
+      "name": "Khaleej Times",
+      "date": "2026-11-16",
+      "url": "https://www.khaleejtimes.com/business/uae-employers-plan-28-pay-rises-in-2027-but-hiring-appetite-cools"
+     }
+    ],
+    "background": true
+   },
+   {
+    "tag": "Jobs",
+    "title": "Gulf grid graduate programme is closed",
+    "summary": "Job blogs still share a graduate programme at the Gulf's shared power grid. Its own careers page says the post, from 2024, is closed or has expired.",
+    "why": "Always open the employer's own page before you send documents. The programme was for Gulf citizens up to age 30, a useful guide for a future round.",
+    "sources": [
+     {
+      "name": "GCC Interconnection Authority, careers page",
+      "date": "2024-07-14",
+      "url": "https://careers.gccia.com.sa/en/saudi-arabia/jobs/fresh-graduate-program-for-electrical-engineers-and-technicians-1100050604/"
+     }
+    ],
+    "background": true
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "date": "2027-01-03",
+   "title": "read a battery's two sizes",
+   "steps": [
+    "Every grid battery has two figures. MW is how fast it can give power. MWh is how much energy it can hold.",
+    "Divide the energy by the power to get the hours. Example: a battery holds 200 MWh and gives 50 MW. 200 ÷ 50 = 4 hours at full power.",
+    "When you read news or a job advert, look for both figures. If only one is given, you cannot know how long the battery lasts."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-04",
+   "title": "measure the energy lost in storage",
+   "steps": [
+    "No battery gives back all the energy it takes in. Read the meter for energy in and energy out over the same full week, starting and ending at the same charge level.",
+    "Example: 200 MWh goes in and 176 MWh comes out. 176 ÷ 200 = 88%. The loss is 200 − 176 = 24 MWh, or 24,000 kWh. At SAR 0.10 per kWh, that costs SAR 2,400.",
+    "Ask if the meter includes the cooling system. Two sites can only be compared when both count the same things."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-05",
+   "title": "count the cost of keeping batteries cool",
+   "steps": [
+    "In the Gulf summer, battery containers need cooling day and night. This energy comes from the grid or from the battery itself. Put a separate meter on it.",
+    "Example: cooling uses 20 kW on average. 20 × 24 = 480 kWh a day. If the battery delivers 5,000 kWh a day, 480 ÷ 5,000 = 9.6%.",
+    "Keep doors closed, clean the air filters and check door seals after dust storms. Do not change the temperature setting alone: follow the battery maker's limits."
+   ],
+   "paper": {
+    "finding": "A 2025 study of a battery station in Jinan, China, tested several ways to control cooling on a computer. The best plan raised the station's income by 2.63%.",
+    "limit": "This gain came from a model, some authors work for a battery company, and Gulf summers are hotter.",
+    "source": {
+     "name": "Batteries (free to read)",
+     "date": "2025-06-02",
+     "url": "https://mdpi.com/2313-0105/11/6/219"
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "title": "find the hot corner in a container",
+   "steps": [
+    "An average temperature can hide a problem. Open the battery's monitoring screen and list the average, the hottest and the coolest reading in each container.",
+    "Example: the average is 28°C and one rack shows 35°C. 35 − 28 = 7°C above average. If the same rack is hot every day, air may not reach it.",
+    "Look for a blocked air path, a stopped fan or a dirty filter. Opening a rack is work for trained staff only, with the system isolated by the maker's steps."
+   ],
+   "paper": {
+    "finding": "South Korean power researchers followed a 50 MW battery on Jeju Island from 2023 to 2025. Average temperatures differed by more than 5°C between containers. Typical battery health fell from about 99.8% to 95.4%.",
+    "limit": "This was one site in a cooler climate, and it does not prove that heat caused the whole drop.",
+    "source": {
+     "name": "Energies (free to read)",
+     "date": "2025-10-27",
+     "url": "https://mdpi-res.com/d_attachment/energies/energies-18-05640/article_deploy/energies-18-05640-v2.pdf?version=1761629167"
+    }
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "title": "choose a gentle charge range",
+   "steps": [
+    "Batteries age faster when they are hot and when they are filled and emptied deeply. Find the allowed charge range in the contract and the maker's manual.",
+    "Work out what the range gives you. Example: a 100 MWh battery used from 20% to 80% gives 100 × 0.60 = 60 MWh. From 10% to 90% it gives 100 × 0.80 = 80 MWh.",
+    "The wider range earns more now but may shorten the life. Do not leave a hot battery full for many hours without need. Agree any change with the owner and the maker."
+   ],
+   "paper": {
+    "finding": "A 2025 laboratory test ran grid battery modules for 1,000 cycles at 25°C and 40°C. Heat and deep use made them age faster. The authors suggest staying between 20% and 80% charge.",
+    "limit": "The authors work for an equipment company, and the test stopped long before the batteries wore out.",
+    "source": {
+     "name": "Frontiers in Energy Research (free to read)",
+     "date": "2025-02-14",
+     "url": "https://frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2025.1528691/pdf"
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "title": "test the real capacity every year",
+   "steps": [
+    "Once a year, charge the battery fully and discharge it at a steady rate. Record the energy out, the temperature and the date. Use the same method each time.",
+    "Example: capacity was 100 MWh when new and is 96 MWh after two years. The loss is 4 ÷ 2 = 2 MWh a year. If the contract needs 80 MWh, then (96 − 80) ÷ 2 = 8 more years at that rate.",
+    "Ageing is not always a straight line, so update the sum after each test. Keep the results, because a warranty claim will need them."
+   ],
+   "paper": null
+  },
+  {
+   "date": "2027-01-09",
+   "title": "know what to do in an alarm",
+   "steps": [
+    "A battery fire can release poisonous and explosive gas. Before your first shift, learn the alarm sounds, the exits, the meeting point and who calls the fire service.",
+    "Watch how fast a temperature rises, not only its level. Example: a cell goes from 32°C to 41°C in 6 minutes. 41 − 32 = 9, and 9 ÷ 6 = 1.5°C a minute. Report a fast rise like this at once.",
+    "If there is smoke, a strange smell or a gas alarm, leave and keep others away. Never open the container door to look. Follow the site's emergency plan, local rules and the maker's manual."
+   ],
+   "paper": null
+  }
+ ],
+ "charts": [
+  {
+   "title": "Oman expects far more clean power",
+   "prefix": "",
+   "suffix": "%",
+   "note": "Expected share of electricity from renewable energy. These are forecasts by Oman's state power buyer.",
+   "source": {
+    "name": "TaiyangNews, on Now.Solar",
+    "date": "2026-12-05",
+    "url": "https://now.solar/2026/12/05/oman-plans-nearly-16-gw-solar-wind-capacity-by-2032-taiyangnews/"
+   },
+   "bars": [
+    {
+     "label": "2026",
+     "value": 8,
+     "highlight": false
+    },
+    {
+     "label": "2028",
+     "value": 20,
+     "highlight": false
+    },
+    {
+     "label": "2030",
+     "value": 30,
+     "highlight": false
+    },
+    {
+     "label": "2032",
+     "value": 39,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "title": "Saudi solar and wind sites awaiting winners",
+   "prefix": "",
+   "suffix": " GW",
+   "note": "Planned size. Price offers came in September 2026; no winners had been named by late November.",
+   "source": {
+    "name": "SolarQuarter",
+    "date": "2026-11-24",
+    "url": "https://solarquarter.com/2026/11/24/saudi-arabia-advances-13-gw-renewable-energy-procurement-across-rounds-6-7-and-8/"
+   },
+   "bars": [
+    {
+     "label": "Tabjal 2 solar",
+     "value": 1.4,
+     "highlight": true
+    },
+    {
+     "label": "Bilgah wind",
+     "value": 1.3,
+     "highlight": false
+    },
+    {
+     "label": "Shagra wind",
+     "value": 0.9,
+     "highlight": false
+    },
+    {
+     "label": "Mawqqaq solar",
+     "value": 0.6,
+     "highlight": false
+    },
+    {
+     "label": "Tathleeth solar",
+     "value": 0.6,
+     "highlight": false
+    },
+    {
+     "label": "South Al-Ula",
+     "value": 0.5,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "title": "Top monthly pay in UAE industry",
+   "prefix": "AED ",
+   "suffix": "",
+   "note": "Top of each range in a recruiter's 2025 guide for manufacturing. Fixed allowances included, bonuses not.",
+   "source": {
+    "name": "Cooper Fitch, UAE Salary Guide 2025",
+    "date": "",
+    "url": "https://cooperfitch.ae/wp-content/uploads/2024/12/Salary-Guide-UAE-2025-Cooper-Fitch.pdf"
+   },
+   "bars": [
+    {
+     "label": "Maint. manager",
+     "value": 33000,
+     "highlight": false
+    },
+    {
+     "label": "Safety engineer",
+     "value": 20000,
+     "highlight": false
+    },
+    {
+     "label": "Electrical eng.",
+     "value": 14000,
+     "highlight": true
+    },
+    {
+     "label": "Mechanical eng.",
+     "value": 13000,
+     "highlight": false
+    }
+   ]
+  }
+ ]
+}
